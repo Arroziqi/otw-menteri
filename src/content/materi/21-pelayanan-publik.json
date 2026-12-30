@@ -1,0 +1,170 @@
+{
+ "modul": "21",
+ "judul": "Pelayanan Publik",
+ "kompetensi": "pelayanan publik",
+ "status": "terverifikasi",
+ "tujuan": [
+  "Menyebut empat butir kisi-kisi pelayanan publik dan mengenalinya dalam perilaku.",
+  "Menggunakan asas, perilaku pelaksana, dan standar pelayanan UU 25/2009 untuk menimbang tindakan.",
+  "Mengurutkan lima pilihan tindakan dari yang paling tuntas sampai yang paling lemah."
+ ],
+ "peta": [
+  "Apa yang dinilai",
+  "Asas pelayanan publik",
+  "Standar dan maklumat pelayanan",
+  "Perilaku, larangan, dan pengaduan",
+  "Nilai Berorientasi Pelayanan",
+  "Cara memilih jawaban",
+  "Contoh dibahas"
+ ],
+ "bagian": [
+  {
+   "judul": "Apa yang dinilai",
+   "label": "Resmi",
+   "paragraf": [
+    "Kisi-kisi SKD merumuskan pelayanan publik sebagai kemampuan memberi pelayanan terbaik sesuai tugas. Ada empat butir yang perlu Anda cari dalam setiap pilihan jawaban.",
+    "Kisi-kisi tidak menyebut peraturan apa pun. Peraturan di bagian berikutnya adalah pendalaman untuk memberi dasar pada pilihan Anda."
+   ],
+   "tabel": {
+    "kolom": ["Butir kisi-kisi", "Wujudnya dalam kasus (contoh penyusun)"],
+    "baris": [
+     ["Sikap ramah", "Menyapa, mendengarkan, dan menjelaskan tanpa menyalahkan warga."],
+     ["Respons cekatan", "Segera menangani atau mengarahkan, tidak membiarkan urusan menggantung."],
+     ["Pelayanan tanpa pamrih", "Tidak meminta atau mengharap imbalan, tidak membedakan orang."],
+     ["Perbaikan kualitas berkesinambungan", "Mencari penyebab masalah berulang lalu mengusulkan perbaikan."]
+    ]
+   },
+   "rujukan": [1]
+  },
+  {
+   "judul": "Dua belas asas pelayanan publik",
+   "label": "Resmi",
+   "paragraf": [
+    "Pasal 4 UU 25/2009 memuat dua belas asas. Artinya berikut ini diringkas dari bagian Penjelasan. UU 25/2009 tercatat berlaku sejak 18 Juli 2009."
+   ],
+   "tabel": {
+    "kolom": ["Asas", "Arti ringkas"],
+    "baris": [
+     ["Kepentingan umum", "Tidak mengutamakan kepentingan pribadi atau golongan."],
+     ["Kepastian hukum", "Ada jaminan terwujudnya hak dan kewajiban."],
+     ["Kesamaan hak", "Tidak membedakan suku, ras, agama, golongan, gender, atau status ekonomi."],
+     ["Keseimbangan hak dan kewajiban", "Hak sebanding dengan kewajiban pemberi maupun penerima."],
+     ["Keprofesionalan", "Pelaksana punya kompetensi sesuai bidang tugas."],
+     ["Partisipatif", "Melibatkan masyarakat dan memperhatikan aspirasi, kebutuhan, serta harapan."],
+     ["Persamaan perlakuan atau tidak diskriminatif", "Setiap warga berhak atas pelayanan yang adil."],
+     ["Keterbukaan", "Informasi pelayanan mudah diakses."],
+     ["Akuntabilitas", "Proses dapat dipertanggungjawabkan."],
+     ["Fasilitas dan perlakuan khusus bagi kelompok rentan", "Kelompok rentan mendapat dukungan khusus."],
+     ["Ketepatan waktu", "Selesai sesuai standar pelayanan."],
+     ["Kecepatan, kemudahan, dan keterjangkauan", "Pelayanan cepat, mudah, dan terjangkau."]
+    ]
+   },
+   "rujukan": [2, 3]
+  },
+  {
+   "judul": "Standar pelayanan dan maklumat",
+   "label": "Resmi",
+   "paragraf": [
+    "Penyelenggara wajib menyusun, menetapkan, dan menerapkan standar pelayanan dengan mengikutsertakan masyarakat dan pihak terkait (Pasal 20). Maklumat pelayanan adalah pernyataan kesanggupan sesuai standar dan wajib dipublikasikan (Pasal 22)."
+   ],
+   "butir": [
+    "Komponen minimal standar (Pasal 21): dasar hukum, persyaratan, sistem dan prosedur, jangka waktu, biaya atau tarif, produk, serta sarana dan prasarana.",
+    "Selanjutnya: kompetensi pelaksana, pengawasan internal, penanganan pengaduan dan masukan, jumlah pelaksana, jaminan pelayanan, jaminan keamanan dan keselamatan, serta evaluasi kinerja pelaksana.",
+    "Kewajiban penyelenggara antara lain menyediakan pelaksana kompeten dan sarana memadai, memberi layanan sesuai asas dan standar, serta membantu masyarakat memahami hak dan tanggung jawabnya (Pasal 15).",
+    "Dalam kasus, standar adalah pegangan: Anda boleh membantu warga memenuhi syarat, tetapi tidak menghapus syarat."
+   ],
+   "rujukan": [2]
+  },
+  {
+   "judul": "Perilaku, kewajiban, dan larangan pelaksana",
+   "label": "Resmi",
+   "paragraf": [
+    "Pasal 34 mengatur perilaku pelaksana. Inilah daftar paling berguna untuk menilai pilihan jawaban."
+   ],
+   "butir": [
+    "Adil dan tidak diskriminatif, cermat, santun dan ramah, tegas, andal, tidak berlarut-larut, profesional, dan tidak mempersulit.",
+    "Patuh pada perintah atasan yang sah dan wajar, serta menjunjung akuntabilitas dan integritas institusi.",
+    "Tidak membocorkan rahasia, terbuka, dan menghindari benturan kepentingan.",
+    "Tidak menyalahgunakan fasilitas, informasi, jabatan, atau kewenangan.",
+    "Tidak memberi informasi salah atau menyesatkan, proaktif memenuhi kepentingan masyarakat, bertindak sesuai kepantasan, dan tidak menyimpang dari prosedur.",
+    "Pelaksana wajib melayani sesuai penugasan dan mempertanggungjawabkannya (Pasal 16).",
+    "Pelaksana dilarang antara lain meninggalkan tugas tanpa alasan jelas, rasional, dan sah, serta membuat kerja sama dengan pihak lain tanpa persetujuan penyelenggara (Pasal 17)."
+   ],
+   "rujukan": [2]
+  },
+  {
+   "judul": "Hak masyarakat dan pengaduan",
+   "label": "Resmi",
+   "butir": [
+    "Masyarakat antara lain berhak mengetahui isi standar, mengawasi, mendapat tanggapan atas pengaduan, serta mengadu kepada penyelenggara dan Ombudsman (Pasal 18).",
+    "Pengawasan internal dilakukan atasan langsung dan pengawas fungsional. Pengawasan eksternal dilakukan masyarakat, Ombudsman, dan DPR atau DPRD (Pasal 35).",
+    "Penyelenggara wajib menyediakan sarana pengaduan, menugaskan pelaksana yang kompeten, menindaklanjuti, dan mengumumkan penanggung jawab (Pasal 36)."
+   ],
+   "rujukan": [2]
+  },
+  {
+   "judul": "Nilai Berorientasi Pelayanan",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Berorientasi Pelayanan adalah salah satu nilai dasar ASN (Pasal 3 ayat (2) UU 20/2023). SE MenPANRB 20/2021 mengartikannya sebagai komitmen memberi pelayanan prima demi kepuasan masyarakat. Surat edaran itu terbit merujuk UU 5/2014 yang sudah dicabut, dan keberlakuan formalnya BELUM TERVERIFIKASI."
+   ],
+   "butir": [
+    "Memahami dan memenuhi kebutuhan masyarakat.",
+    "Ramah, cekatan, solutif, dan dapat diandalkan.",
+    "Melakukan perbaikan tiada henti."
+   ],
+   "rujukan": [4, 5]
+  },
+  {
+   "judul": "Cara memilih jawaban",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Soal TKP memberi lima tindakan yang semuanya tampak masuk akal. Nilai 1 sampai 5 pada latihan ini adalah rancangan penyusun, bukan kunci resmi.",
+    "Tanyakan berurutan: apakah kebutuhan warga terlayani sekarang, apakah masih dalam wewenang dan prosedur, apakah dilayani dengan ramah dan adil, dan apakah penyebab masalahnya ikut ditangani."
+   ],
+   "tabel": {
+    "kolom": ["Nilai", "Ciri umum tindakan"],
+    "baris": [
+     ["5", "Melayani sampai jelas, sesuai wewenang, dan menyentuh akar masalah bila ada."],
+     ["4", "Melayani dengan baik, tetapi tindak lanjut atau pencegahannya belum ada."],
+     ["3", "Benar secara prosedur, tetapi sebagian besar beban dikembalikan kepada warga."],
+     ["2", "Melempar urusan atau menunda, meski dengan sopan."],
+     ["1", "Paling pasif atau hanya formalitas sehingga warga tidak terbantu."]
+    ]
+   },
+   "rujukan": [1, 2]
+  },
+  {
+   "judul": "Contoh dibahas",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Kasus 1. Warga datang menjelang jam tutup dengan berkas kurang. Pilihan terkuat: menjelaskan kekurangannya dengan ramah, mencatatnya, dan memberi jalan keluar sesuai prosedur. Meloloskan syarat terasa baik hati tetapi menyimpang dari prosedur. Sekadar menyuruh kembali besok sah, tetapi warga tidak tahu apa yang harus dibawa.",
+    "Kasus 2. Pemohon lanjut usia atau difabel ikut antre. Memberi perlakuan khusus sesuai ketentuan bukan diskriminasi, karena asas pelayanan memuat fasilitas dan perlakuan khusus bagi kelompok rentan. Jelaskan alasannya dengan santun kepada pemohon lain.",
+    "Kasus 3. Atasan meminta kenalannya didahulukan. Pelaksana patuh pada perintah yang sah dan wajar. Permintaan ini tidak wajar karena melanggar persamaan perlakuan, jadi jelaskan dengan hormat bahwa urutan mengikuti standar, lalu tetap bantu sesuai jalurnya.",
+    "Kasus 4. Keluhan yang sama datang berulang. Menjawab satu per satu belum cukup. Catat polanya, cari penyebabnya, dan usulkan perbaikan lewat atasan."
+   ],
+   "rujukan": [2]
+  }
+ ],
+ "jebakan": [
+  "Menolong warga dengan melonggarkan syarat: ramah, tetapi menyimpang dari prosedur.",
+  "Mematuhi semua perintah atasan: Pasal 34 membatasi pada perintah yang sah dan wajar.",
+  "Menganggap perlakuan khusus bagi kelompok rentan sebagai ketidakadilan.",
+  "Mengarahkan ke loket lain tanpa memastikan urusan sampai.",
+  "Memberi jawaban perkiraan agar warga cepat puas: informasi salah atau menyesatkan dilarang.",
+  "Membantu dengan uang atau waktu pribadi tampak tulus, tetapi tidak memperbaiki sistem."
+ ],
+ "ringkasan": [
+  "Empat butir: ramah, cekatan, tanpa pamrih, perbaikan berkesinambungan.",
+  "UU 25/2009: dua belas asas, standar pelayanan, perilaku pelaksana, dan pengaduan.",
+  "Jawaban terkuat melayani tuntas, tetap dalam wewenang, dan memperbaiki akar masalah.",
+  "Nilai 1 sampai 5 pada latihan adalah rancangan penyusun, bukan kunci resmi."
+ ],
+ "sumber": [
+  { "id": 1, "judul": "Kepmen PANRB Nomor 674 Tahun 2026 (kisi-kisi SKD)", "url": "https://jdih.menpan.go.id/dokumen-hukum/keputusan-menteri-pendayagunaan-aparatur-negara-dan-reformasi-birokrasi-nomor-674-tahun-2026-tentang-2140", "diakses": "2026-12-29" },
+  { "id": 2, "judul": "UU 25/2009 tentang Pelayanan Publik", "url": "https://peraturan.bpk.go.id/Download/28077/UU%20Nomor%2025%20Tahun%202009.pdf", "diakses": "2026-12-29" },
+  { "id": 3, "judul": "Halaman peraturan UU 25/2009", "url": "https://peraturan.bpk.go.id/Details/38748/uu-no-25-tahun-2009", "diakses": "2026-12-29" },
+  { "id": 4, "judul": "UU 20/2023 tentang Aparatur Sipil Negara", "url": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf", "diakses": "2026-12-29" },
+  { "id": 5, "judul": "SE PANRB 20/2021 (nilai dasar BerAKHLAK)", "url": "https://peraturan.bpk.go.id/Download/396873/SE%20PANRB%20Nomor%2020%20Tahun%202021.pdf", "diakses": "2026-12-29" }
+ ]
+}

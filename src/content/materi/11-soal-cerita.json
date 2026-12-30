@@ -1,0 +1,245 @@
+{
+ "modul": "11",
+ "judul": "Soal Cerita",
+ "kompetensi": "soal cerita",
+ "status": "terverifikasi",
+ "tujuan": [
+  "Mengubah cerita menjadi data: apa yang diketahui, apa yang ditanya, dan satuannya.",
+  "Menghitung persen, diskon, untung dan rugi.",
+  "Menyelesaikan rasio, perbandingan senilai, dan perbandingan berbalik nilai.",
+  "Menghitung rata-rata, kecepatan, kerja bersama, dan peluang sederhana.",
+  "Memeriksa apakah jawaban masuk akal sebelum memilih opsi."
+ ],
+ "peta": [
+  "Cakupan menurut kisi-kisi",
+  "Empat langkah dari nol",
+  "Persen dan diskon",
+  "Untung dan rugi",
+  "Rasio",
+  "Senilai dan berbalik nilai",
+  "Rata-rata",
+  "Kecepatan",
+  "Kerja bersama",
+  "Peluang sederhana",
+  "Contoh gabungan"
+ ],
+ "bagian": [
+  {
+   "judul": "Cakupan menurut kisi-kisi",
+   "label": "Resmi",
+   "paragraf": [
+    "Kisi-kisi TIU numerik meminta peserta melakukan analisis kuantitatif dari informasi yang diberikan. Hanya kalimat cakupan itu yang resmi. Daftar topik, rumus, dan cara cepat di modul ini adalah pendalaman."
+   ],
+   "rujukan": [1]
+  },
+  {
+   "judul": "Empat langkah dari nol",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Catatan sumber: sumber buku yang sudah dibuka baru mencakup persen dan diskon tunggal (sumber 2, hanya sebagian berkas). Rumus lain di modul ini, yaitu diskon bertingkat, persentase perubahan, untung rugi, rasio, perbandingan, rata-rata, kecepatan, kerja bersama, dan peluang, adalah rumus matematika baku yang sumber bukunya BELUM TERVERIFIKASI. Kebenarannya diuji lewat hitungan. Rujukan 1 pada bagian-bagian itu hanya menunjuk cakupan kisi-kisi, bukan rumusnya.",
+    "Target latihan 54 detik per soal. Jangan menghitung sebelum tahu apa yang ditanya. Saat belajar, tulis keempat langkah ini lengkap; kecepatan datang setelah urutannya terbiasa."
+   ],
+   "butir": [
+    "1. Baca kalimat tanya lebih dulu. Lingkari yang diminta: total, selisih, tambahan, sisa, atau persentase.",
+    "2. Tulis data dengan satuan, misalnya jarak 120 km, waktu 2 jam. Samakan satuan: 30 menit = 0,5 jam, 15 menit = 0,25 jam, 45 menit = 0,75 jam.",
+    "3. Pilih hubungan yang berlaku lalu hitung satu baris demi satu baris.",
+    "4. Cek kewajaran: harga setelah diskon harus lebih kecil, kerja berdua harus lebih cepat daripada sendiri, peluang harus antara 0 dan 1."
+   ],
+   "rujukan": [1]
+  },
+  {
+   "judul": "Persen dan diskon",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Persen berarti per seratus. 25% = 25/100 = 1/4. Untuk mencari 25% dari 80.000, kalikan: 25/100 x 80.000 = 20.000.",
+    "Diskon p% mengurangi harga sebesar p/100 dari harga awal, sehingga harga bayar = harga awal x (100 - p)/100. Diskon 15% berarti langsung bayar 85%. Sumber nomor 2 hanya mendukung persen dan diskon tunggal; diskon bertingkat dan persentase perubahan belum terverifikasi sumbernya."
+   ],
+   "tabel": {
+    "kolom": ["Persen", "Pecahan", "Cara cepat"],
+    "baris": [
+     ["10%", "1/10", "Geser koma satu tempat"],
+     ["5%", "1/20", "Setengah dari 10%"],
+     ["20%", "1/5", "Bagi 5"],
+     ["25%", "1/4", "Bagi 4"],
+     ["50%", "1/2", "Bagi 2"],
+     ["75%", "3/4", "Bagi 4 lalu kali 3"]
+    ]
+   },
+   "butir": [
+    "Diskon bertingkat p% lalu q%: harga x (1 - p/100) x (1 - q/100). Diskon kedua dihitung dari harga yang sudah dipotong.",
+    "Contoh: 100.000 diskon 50% lalu 10%. Tahap 1: 50.000. Tahap 2: 10% dari 50.000 = 5.000, sisa 45.000. Jadi bukan diskon 60%.",
+    "Persentase perubahan = (akhir - awal) / awal x 100%. Dari 40 ke 50: 10/40 = 25%. Dari 50 ke 40: 10/50 = 20%. Pembaginya selalu nilai awal."
+   ],
+   "rujukan": [2]
+  },
+  {
+   "judul": "Untung dan rugi",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Untung = harga jual - harga beli. Jika hasilnya negatif, itu rugi. Persentase untung atau rugi dihitung dari harga beli, kecuali soal menyebut dasar lain.",
+    "Harga jual = harga beli x (1 + p/100) bila untung, dan x (1 - p/100) bila rugi. Untuk mencari harga beli, balik operasinya: bagi, jangan dikurangi persen."
+   ],
+   "butir": [
+    "Contoh mencari harga beli: barang dijual 130.000 dengan untung 30%. Artinya 130.000 = 130% dari modal. Modal = 130.000 : 1,3 = 100.000. Salah jika menghitung 130.000 - 30% dari 130.000 = 91.000.",
+    "Untuk beberapa barang: jumlahkan dulu semua modal dan semua penjualan, baru bandingkan. Persentase tidak boleh dijumlahkan atau dihapus begitu saja bila modalnya berbeda.",
+    "Harga label lalu diskon: harga jual = label x (1 - diskon). Jadi label = harga jual yang diinginkan : (1 - diskon)."
+   ],
+   "rujukan": [1]
+  },
+  {
+   "judul": "Rasio",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Rasio a : b membandingkan dua besaran sejenis. Anggap a terdiri atas a bagian dan b terdiri atas b bagian yang sama besar. Cari nilai satu bagian, lalu kalikan."
+   ],
+   "butir": [
+    "Contoh: apel : jeruk = 2 : 3, total 30. Jumlah bagian 2 + 3 = 5. Satu bagian 30 : 5 = 6. Apel 12, jeruk 18.",
+    "Jika yang diketahui selisih, bagi dengan selisih bagian: selisih 3 - 2 = 1 bagian.",
+    "Menggabungkan a : b dan b : c: samakan angka b. Jika a : b = 1 : 2 dan b : c = 3 : 4, maka b disamakan menjadi 6, sehingga a : b : c = 3 : 6 : 8.",
+    "Rasio berubah karena anggota masuk: tulis kelompok sebagai kelipatan k, misalnya 2k dan 3k. Buat persamaan hanya untuk kelompok yang berubah."
+   ],
+   "rujukan": [1]
+  },
+  {
+   "judul": "Senilai dan berbalik nilai",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Tanya dulu: jika besaran pertama naik, besaran kedua naik atau turun? Jika ikut naik, itu senilai. Jika turun, itu berbalik nilai."
+   ],
+   "tabel": {
+    "kolom": ["Jenis", "Yang tetap", "Rumus", "Contoh"],
+    "baris": [
+     ["Senilai", "hasil bagi y/x", "a1/b1 = a2/b2", "Banyak barang dan total harga"],
+     ["Berbalik nilai", "hasil kali x.y", "a1 x b1 = a2 x b2", "Banyak pekerja dan lama kerja"]
+    ]
+   },
+   "butir": [
+    "Senilai: 4 pena 12.000, maka 1 pena 3.000 dan 7 pena 21.000.",
+    "Berbalik nilai: 6 orang selesai 8 hari, total 48 orang-hari. Untuk 4 orang: 48 : 4 = 12 hari.",
+    "Tiga besaran atau lebih: cari hasil satu satuan, misalnya produk per mesin per jam, lalu kalikan dengan jumlah mesin dan jam yang baru.",
+    "Proyek: pekerja x hari x jam per hari tetap, dengan syarat produktivitas sama. Jika sebagian sudah dikerjakan, hitung sisanya saja."
+   ],
+   "rujukan": [1]
+  },
+  {
+   "judul": "Rata-rata",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Rata-rata = jumlah data : banyak data. Kebalikannya lebih sering dipakai: jumlah data = rata-rata x banyak data."
+   ],
+   "butir": [
+    "Mencari data tambahan: rata-rata 3 nilai adalah 60, jumlahnya 180. Setelah data keempat rata-rata 65, jumlahnya 260. Data keempat = 260 - 180 = 80.",
+    "Rata-rata gabungan = (n1 x rata1 + n2 x rata2) : (n1 + n2). Kelompok yang lebih besar menarik rata-rata ke arahnya.",
+    "Cara cepat mencari perbandingan anggota: banyak anggota berbanding terbalik dengan jarak rata-ratanya ke rata-rata gabungan. Jika rata-rata 60 dan 90 menjadi 70, jaraknya 10 dan 20, sehingga banyak anggotanya 2 : 1."
+   ],
+   "rujukan": [1]
+  },
+  {
+   "judul": "Kecepatan",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Hubungan dasarnya s = v x t (jarak = kecepatan x waktu), sehingga v = s : t dan t = s : v. Waktu dalam jam bila kecepatan dalam km/jam. 2 jam 30 menit = 2,5 jam, bukan 2,3 jam."
+   ],
+   "tabel": {
+    "kolom": ["Keadaan", "Cara hitung"],
+    "baris": [
+     ["Kecepatan rata-rata", "total jarak : total waktu"],
+     ["Berpapasan, berangkat bersamaan dan berlawanan arah", "t = jarak : (v1 + v2)"],
+     ["Menyusul, searah", "t = selisih jarak : (v cepat - v lambat)"]
+    ]
+   },
+   "butir": [
+    "Kecepatan rata-rata bukan rata-rata dua kecepatan. Jika jarak tidak diberikan, pilih jarak yang mudah dibagi kedua kecepatan.",
+    "Waktu istirahat ikut dihitung bila soal menanyakan kecepatan rata-rata seluruh perjalanan termasuk istirahat.",
+    "Menyusul dengan jam berangkat berbeda: hitung dulu jarak yang sudah ditempuh pelaku pertama saat pelaku kedua berangkat."
+   ],
+   "rujukan": [1]
+  },
+  {
+   "judul": "Kerja bersama",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Jika seseorang menyelesaikan pekerjaan dalam a hari, lajunya 1/a pekerjaan per hari. Laju boleh dijumlahkan, waktu tidak. Untuk dua pelaku: 1/t = 1/a + 1/b."
+   ],
+   "butir": [
+    "Cara cepat: anggap total pekerjaan sebesar kelipatan persekutuan waktunya. Untuk 4 hari dan 12 hari, anggap 12 unit. Laju 3 dan 1 unit per hari, bersama 4 unit, selesai 3 hari.",
+    "Kerja bertahap: kurangi total unit dengan yang sudah selesai, lalu bagi sisanya dengan laju pelaku yang masih bekerja.",
+    "Mencari waktu satu pelaku: laju bersama dikurangi laju rekannya."
+   ],
+   "rujukan": [1]
+  },
+  {
+   "judul": "Peluang sederhana",
+   "label": "Pendalaman",
+   "paragraf": [
+    "P(A) = n(A) : n(S), yaitu banyak hasil yang dimaksud dibagi banyak seluruh hasil, bila setiap hasil berpeluang sama. Nilainya antara 0 dan 1."
+   ],
+   "tabel": {
+    "kolom": ["Bentuk", "Rumus"],
+    "baris": [
+     ["Bukan A", "1 - P(A)"],
+     ["A atau B, saling lepas", "P(A) + P(B)"],
+     ["A dan B, saling bebas", "P(A) x P(B)"]
+    ]
+   },
+   "butir": [
+    "Satu dadu bersisi enam: peluang muncul angka lebih dari 4 adalah {5, 6}, yaitu 2/6 = 1/3.",
+    "Jika dua kejadian bisa terjadi sekaligus, hitung anggotanya: n(A) + n(B) - n(keduanya), supaya tidak terhitung dua kali.",
+    "Tepat satu berhasil: hitung dua kemungkinan (pertama berhasil dan kedua gagal, atau sebaliknya), lalu jumlahkan."
+   ],
+   "rujukan": [1]
+  },
+  {
+   "judul": "Contoh gabungan",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Kerjakan sendiri dulu, lalu bandingkan baris demi baris."
+   ],
+   "tabel": {
+    "kolom": ["Soal", "Diketahui dan ditanya", "Langkah", "Jawab"],
+    "baris": [
+     ["Harga 150.000 diskon 30%. Berapa yang dibayar?", "Awal 150.000; bayar 70%", "0,7 x 150.000", "105.000"],
+     ["Modal 50.000, rugi 8%. Berapa harga jualnya?", "Jual 92% dari modal", "0,92 x 50.000", "46.000"],
+     ["Uang A : B = 3 : 5, total 64.000. Berapa uang B?", "8 bagian", "64.000 : 8 = 8.000; 5 x 8.000", "40.000"],
+     ["10 orang selesai 9 hari. Berapa hari untuk 15 orang?", "Berbalik nilai", "10 x 9 = 90; 90 : 15", "6 hari"],
+     ["Pergi 120 km pada 30 km/jam, pulang pada 60 km/jam. Rata-ratanya?", "Total jarak 240 km", "4 jam + 2 jam = 6 jam; 240 : 6", "40 km/jam"],
+     ["Pipa A penuh 10 jam, pipa B 40 jam. Bersama?", "Anggap isi 40 unit", "Laju 4 + 1 = 5; 40 : 5", "8 jam"],
+     ["Dua koin dilempar. Peluang minimal satu gambar?", "Lawannya: dua angka", "1 - (1/2 x 1/2)", "3/4"]
+    ]
+   },
+   "rujukan": [1]
+  }
+ ],
+ "jebakan": [
+  "Menjumlahkan diskon bertingkat: 30% lalu 10% bukan 40%.",
+  "Membagi persentase untung dengan harga jual padahal dasarnya harga beli.",
+  "Mengurangi persen dari harga akhir untuk mencari harga awal.",
+  "Memakai perbandingan senilai untuk pekerja dan waktu yang seharusnya berbalik nilai.",
+  "Merata-ratakan dua kecepatan atau dua rata-rata tanpa melihat bobotnya.",
+  "Menjumlahkan waktu kerja dua orang, bukan lajunya.",
+  "Menulis 2 jam 30 menit sebagai 2,3 jam.",
+  "Berhenti di hasil antara: nilai satu bagian, potongan harga, atau sisa waktu, padahal yang ditanya total.",
+  "Lupa mengurangi irisan pada peluang A atau B."
+ ],
+ "ringkasan": [
+  "Baca pertanyaannya dulu, samakan satuan, hitung, cek kewajaran.",
+  "Bayar setelah diskon p% = awal x (100 - p)/100. Untung rugi dihitung dari harga beli.",
+  "Rasio: cari satu bagian. Senilai: hasil bagi tetap. Berbalik nilai: hasil kali tetap.",
+  "Jumlah = rata-rata x banyak data. Kecepatan rata-rata = total jarak : total waktu.",
+  "Kerja bersama: jumlahkan laju. Peluang: hasil yang dimaksud : semua hasil."
+ ],
+ "sumber": [
+  {
+   "id": 1,
+   "judul": "Kepmen PANRB 674/2026 (dibaca dari salinan pihak ketiga; tautan ke portal JDIH Kementerian PANRB). Hanya untuk cakupan kisi-kisi",
+   "url": "https://jdih.menpan.go.id/",
+   "diakses": "2026-12-29"
+  },
+  {
+   "id": 2,
+   "judul": "Matematika untuk SMP/MTs Kelas VII (Pusat Perbukuan, Kemendikbudristek), hlm. 78; salinan Wayback, hanya sebagian berkas",
+   "url": "https://web.archive.org/web/20240708004320/https://static.buku.kemdikbud.go.id/content/pdf/bukuteks/kurikulum21/Matematika-BS-KLS-VII.pdf",
+   "diakses": "2026-12-29"
+  }
+ ]
+}

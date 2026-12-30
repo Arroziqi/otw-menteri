@@ -1,0 +1,200 @@
+{
+ "modul": "07",
+ "judul": "Sejarah Perjuangan & Nasionalisme",
+ "kompetensi": "nasionalisme",
+ "status": "terverifikasi",
+ "tujuan": [
+  "Menghubungkan cita-cita, tujuan, dan identitas nasional dengan rumusan UUD 1945 dan UU 24/2009.",
+  "Menjelaskan peran organisasi pergerakan nasional dan Sumpah Pemuda.",
+  "Mengurutkan peristiwa perlawanan, pendudukan Jepang, Proklamasi, dan mempertahankan kemerdekaan.",
+  "Menerapkan nilai nasionalisme dalam studi kasus."
+ ],
+ "peta": [
+  "Cita-cita dan tujuan nasional",
+  "Identitas nasional",
+  "Hari nasional",
+  "Perlawanan daerah",
+  "Kebangkitan nasional",
+  "Sumpah Pemuda",
+  "Pendudukan Jepang dan Proklamasi",
+  "Mempertahankan kemerdekaan",
+  "Kembali ke negara kesatuan"
+ ],
+ "bagian": [
+  {
+   "judul": "Cita-cita dan tujuan nasional",
+   "label": "Resmi",
+   "paragraf": [
+    "Kisi-kisi nasionalisme menurut Kepmen 674/2026: cinta tanah air; kesadaran berbangsa dan bernegara; penghargaan terhadap keberagaman; komitmen persatuan dan kesatuan; mewujudkan cita-cita dan tujuan nasional; mempertahankan identitas nasional.",
+    "Cita-cita nasional dalam Pembukaan UUD 1945 alinea kedua: negara Indonesia yang merdeka, bersatu, berdaulat, adil dan makmur."
+   ],
+   "butir": [
+    "Tujuan (alinea keempat): melindungi segenap bangsa dan seluruh tumpah darah Indonesia.",
+    "Memajukan kesejahteraan umum.",
+    "Mencerdaskan kehidupan bangsa.",
+    "Ikut melaksanakan ketertiban dunia berdasarkan kemerdekaan, perdamaian abadi, dan keadilan sosial."
+   ],
+   "rujukan": [1, 15]
+  },
+  {
+   "judul": "Identitas nasional",
+   "label": "Resmi",
+   "tabel": {
+    "kolom": ["Pasal UUD 1945", "Isi"],
+    "baris": [
+     ["35", "Bendera Negara ialah Sang Merah Putih."],
+     ["36", "Bahasa Negara ialah Bahasa Indonesia."],
+     ["36A", "Lambang Negara ialah Garuda Pancasila dengan semboyan Bhinneka Tunggal Ika."],
+     ["36B", "Lagu Kebangsaan ialah Indonesia Raya."],
+     ["36C", "Ketentuan lebih lanjut diatur dengan undang-undang."]
+    ]
+   },
+   "butir": [
+    "Asas UU 24/2009: persatuan, kedaulatan, kehormatan, kebangsaan, kebhinnekatunggalikaan, ketertiban, kepastian hukum, keseimbangan, keserasian, dan keselarasan (Pasal 2).",
+    "Tujuannya memperkuat persatuan, menjaga kehormatan yang menunjukkan kedaulatan, serta menciptakan ketertiban, kepastian, dan standardisasi (Pasal 3).",
+    "Bendera berbentuk empat persegi panjang, lebar dua pertiga panjang, merah di atas dan putih di bawah dengan ukuran sama (Pasal 4 ayat (1)).",
+    "Bahasa Indonesia bersumber dari bahasa yang diikrarkan dalam Sumpah Pemuda dan berfungsi sebagai jati diri bangsa, kebanggaan nasional, pemersatu suku bangsa, serta komunikasi antardaerah dan antarbudaya (Pasal 25).",
+    "Bahasa Indonesia wajib dipakai antara lain dalam peraturan perundang-undangan, dokumen resmi negara, pidato resmi pejabat negara di dalam dan luar negeri, serta sebagai bahasa pengantar pendidikan (Pasal 26 sampai 29).",
+    "Garuda menoleh ke kanan, perisai berupa jantung digantung dengan rantai pada leher, dan semboyan tertulis pada pita (Pasal 46).",
+    "Jumlah bulu Garuda: sayap masing-masing berbulu 17, ekor 8, pangkal ekor 19, dan leher 45 (Pasal 47 ayat (2)).",
+    "Indonesia Raya digubah oleh Wage Rudolf Supratman (Pasal 58 ayat (1)).",
+    "Lagu Kebangsaan wajib diperdengarkan antara lain untuk menghormati Presiden atau Wakil Presiden, saat pengibaran atau penurunan bendera dalam upacara, acara resmi pemerintah, dan pembukaan sidang paripurna MPR, DPR, DPRD, serta DPD (Pasal 59 ayat (1))."
+   ],
+   "rujukan": [1, 2]
+  },
+  {
+   "judul": "Hari nasional",
+   "label": "Pendalaman",
+   "tabel": {
+    "kolom": ["Tanggal", "Peringatan"],
+    "baris": [
+     ["2 Mei", "Pendidikan Nasional (Keppres 316/1959, diubah Keppres 67/1961)"],
+     ["20 Mei", "Kebangkitan Nasional (Keppres 316/1959)"],
+     ["5 Oktober", "Angkatan Perang (Keppres 316/1959)"],
+     ["28 Oktober", "Sumpah Pemuda (Keppres 316/1959)"],
+     ["10 November", "Pahlawan (Keppres 316/1959)"],
+     ["22 Desember", "Ibu (Keppres 316/1959)"],
+     ["19 Desember", "Bela Negara, merujuk pada terbentuknya PDRI 19 Desember 1948 (Keppres 28/2006)"],
+     ["1 Maret", "Penegakan Kedaulatan Negara, mengenang Serangan Umum 1 Maret 1949 (Keppres 2/2022)"]
+    ]
+   },
+   "butir": [
+    "Hari nasional dalam Keppres 316/1959 dan Hari Bela Negara bukan hari libur.",
+    "Menurut Keppres 2/2022, Serangan Umum 1 Maret digagas Sultan Hamengku Buwono IX, diperintahkan Jenderal Soedirman, serta disetujui dan digerakkan Soekarno dan Hatta."
+   ],
+   "rujukan": [4, 5, 6, 14]
+  },
+  {
+   "judul": "Perlawanan daerah",
+   "label": "Pendalaman",
+   "butir": [
+    "Pattimura (Thomas Matulessy) memimpin perlawanan di Maluku pada 1817, setelah Maluku kembali ke Belanda.",
+    "Perang Padri di Sumatera Barat dengan tokoh Tuanku Imam Bonjol, terbagi dalam periode 1821-1825, 1825-1830, dan 1830-1838.",
+    "Perang Diponegoro berlangsung 1825-1830.",
+    "Di Aceh, Teuku Umar gugur 11 Februari 1899 di Meulaboh, dan Cut Nya Din kemudian ditangkap lalu diasingkan ke Jawa Barat."
+   ],
+   "rujukan": [8]
+  },
+  {
+   "judul": "Kebangkitan nasional",
+   "label": "Pendalaman",
+   "butir": [
+    "Budi Utomo berdiri 20 Mei 1908 oleh Dr. Soetomo dan mahasiswa STOVIA, dengan Wahidin Sudirohusodo sebagai penggagas.",
+    "Sarekat Dagang Islam yang terkait dengan H. Samanhudi menjadi Sarekat Islam, dipimpin HOS Tjokroaminoto.",
+    "Indische Partij berdiri 25 Desember 1912 oleh Tiga Serangkai: Douwes Dekker, Suwardi Suryaningrat (Ki Hajar Dewantara), dan Cipto Mangunkusumo. Organisasi ini disebut partai pertama.",
+    "Indische Vereeniging dibentuk mahasiswa di Belanda pada 1908 dan kemudian memakai nama Indonesia."
+   ],
+   "rujukan": [7, 8]
+  },
+  {
+   "judul": "Sumpah Pemuda",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Kongres Pemuda I berlangsung pada 1926. Kongres Pemuda II diadakan PPPI di Jakarta pada 27-28 Oktober 1928. Rapat penutupnya di Indonesische Clubgebouw, Jalan Kramat Raya 106, dan lagu Indonesia Raya diperdengarkan dalam kongres."
+   ],
+   "tabel": {
+    "kolom": ["Jabatan", "Nama (organisasi)"],
+    "baris": [
+     ["Ketua", "Soegondo Djojopoespito (PPPI)"],
+     ["Wakil ketua", "R.M. Djoko Marsaid (Jong Java)"],
+     ["Sekretaris", "Mohammad Yamin (Jong Sumatranen Bond)"],
+     ["Bendahara", "Amir Sjarifuddin (Jong Bataks Bond)"]
+    ]
+   },
+   "butir": [
+    "Ikrar pertama: bertumpah darah satu, tanah Indonesia.",
+    "Ikrar kedua: berbangsa satu, bangsa Indonesia.",
+    "Ikrar ketiga: menjunjung bahasa persatuan, bahasa Indonesia."
+   ],
+   "rujukan": [9]
+  },
+  {
+   "judul": "Pendudukan Jepang dan Proklamasi",
+   "label": "Pendalaman",
+   "butir": [
+    "Belanda menyerah kepada Jepang pada 8 Maret 1942 di Kalijati, Subang; Jepang diwakili Imamura.",
+    "PETA resmi berdiri 3 Oktober 1943. Perlawanan PETA di Blitar dipimpin Supriyadi dan dapat dipadamkan.",
+    "Pada 16 Agustus 1945 pukul 04.00, golongan muda membawa Soekarno dan Hatta ke Rengasdengklok untuk menjauhkan keduanya dari pengaruh Jepang.",
+    "Achmad Soebardjo dan Wikana sepakat proklamasi diadakan di Jakarta, lalu Soebardjo menjemput Soekarno dan Hatta.",
+    "Naskah disusun 17 Agustus dini hari di rumah Laksamana Maeda oleh Soekarno, Hatta, dan Soebardjo; Soekarno yang menulis.",
+    "Sukarni mengusulkan Soekarno dan Hatta menandatangani atas nama bangsa Indonesia; naskah diketik Sayuti Melik.",
+    "Proklamasi dibacakan di Jalan Pegangsaan Timur 56 pukul 10.00 WIB; bendera dikibarkan Latief Hendraningrat dan S. Suhud."
+   ],
+   "rujukan": [10, 11]
+  },
+  {
+   "judul": "Mempertahankan kemerdekaan",
+   "label": "Pendalaman",
+   "butir": [
+    "Pasukan Inggris di bawah Brigjen Mallaby masuk Surabaya 25 Oktober 1945. Setelah Mallaby terbunuh, keluar ultimatum Mansergh 9 November, disusul serangan 10 November 1945.",
+    "Perundingan Linggarjati dimulai 10 November 1946 dengan penengah Lord Killearn dan disetujui 25 Maret 1947. Belanda mengakui de facto Jawa, Sumatera, dan Madura; disepakati pembentukan RIS dan Uni Indonesia-Belanda.",
+    "Agresi Militer I terjadi 21 Juli 1947.",
+    "Perundingan Renville dilakukan di atas kapal USS Renville. Wilayah RI yang diakui hanya Jawa Tengah, Yogyakarta, dan Sumatera, ada garis demarkasi, dan TNI ditarik dari kantong-kantong.",
+    "Pada Agresi Militer II, 19 Desember 1948, Yogyakarta diduduki dan Soekarno-Hatta ditawan. Mandat lewat radiogram diberikan kepada Sjafruddin Prawiranegara di Sumatera untuk memimpin PDRI; mandat dikembalikan 13 Juli 1949.",
+    "Persetujuan Roem-Royen ditandatangani 7 Mei 1949 oleh Mohammad Roem dan Van Royen.",
+    "Konferensi Meja Bundar di Den Haag berlangsung 23 Agustus sampai 2 November 1949; delegasi RI dipimpin Hatta.",
+    "Pengakuan kedaulatan 27 Desember 1949 dilakukan di Belanda dan Jakarta; bentuk negara saat itu RIS."
+   ],
+   "rujukan": [12, 13]
+  },
+  {
+   "judul": "Kembali ke negara kesatuan",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Konferensi RIS, RI, dan NIT pada Mei 1950 menyetujui pembubaran RIS dan pembentukan NKRI. UU RIS 7/1950 tanggal 15 Agustus 1950 mengubah Konstitusi RIS menjadi UUDS 1950, yang berlaku 17 Agustus 1950. Sejak itu negara kembali berbentuk kesatuan."
+   ],
+   "rujukan": [3, 13]
+  }
+ ],
+ "jebakan": [
+  "Cita-cita nasional ada di alinea kedua, sedangkan tujuan negara ada di alinea keempat Pembukaan UUD 1945.",
+  "Ikrar ketiga Sumpah Pemuda berbunyi menjunjung bahasa persatuan, bukan mengaku berbahasa satu.",
+  "Pengakuan kedaulatan 27 Desember 1949 menghasilkan RIS; negara kesatuan baru kembali pada 17 Agustus 1950.",
+  "Linggarjati mengakui de facto Jawa, Sumatera, dan Madura; dalam Renville wilayah RI yang diakui lebih sempit.",
+  "Hari Bela Negara merujuk pada PDRI (19 Desember), sedangkan Hari Penegakan Kedaulatan Negara merujuk pada Serangan Umum 1 Maret."
+ ],
+ "ringkasan": [
+  "Cita-cita: merdeka, bersatu, berdaulat, adil dan makmur.",
+  "Identitas nasional: Merah Putih, bahasa Indonesia, Garuda Pancasila, Bhinneka Tunggal Ika, dan Indonesia Raya.",
+  "Budi Utomo berdiri 20 Mei 1908; Sumpah Pemuda lahir dari Kongres Pemuda II, 27-28 Oktober 1928.",
+  "Proklamasi dibacakan 17 Agustus 1945 di Jalan Pegangsaan Timur 56.",
+  "Kemerdekaan dipertahankan lewat pertempuran dan perundingan; negara kesatuan kembali pada 17 Agustus 1950."
+ ],
+ "sumber": [
+  { "id": 1, "judul": "UUD 1945 (Satu Naskah)", "url": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf", "diakses": "2026-12-29" },
+  { "id": 2, "judul": "UU 24/2009 tentang Bendera, Bahasa, dan Lambang Negara, serta Lagu Kebangsaan", "url": "https://peraturan.bpk.go.id/Download/27970/UU%20Nomor%2024%20Tahun%202009.pdf", "diakses": "2026-12-29" },
+  { "id": 3, "judul": "UU RIS 7/1950", "url": "https://peraturan.bpk.go.id/Download/27229/UU%20Nomor%207%20Tahun%201950.pdf", "diakses": "2026-12-29" },
+  { "id": 4, "judul": "Keputusan Presiden Nomor 316 Tahun 1959 (salinan Wikisumber)", "url": "https://id.wikisource.org/wiki/Pembaharuan_Keputusan_Presiden_Republik_Indonesia_Nomor_316_Tahun_1959", "diakses": "2026-12-29" },
+  { "id": 5, "judul": "Keputusan Presiden Nomor 28 Tahun 2006", "url": "https://peraturan.bpk.go.id/Download/44973/Keputusan_Presiden_No_28_th_2006.pdf", "diakses": "2026-12-29" },
+  { "id": 6, "judul": "Keputusan Presiden Nomor 2 Tahun 2022", "url": "https://peraturan.go.id/files/keppres-no-2-tahun-2022.pdf", "diakses": "2026-12-29" },
+  { "id": 7, "judul": "Modul Sejarah Indonesia XI KD 3.7: organisasi pergerakan (Direktorat SMA, 2020)", "url": "https://repositori.kemendikdasmen.go.id/21684/1/XI_Sejarah_KD-3.7_Final.pdf", "diakses": "2026-12-29" },
+  { "id": 8, "judul": "Modul Sejarah Paket C 6", "url": "https://emodul.kemendikdasmen.go.id/C-Sejarah-6/C-Sejarah-6.pdf", "diakses": "2026-12-29" },
+  { "id": 9, "judul": "Modul Sejarah Indonesia XI KD 3.4: Sumpah Pemuda (Direktorat SMA, 2020)", "url": "https://repositori.kemendikdasmen.go.id/21997/1/XI_Sejarah-Indonesia_KD-3.4_Final.pdf", "diakses": "2026-12-29" },
+  { "id": 10, "judul": "Modul Sejarah Indonesia XI KD 3.5: pendudukan Jepang (Direktorat SMA, 2020)", "url": "https://repositori.kemendikdasmen.go.id/20224/1/Kelas%20XI_Sejarah%20Indonesia_KD%203.5.pdf", "diakses": "2026-12-29" },
+  { "id": 11, "judul": "Modul Sejarah Indonesia XI KD 3.7: Proklamasi (Direktorat SMA, 2020)", "url": "https://repositori.kemendikdasmen.go.id/21991/1/XI_Sejarah-Indonesia_KD-3.7_Final.pdf", "diakses": "2026-12-29" },
+  { "id": 12, "judul": "Modul Sejarah Indonesia XI KD 3.10: mempertahankan kemerdekaan (Direktorat SMA, 2020)", "url": "https://repositori.kemendikdasmen.go.id/21976/1/XI_Sejarah-Indonesia_KD-3.10_Final.pdf", "diakses": "2026-12-29" },
+  { "id": 13, "judul": "Modul Sejarah Indonesia XII KD 3.3 (Direktorat SMA, 2020)", "url": "https://repositori.kemendikdasmen.go.id/21960/1/XII_Sejarah-Indonesia_KD-3.3_final.pdf", "diakses": "2026-12-29" },
+  { "id": 14, "judul": "Keputusan Presiden Nomor 67 Tahun 1961", "url": "https://peraturan.bpk.go.id/Download/153063/Keppres%20No%2067%20Tahun%201961.pdf", "diakses": "2026-12-29" },
+  { "id": 15, "judul": "Kepmen PANRB 674/2026 (salinan pihak ketiga; catatan resmi ada di jdih.menpan.go.id)", "url": "https://media.pejuangpns.com/dokumen/formasi-cpns-2026/kepmenpanrb-674-2026-fd9ae6ee6a8f.pdf", "diakses": "2026-12-29" }
+ ]
+}

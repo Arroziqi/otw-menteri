@@ -1,0 +1,14 @@
+---
+import BaseLayout from '../components/templates/BaseLayout.astro';
+import { DataTable } from '../components/molecules/DataTable';
+import { SourceList } from '../components/molecules/SourceList';
+import ujian from '../content/data/ujian.json';
+---
+<BaseLayout title="Info ujian">
+  <h1>Info ujian</h1>
+  <p class="redup">{ujian.formasi} · SKD 2–21 Februari 2027</p>
+  <section class="kartu"><h2>SKD: 110 soal, 100 menit</h2><DataTable {...ujian.tes} /><p>Jawab semua: tidak ada nilai minus.</p></section>
+  <section class="kartu"><h2>Nilai akhir Kemenkeu</h2><DataTable {...ujian.akhir} /></section>
+  <section class="kartu"><h2>Jadwal belajar</h2><DataTable {...ujian.jadwal} /></section>
+  <section class="kartu"><h2>Sumber</h2><SourceList sumber={ujian.sumber} /></section>
+</BaseLayout>

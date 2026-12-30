@@ -1,0 +1,9 @@
+---
+import BaseLayout from '../components/templates/BaseLayout.astro';
+import { ErrorLog } from '../components/organisms/ErrorLog';
+---
+<BaseLayout title="Catatan salah">
+  <h1>Ulang yang salah</h1>
+  <p class="redup">Ketuk kartu untuk melihat jawaban. Soal hilang dari daftar setelah dijawab tepat.</p>
+  <ErrorLog client:only="react" />
+</BaseLayout>

@@ -1,0 +1,166 @@
+{
+  "judul": "Modul 01 · Sejarah Lahirnya Pancasila",
+  "menit": 18,
+  "soal": [
+    {
+      "id": "01-01", "tes": "TWK", "modul": "01", "kompetensi": "empat konsensus kebangsaan", "tingkat": "dasar",
+      "soal": "Siapakah ketua BPUPK?",
+      "opsi": { "A": "Ir. Soekarno", "B": "dr. K.R.T. Radjiman Wediodiningrat", "C": "R.P. Soeroso", "D": "Drs. Mohammad Hatta", "E": "Mr. Soepomo" },
+      "kunci": "B",
+      "alasan": { "A": "Soekarno adalah ketua PPKI.", "B": "Benar, Radjiman adalah ketua BPUPK.", "C": "Soeroso adalah salah satu ketua muda.", "D": "Hatta adalah wakil ketua PPKI.", "E": "Soepomo berpidato pada 31 Mei, bukan ketua." },
+      "sumber": "BPIP-ANRI, Naskah Sumber Arsip Dasar Negara I, hlm. 40"
+    },
+    {
+      "id": "01-02", "tes": "TWK", "modul": "01", "kompetensi": "empat konsensus kebangsaan", "tingkat": "dasar",
+      "soal": "Dalam pidato 1 Juni 1945, gagasan lima sila dapat diperas menjadi Ekasila, yaitu ...",
+      "opsi": { "A": "socio-nationalisme", "B": "socio-democratie", "C": "ketuhanan", "D": "gotong royong", "E": "musyawarah mufakat" },
+      "kunci": "D",
+      "alasan": { "A": "Socio-nationalisme adalah unsur Trisila.", "B": "Socio-democratie adalah unsur Trisila.", "C": "Ketuhanan adalah unsur Trisila.", "D": "Benar, Ekasila adalah gotong royong.", "E": "Mufakat adalah salah satu dari lima prinsip, bukan Ekasila." },
+      "sumber": "BPIP-ANRI, Naskah Sumber Arsip Dasar Negara I, hlm. 215-216"
+    },
+    {
+      "id": "01-03", "tes": "TWK", "modul": "01", "kompetensi": "empat konsensus kebangsaan", "tingkat": "dasar",
+      "soal": "Keputusan Presiden yang menetapkan 1 Juni sebagai Hari Lahir Pancasila adalah ...",
+      "opsi": { "A": "Keppres Nomor 24 Tahun 2016", "B": "Keppres Nomor 18 Tahun 2008", "C": "Keppres Nomor 24 Tahun 2008", "D": "Keppres Nomor 18 Tahun 2016", "E": "Keppres Nomor 12 Tahun 2016" },
+      "kunci": "A",
+      "alasan": { "A": "Benar, ditetapkan pada 1 Juni 2016.", "B": "Keppres ini menetapkan Hari Konstitusi.", "C": "Tahunnya salah.", "D": "Nomornya salah.", "E": "Nomornya salah." },
+      "sumber": "Keppres 24/2016"
+    },
+    {
+      "id": "01-04", "tes": "TWK", "modul": "01", "kompetensi": "empat konsensus kebangsaan", "tingkat": "dasar",
+      "soal": "Rancangan Pembukaan yang dihasilkan Panitia Sembilan bertanggal ...",
+      "opsi": { "A": "29 Mei 1945", "B": "1 Juni 1945", "C": "10 Juli 1945", "D": "18 Agustus 1945", "E": "22 Juni 1945" },
+      "kunci": "E",
+      "alasan": { "A": "Ini hari pertama sidang pertama BPUPK.", "B": "Ini tanggal pidato Soekarno.", "C": "Ini awal sidang kedua BPUPK.", "D": "Ini tanggal rumusan final.", "E": "Benar, Piagam Jakarta bertanggal 22 Juni 1945." },
+      "sumber": "BPIP-ANRI, Naskah Sumber Arsip Dasar Negara II, hlm. 56-57"
+    },
+    {
+      "id": "01-05", "tes": "TWK", "modul": "01", "kompetensi": "empat konsensus kebangsaan", "tingkat": "dasar",
+      "soal": "Nama Jepang untuk BPUPK adalah ...",
+      "opsi": { "A": "Dokuritu Zyunbi Iinkai", "B": "Tyuuoo Sangi-in", "C": "Dokuritu Zyunbi Tyoosa Kai", "D": "Jawa Hokokai", "E": "Gunseikan" },
+      "kunci": "C",
+      "alasan": { "A": "Ini nama Jepang untuk PPKI.", "B": "Ini nama dewan yang gedungnya dipakai untuk sidang.", "C": "Benar.", "D": "Kantornya menjadi tempat pertemuan 22 Juni.", "E": "Ini pejabat yang mengeluarkan maklumat pembentukan BPUPK." },
+      "sumber": "BPIP-ANRI, Naskah Sumber Arsip Dasar Negara I, hlm. 22"
+    },
+    {
+      "id": "01-06", "tes": "TWK", "modul": "01", "kompetensi": "empat konsensus kebangsaan", "tingkat": "aplikasi",
+      "soal": "Manakah urutan lima prinsip yang dikemukakan Soekarno pada 1 Juni 1945?",
+      "opsi": { "A": "Ketuhanan, Kemanusiaan, Persatuan, Kerakyatan, Keadilan sosial", "B": "Ketuhanan, Peri-kemanusiaan, Kebangsaan, Kerakyatan, Keadilan sosial", "C": "Kebangsaan, Internasionalisme, Mufakat, Kesejahteraan sosial, Ketuhanan", "D": "Kebangsaan, Mufakat, Internasionalisme, Ketuhanan, Kesejahteraan sosial", "E": "Internasionalisme, Kebangsaan, Mufakat, Ketuhanan, Kesejahteraan sosial" },
+      "kunci": "C",
+      "alasan": { "A": "Ini pola urutan rumusan final.", "B": "Ini urutan Mukaddimah UUDS 1950.", "C": "Benar, sesuai pidato 1 Juni.", "D": "Urutan kedua sampai kelima tertukar.", "E": "Kebangsaan seharusnya pertama." },
+      "sumber": "BPIP-ANRI, Naskah Sumber Arsip Dasar Negara I, hlm. 38"
+    },
+    {
+      "id": "01-07", "tes": "TWK", "modul": "01", "kompetensi": "empat konsensus kebangsaan", "tingkat": "aplikasi",
+      "soal": "Seorang guru menampilkan urutan: Ketuhanan Yang Maha Esa, peri-kemanusiaan, kebangsaan, kerakyatan, keadilan sosial. Rumusan itu terdapat dalam ...",
+      "opsi": { "A": "Mukaddimah UUDS 1950", "B": "Pembukaan UUD 1945", "C": "Piagam Jakarta 22 Juni 1945", "D": "pidato Soekarno 1 Juni 1945", "E": "pidato Yamin 29 Mei 1945" },
+      "kunci": "A",
+      "alasan": { "A": "Benar, ini rumusan Mukaddimah UUDS 1950.", "B": "Sila ketiga Pembukaan UUD 1945 adalah Persatuan Indonesia.", "C": "Sila pertamanya memuat tujuh kata.", "D": "Urutan pertamanya Kebangsaan.", "E": "Notula arsip pidato Yamin tidak memuat urutan ini." },
+      "sumber": "UU 7/1950 (Mukaddimah UUDS 1950)"
+    },
+    {
+      "id": "01-08", "tes": "TWK", "modul": "01", "kompetensi": "empat konsensus kebangsaan", "tingkat": "aplikasi",
+      "soal": "Kelompok tokoh berikut yang seluruhnya mewakili golongan Islam dalam Panitia Sembilan adalah ...",
+      "opsi": { "A": "Wachid Hasjim, Agus Salim, Ahmad Soebardjo", "B": "Kahar Moezakkir, Abikoesno, A.A. Maramis", "C": "Agus Salim, Mohammad Hatta, Kahar Moezakkir", "D": "Abikoesno, Wachid Hasjim, M. Yamin", "E": "Agus Salim, Kahar Moezakkir, Abikoesno" },
+      "kunci": "E",
+      "alasan": { "A": "Soebardjo dari golongan kebangsaan.", "B": "Maramis dari golongan kebangsaan.", "C": "Hatta dari golongan kebangsaan.", "D": "Yamin dari golongan kebangsaan.", "E": "Benar, ketiganya golongan Islam bersama Wachid Hasjim." },
+      "sumber": "Materi Empat Pilar Pusdik MK, hlm. 18"
+    },
+    {
+      "id": "01-09", "tes": "TWK", "modul": "01", "kompetensi": "empat konsensus kebangsaan", "tingkat": "aplikasi",
+      "soal": "Peserta diskusi ingin mengutip isi usul Soepomo pada 31 Mei 1945 sesuai arsip. Pernyataan yang tepat adalah ...",
+      "opsi": { "A": "Ia mengusulkan nama Panca Dharma untuk lima dasar negara", "B": "Ia mengusulkan negara integralistik yang menekankan persatuan", "C": "Ia mengusulkan Trisila yang dapat diperas menjadi Ekasila", "D": "Ia mengusulkan tujuh kata sebagai bagian sila pertama", "E": "Ia mengusulkan negara yang berpihak pada golongan terbesar" },
+      "kunci": "B",
+      "alasan": { "A": "Panca Dharma adalah nama yang ditolak Soekarno.", "B": "Benar, negara bersatu dengan seluruh rakyat dan mengatasi golongan.", "C": "Trisila dan Ekasila berasal dari pidato Soekarno.", "D": "Tujuh kata muncul dalam rancangan 22 Juni.", "E": "Negara integralistik mengatasi seluruh golongan." },
+      "sumber": "BPIP-ANRI, Naskah Sumber Arsip Dasar Negara I, hlm. 44"
+    },
+    {
+      "id": "01-10", "tes": "TWK", "modul": "01", "kompetensi": "empat konsensus kebangsaan", "tingkat": "aplikasi",
+      "soal": "Urutan peristiwa yang benar adalah ...",
+      "opsi": { "A": "Piagam Jakarta, pidato 1 Juni, sidang kedua BPUPK, pembentukan PPKI", "B": "Pidato 1 Juni, sidang kedua BPUPK, Piagam Jakarta, pembentukan PPKI", "C": "Pidato 1 Juni, Piagam Jakarta, pembentukan PPKI, sidang kedua BPUPK", "D": "Pidato 1 Juni, Piagam Jakarta, sidang kedua BPUPK, pembentukan PPKI", "E": "Sidang kedua BPUPK, pidato 1 Juni, Piagam Jakarta, pembentukan PPKI" },
+      "kunci": "D",
+      "alasan": { "A": "Pidato 1 Juni mendahului Piagam Jakarta.", "B": "Piagam Jakarta disusun sebelum sidang kedua.", "C": "Sidang kedua berlangsung sebelum PPKI dibentuk.", "D": "Benar: 1 Juni, 22 Juni, 10-17 Juli, lalu 7 Agustus.", "E": "Sidang kedua berlangsung pada Juli." },
+      "sumber": "BPIP-ANRI, Naskah Sumber Arsip Dasar Negara II, hlm. 49 dan 56-57; Materi Pusdik MK, hlm. 23"
+    },
+    {
+      "id": "01-11", "tes": "TWK", "modul": "01", "kompetensi": "empat konsensus kebangsaan", "tingkat": "aplikasi",
+      "soal": "Pada pemungutan suara tentang bentuk negara tanggal 10 Juli 1945, pilihan yang memperoleh suara terbanyak beserta jumlahnya adalah ...",
+      "opsi": { "A": "republik, 55 suara", "B": "kerajaan, 55 suara", "C": "republik, 64 suara", "D": "republik, 38 suara", "E": "kerajaan, 64 suara" },
+      "kunci": "A",
+      "alasan": { "A": "Benar, 55 dari 64 yang hadir memilih republik.", "B": "Kerajaan hanya memperoleh 6 suara.", "C": "64 adalah jumlah yang hadir.", "D": "38 adalah jumlah anggota pada pertemuan 22 Juni.", "E": "Kerajaan hanya 6 suara; 64 adalah jumlah hadir." },
+      "sumber": "BPIP-ANRI, Naskah Sumber Arsip Dasar Negara II, hlm. 75"
+    },
+    {
+      "id": "01-12", "tes": "TWK", "modul": "01", "kompetensi": "empat konsensus kebangsaan", "tingkat": "aplikasi",
+      "soal": "Sekolah merencanakan peringatan sesuai Keppres 24/2016. Pernyataan yang tepat tentang 1 Juni adalah ...",
+      "opsi": { "A": "diperingati sebagai Hari Konstitusi dan hari libur nasional", "B": "diperingati sebagai Hari Lahir Pancasila, tetapi bukan hari libur", "C": "diperingati sebagai Hari Lahir Pancasila dan hari libur nasional", "D": "diperingati sebagai hari Piagam Jakarta dan hari libur nasional", "E": "diperingati sebagai Hari Konstitusi, tetapi bukan hari libur" },
+      "kunci": "C",
+      "alasan": { "A": "Hari Konstitusi adalah 18 Agustus.", "B": "Diktum kedua menetapkannya sebagai libur nasional.", "C": "Benar, sesuai diktum pertama sampai ketiga.", "D": "Piagam Jakarta bertanggal 22 Juni.", "E": "1 Juni bukan Hari Konstitusi." },
+      "sumber": "Keppres 24/2016, diktum pertama sampai ketiga"
+    },
+    {
+      "id": "01-13", "tes": "TWK", "modul": "01", "kompetensi": "empat konsensus kebangsaan", "tingkat": "hots",
+      "soal": "Dalam diskusi, Rani menyatakan Pancasila lahir hanya pada 1 Juni, sedangkan Dimas menyatakan hanya pada 18 Agustus. Sikap yang paling sesuai dengan konsiderans Keppres 24/2016 adalah ...",
+      "opsi": { "A": "mendukung Rani karena rumusan 22 Juni dan 18 Agustus tidak terkait", "B": "mendukung Dimas karena pidato 1 Juni hanya pendapat pribadi", "C": "menyatakan 22 Juni sebagai satu-satunya tanggal yang sah", "D": "menunda kesimpulan karena ketiga tanggal saling meniadakan", "E": "menjelaskan 1 Juni, 22 Juni, dan 18 Agustus sebagai satu kesatuan proses" },
+      "kunci": "E",
+      "alasan": { "A": "Konsiderans justru mengaitkan ketiganya.", "B": "Keppres menetapkan 1 Juni sebagai Hari Lahir Pancasila.", "C": "Keppres tidak menetapkan 22 Juni sebagai satu-satunya tanggal.", "D": "Konsiderans tidak menyatakan ketiganya saling meniadakan.", "E": "Benar, sesuai konsiderans Keppres." },
+      "sumber": "Keppres 24/2016, konsiderans"
+    },
+    {
+      "id": "01-14", "tes": "TWK", "modul": "01", "kompetensi": "empat konsensus kebangsaan", "tingkat": "hots",
+      "soal": "Menjelang sidang PPKI 18 Agustus 1945 muncul keberatan warga Indonesia bagian Timur terhadap rumusan sila pertama. Menurut Memoir Hatta, langkah yang ditempuh Hatta dan alasannya adalah ...",
+      "opsi": { "A": "mempertahankan tujuh kata demi menghormati hasil Panitia Sembilan", "B": "mendekati tokoh Islam agar tujuh kata diganti demi persatuan", "C": "menunda pengesahan rumusan sampai ada pemungutan suara rakyat", "D": "mengembalikan urutan sila sesuai pidato 1 Juni demi persatuan", "E": "membentuk kembali Panitia Delapan untuk menyusun rumusan baru" },
+      "kunci": "B",
+      "alasan": { "A": "Tujuh kata justru diganti.", "B": "Benar, diganti menjadi Ketuhanan Yang Maha Esa demi persatuan.", "C": "Sumber tidak menyebut pemungutan suara rakyat.", "D": "Rumusan final tidak kembali ke urutan 1 Juni.", "E": "Panitia Delapan dibentuk pada akhir sidang pertama BPUPK, bukan saat itu." },
+      "sumber": "Materi Empat Pilar Pusdik MK, hlm. 21; BPIP-ANRI, Naskah Sumber Arsip Dasar Negara II, hlm. 17"
+    },
+    {
+      "id": "01-15", "tes": "TWK", "modul": "01", "kompetensi": "empat konsensus kebangsaan", "tingkat": "hots",
+      "soal": "Seorang siswa menulis: \"Rumusan lima asas Yamin yang populer pasti merupakan kutipan notula autentik 29 Mei 1945.\" Koreksi yang paling tepat adalah ...",
+      "opsi": { "A": "benar, karena versi panjang pidato itu ditemukan di Koleksi Yamin", "B": "benar, karena versi panjang pidato itu ada dalam arsip Pringgodigdo", "C": "salah, karena Yamin tidak pernah berpidato pada sidang pertama", "D": "salah, karena rumusan populer itu bersumber dari buku Yamin tahun 1959", "E": "salah, karena rumusan populer itu berasal dari pidato Soepomo" },
+      "kunci": "D",
+      "alasan": { "A": "Versi panjang tidak ditemukan di Koleksi Yamin.", "B": "Versi panjang tidak ditemukan di arsip Pringgodigdo.", "C": "Notula mencatat pidato Yamin pada 29 Mei.", "D": "Benar, sumbernya buku 1959, bukan notula autentik.", "E": "Soepomo berpidato pada 31 Mei dan bukan sumber rumusan itu." },
+      "sumber": "BPIP-ANRI, Naskah Sumber Arsip Dasar Negara II, hlm. 17; Arsip Dasar Negara I, hlm. 42"
+    },
+    {
+      "id": "01-16", "tes": "TWK", "modul": "01", "kompetensi": "empat konsensus kebangsaan", "tingkat": "hots",
+      "soal": "Sebuah tim membandingkan hasil sidang BPUPK 16 Juli 1945 dengan naskah asli UUD 1945 tentang syarat presiden. Kesimpulan yang tepat adalah ...",
+      "opsi": { "A": "keduanya sama-sama mensyaratkan presiden beragama Islam", "B": "keduanya sama-sama tidak mensyaratkan presiden orang Indonesia asli", "C": "syarat agama Islam baru muncul dalam naskah asli UUD 1945", "D": "syarat orang Indonesia asli dihapus dalam naskah asli UUD 1945", "E": "syarat beragama Islam yang diterima 16 Juli tidak ada dalam naskah asli" },
+      "kunci": "E",
+      "alasan": { "A": "Pasal 6 ayat (1) tidak memuat syarat agama.", "B": "Keduanya memuat syarat orang Indonesia asli.", "C": "Syarat agama diterima pada 16 Juli dan tidak ada di naskah asli.", "D": "Pasal 6 ayat (1) tetap mensyaratkan orang Indonesia asli.", "E": "Benar, Pasal 6 ayat (1) hanya menyebut orang Indonesia asli." },
+      "sumber": "BPIP-ANRI, Naskah Sumber Arsip Dasar Negara II, hlm. 141; UUD 1945 naskah asli Pasal 6 ayat (1)"
+    },
+    {
+      "id": "01-17", "tes": "TWK", "modul": "01", "kompetensi": "empat konsensus kebangsaan", "tingkat": "hots",
+      "soal": "Perbedaan pandangan golongan Islam dan kebangsaan soal agama dan negara muncul pada masa reses. Penanganan pada 22 Juni 1945 adalah ...",
+      "opsi": { "A": "menyerahkan keputusan kepada ketua BPUPK seorang diri", "B": "membentuk Panitia Sembilan yang memuat kedua golongan", "C": "membentuk panitia yang hanya berisi golongan kebangsaan", "D": "menghapus pembahasan agama dari rancangan Pembukaan", "E": "menyerahkan pembahasan kepada PPKI yang dipimpin Soekarno" },
+      "kunci": "B",
+      "alasan": { "A": "Sumber tidak menyebut keputusan tunggal ketua.", "B": "Benar, komposisinya 5 kebangsaan dan 4 Islam.", "C": "Panitia Sembilan memuat kedua golongan.", "D": "Rancangan 22 Juni justru memuat tujuh kata.", "E": "PPKI baru menggantikan BPUPK pada 7 Agustus." },
+      "sumber": "BPIP-ANRI, Naskah Sumber Arsip Dasar Negara II, hlm. 56; Materi Pusdik MK, hlm. 18"
+    },
+    {
+      "id": "01-18", "tes": "TWK", "modul": "01", "kompetensi": "empat konsensus kebangsaan", "tingkat": "hots",
+      "soal": "Panitia museum menyusun label: \"Panitia Delapan dan Panitia Sembilan adalah badan yang sama.\" Bukti paling tepat untuk mengoreksinya adalah ...",
+      "opsi": { "A": "keduanya diketuai Mohammad Hatta, tetapi bersidang di kota berbeda", "B": "Panitia Delapan dibentuk PPKI, sedangkan Panitia Sembilan dibentuk BPUPK", "C": "Panitia Delapan menyusun Piagam Jakarta, Panitia Sembilan menampung usul", "D": "Panitia Delapan dibentuk akhir sidang pertama, Panitia Sembilan pada 22 Juni", "E": "Panitia Delapan hanya golongan Islam, Panitia Sembilan hanya kebangsaan" },
+      "kunci": "D",
+      "alasan": { "A": "Keduanya diketuai Soekarno.", "B": "Panitia Delapan dibentuk Radjiman sebagai ketua BPUPK.", "C": "Piagam Jakarta dihasilkan Panitia Sembilan.", "D": "Benar, waktu pembentukan dan susunannya berbeda.", "E": "Keduanya memuat kedua golongan." },
+      "sumber": "BPIP-ANRI, Naskah Sumber Arsip Dasar Negara II, hlm. 53 dan 56"
+    },
+    {
+      "id": "01-19", "tes": "TWK", "modul": "01", "kompetensi": "empat konsensus kebangsaan", "tingkat": "hots",
+      "soal": "Perhatikan rumusan 22 Juni dan 18 Agustus 1945. Analisis yang tepat tentang perubahan sila pertama dan kaitannya dengan Pasal 29 ayat (1) UUD 1945 adalah ...",
+      "opsi": { "A": "tujuh kata dipertahankan dalam sila pertama dan Pasal 29 ayat (1)", "B": "tujuh kata dihapus dari sila pertama, tetapi masuk ke Pasal 29 ayat (1)", "C": "sila pertama dan Pasal 29 ayat (1) memuat Ketuhanan Yang Maha Esa", "D": "sila pertama berubah menjadi Ketuhanan yang berkebudayaan", "E": "sila pertama dipindahkan ke urutan kelima dalam Pembukaan" },
+      "kunci": "C",
+      "alasan": { "A": "Rumusan 18 Agustus tidak memuat tujuh kata.", "B": "Pasal 29 ayat (1) tidak memuat tujuh kata.", "C": "Benar, keduanya memakai Ketuhanan Yang Maha Esa.", "D": "Ini rumusan pidato 1 Juni.", "E": "Ketuhanan tetap sila pertama." },
+      "sumber": "UUD 1945 naskah asli, Pembukaan dan Pasal 29 ayat (1)"
+    },
+    {
+      "id": "01-20", "tes": "TWK", "modul": "01", "kompetensi": "empat konsensus kebangsaan", "tingkat": "hots",
+      "soal": "Dua buku berbeda pendapat tentang siapa yang lebih dulu mengemukakan Pancasila. Pernyataan yang paling akurat menggambarkan perbedaan itu adalah ...",
+      "opsi": { "A": "Notosusanto menyebut Yamin dan Soepomo mendahului, BPIP-ANRI menilai lain", "B": "Notosusanto menyebut hanya Soekarno, BPIP-ANRI menyebut Yamin mendahului", "C": "Notosusanto dan BPIP-ANRI sama-sama menyebut Soepomo yang pertama", "D": "Notosusanto dan BPIP-ANRI sama-sama menyebut Yamin yang pertama", "E": "Notosusanto menyebut Hatta mendahului, BPIP-ANRI menyebut Radjiman" },
+      "kunci": "A",
+      "alasan": { "A": "Benar, BPIP-ANRI menilai hanya Soekarno yang berpidato tentang Pancasila sebagai dasar falsafah.", "B": "Posisi keduanya terbalik.", "C": "BPIP-ANRI tidak menyebut Soepomo yang pertama.", "D": "BPIP-ANRI tidak menyebut Yamin yang pertama.", "E": "Sumber tidak menyebut Hatta atau Radjiman dalam perbedaan ini." },
+      "sumber": "BPIP-ANRI, Naskah Sumber Arsip Dasar Negara II, hlm. 18 dan 22; Arsip Dasar Negara I, hlm. 44"
+    }
+  ]
+}

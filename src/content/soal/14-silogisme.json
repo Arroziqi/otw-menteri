@@ -1,0 +1,406 @@
+{
+ "judul": "Latihan Silogisme",
+ "menit": 18,
+ "soal": [
+  {
+   "id": "14-01", "tes": "TIU", "modul": "14", "kompetensi": "silogisme", "tingkat": "dasar",
+   "soal": "Jika lampu indikator menyala merah, maka mesin dihentikan. Saat ini lampu indikator menyala merah. Simpulan yang pasti benar adalah ...",
+   "opsi": {
+    "A": "Mesin dihentikan",
+    "B": "Mesin tetap dijalankan",
+    "C": "Lampu indikator sedang rusak",
+    "D": "Mesin hanya berhenti karena lampu",
+    "E": "Lampu berikutnya menyala hijau"
+   },
+   "kunci": "A",
+   "alasan": {
+    "A": "Benar. Syarat terpenuhi, sehingga akibatnya berlaku (modus ponens).",
+    "B": "Bertentangan dengan premis pertama.",
+    "C": "Kerusakan lampu tidak disebut.",
+    "D": "Premis tidak menutup sebab lain.",
+    "E": "Warna lampu berikutnya tidak disebut."
+   },
+   "sumber": "Soal karangan; modus ponens (UT MPMT5103 Modul 1)"
+  },
+  {
+   "id": "14-02", "tes": "TIU", "modul": "14", "kompetensi": "silogisme", "tingkat": "dasar",
+   "soal": "Semua perawat di Klinik Melati adalah peserta pelatihan gawat darurat. Semua peserta pelatihan gawat darurat menerima modul. Simpulan yang pasti benar adalah ...",
+   "opsi": {
+    "A": "Semua penerima modul adalah perawat di Klinik Melati",
+    "B": "Semua peserta pelatihan adalah perawat di Klinik Melati",
+    "C": "Semua perawat di Klinik Melati menerima modul",
+    "D": "Ada perawat di Klinik Melati yang tidak menerima modul",
+    "E": "Modul hanya diberikan kepada perawat di Klinik Melati"
+   },
+   "kunci": "C",
+   "alasan": {
+    "A": "Membalik arah premis.",
+    "B": "Membalik premis pertama.",
+    "C": "Benar. Perawat termasuk peserta, dan semua peserta menerima modul.",
+    "D": "Bertentangan dengan gabungan kedua premis.",
+    "E": "Premis tidak membatasi penerima lain."
+   },
+   "sumber": "Soal karangan; silogisme kategoris (UT ISIP4211 Modul 1)"
+  },
+  {
+   "id": "14-03", "tes": "TIU", "modul": "14", "kompetensi": "silogisme", "tingkat": "dasar",
+   "soal": "Jika kartu akses Wira aktif, maka pintu ruang server terbuka saat kartu ditempelkan. Kartu ditempelkan, tetapi pintu tidak terbuka. Simpulan yang pasti benar adalah ...",
+   "opsi": {
+    "A": "Pintu ruang server sedang rusak",
+    "B": "Kartu akses Wira sudah hilang",
+    "C": "Kartu akses Wira masih aktif",
+    "D": "Kartu akses Wira tidak aktif",
+    "E": "Wira tidak pernah memiliki akses"
+   },
+   "kunci": "D",
+   "alasan": {
+    "A": "Kerusakan pintu tidak disebut.",
+    "B": "Kehilangan kartu tidak disebut.",
+    "C": "Jika aktif, pintu pasti terbuka.",
+    "D": "Benar. Akibat tidak terjadi, maka syaratnya tidak terpenuhi (modus tollens).",
+    "E": "Premis hanya tentang keadaan kartu saat ini."
+   },
+   "sumber": "Soal karangan; modus tollens (UT MPMT5103 Modul 1)"
+  },
+  {
+   "id": "14-04", "tes": "TIU", "modul": "14", "kompetensi": "silogisme", "tingkat": "dasar",
+   "soal": "Tidak ada peserta magang yang memegang kunci gudang. Rudi adalah peserta magang. Simpulan yang pasti benar adalah ...",
+   "opsi": {
+    "A": "Rudi memegang salinan kunci gudang",
+    "B": "Rudi tidak memegang kunci gudang",
+    "C": "Semua pegawai tetap memegang kunci gudang",
+    "D": "Rudi tidak diizinkan masuk ke gudang",
+    "E": "Yang tidak memegang kunci pasti magang"
+   },
+   "kunci": "B",
+   "alasan": {
+    "A": "Salinan kunci tidak disebut dan opsi ini menambah informasi.",
+    "B": "Benar. Larangan sifat itu berlaku bagi setiap peserta magang.",
+    "C": "Premis tidak membahas pegawai tetap.",
+    "D": "Tidak memegang kunci belum tentu dilarang masuk.",
+    "E": "Membalik arah premis."
+   },
+   "sumber": "Soal karangan; pernyataan universal negatif (UT MPMT5103 Modul 1)"
+  },
+  {
+   "id": "14-05", "tes": "TIU", "modul": "14", "kompetensi": "silogisme", "tingkat": "dasar",
+   "soal": "Ingkaran dari pernyataan \"Semua loket buka pukul delapan\" adalah ...",
+   "opsi": {
+    "A": "Semua loket tidak buka pukul delapan",
+    "B": "Tidak ada satu pun loket yang buka pukul delapan",
+    "C": "Ada loket yang buka pukul delapan",
+    "D": "Semua yang buka pukul delapan adalah loket",
+    "E": "Ada loket yang tidak buka pukul delapan"
+   },
+   "kunci": "E",
+   "alasan": {
+    "A": "Terlalu kuat; cukup satu loket untuk menyangkal.",
+    "B": "Terlalu kuat; itu lawan ekstrem, bukan ingkaran.",
+    "C": "Masih bisa benar bersama pernyataan asal.",
+    "D": "Ini membalik pernyataan, bukan menyangkal.",
+    "E": "Benar. Ingkaran semua adalah ada yang tidak."
+   },
+   "sumber": "Soal karangan; ingkaran kuantor (UT MPMT5103 Modul 1)"
+  },
+  {
+   "id": "14-06", "tes": "TIU", "modul": "14", "kompetensi": "silogisme", "tingkat": "aplikasi",
+   "soal": "Jika anggaran disetujui, maka alat ukur dibeli. Jika alat ukur dibeli, maka pelatihan operator diadakan. Simpulan yang pasti benar adalah ...",
+   "opsi": {
+    "A": "Jika pelatihan operator diadakan, maka anggaran disetujui",
+    "B": "Jika anggaran disetujui, maka pelatihan operator diadakan",
+    "C": "Jika anggaran tidak disetujui, maka pelatihan tidak diadakan",
+    "D": "Jika alat ukur tidak dibeli, maka anggaran tetap disetujui",
+    "E": "Jika pelatihan operator diadakan, maka alat ukur sudah dibeli"
+   },
+   "kunci": "B",
+   "alasan": {
+    "A": "Konvers dari rantai, belum tentu benar.",
+    "B": "Benar. Alat ukur menghubungkan kedua premis (silogisme hipotetis).",
+    "C": "Invers, belum tentu benar.",
+    "D": "Jika alat tidak dibeli, anggaran justru tidak disetujui.",
+    "E": "Konvers premis kedua."
+   },
+   "sumber": "Soal karangan; silogisme hipotetis (UT MPMT5103 Modul 1)"
+  },
+  {
+   "id": "14-07", "tes": "TIU", "modul": "14", "kompetensi": "silogisme", "tingkat": "aplikasi",
+   "soal": "Semua petani kopi di Desa Sukamaju adalah anggota koperasi. Sebagian warga RT 2 adalah petani kopi di Desa Sukamaju. Simpulan yang pasti benar adalah ...",
+   "opsi": {
+    "A": "Semua warga RT 2 adalah anggota koperasi",
+    "B": "Sebagian warga RT 2 bukan anggota koperasi",
+    "C": "Semua anggota koperasi adalah petani kopi",
+    "D": "Sebagian warga RT 2 adalah anggota koperasi",
+    "E": "Semua petani kopi di desa itu warga RT 2"
+   },
+   "kunci": "D",
+   "alasan": {
+    "A": "Premis hanya menyebut sebagian warga RT 2.",
+    "B": "Semua warga RT 2 bisa saja anggota koperasi.",
+    "C": "Membalik premis pertama.",
+    "D": "Benar. Warga RT 2 yang petani kopi pasti anggota koperasi.",
+    "E": "Premis tidak menyatakan hal itu."
+   },
+   "sumber": "Soal karangan; premis partikular (IIQ, Ilmu Logika)"
+  },
+  {
+   "id": "14-08", "tes": "TIU", "modul": "14", "kompetensi": "silogisme", "tingkat": "aplikasi",
+   "soal": "Tidak ada kendaraan dinas yang boleh dipakai mudik. Sebagian mobil di halaman belakang adalah kendaraan dinas. Simpulan yang pasti benar adalah ...",
+   "opsi": {
+    "A": "Sebagian mobil di halaman belakang tidak boleh dipakai mudik",
+    "B": "Sebagian mobil di halaman belakang boleh dipakai untuk mudik",
+    "C": "Semua mobil di halaman belakang tidak boleh dipakai mudik",
+    "D": "Semua kendaraan dinas diparkir di halaman belakang kantor",
+    "E": "Semua mobil yang dilarang untuk mudik adalah kendaraan dinas"
+   },
+   "kunci": "A",
+   "alasan": {
+    "A": "Benar. Mobil di halaman yang berstatus dinas pasti dilarang.",
+    "B": "Bisa jadi semua mobil di halaman dilarang.",
+    "C": "Hanya sebagian yang diketahui kendaraan dinas.",
+    "D": "Premis tidak menyatakan tempat parkir semua kendaraan dinas.",
+    "E": "Membalik arah premis pertama."
+   },
+   "sumber": "Soal karangan; premis negatif dan partikular (IIQ, Ilmu Logika)"
+  },
+  {
+   "id": "14-09", "tes": "TIU", "modul": "14", "kompetensi": "silogisme", "tingkat": "aplikasi",
+   "soal": "Petugas arsip menyatakan, \"Ada berkas yang belum diberi nomor.\" Setelah diperiksa, pernyataan itu ternyata salah. Pernyataan yang pasti benar adalah ...",
+   "opsi": {
+    "A": "Ada berkas yang sudah diberi nomor, tetapi ada pula yang belum",
+    "B": "Semua berkas di kantor itu belum diberi nomor",
+    "C": "Semua berkas sudah diberi nomor",
+    "D": "Hanya sebagian berkas yang sudah diberi nomor",
+    "E": "Tidak ada berkas yang sudah diberi nomor"
+   },
+   "kunci": "C",
+   "alasan": {
+    "A": "Masih menyatakan ada berkas belum bernomor.",
+    "B": "Berlawanan dengan hasil pemeriksaan bila berkasnya ada.",
+    "C": "Benar. Ingkaran ada yang belum adalah semua sudah.",
+    "D": "Menyiratkan ada yang belum bernomor.",
+    "E": "Hasil pemeriksaan tidak menyatakan hal itu."
+   },
+   "sumber": "Soal karangan; ingkaran kuantor (UT MPMT5103 Modul 1)"
+  },
+  {
+   "id": "14-10", "tes": "TIU", "modul": "14", "kompetensi": "silogisme", "tingkat": "aplikasi",
+   "soal": "Jika seseorang pustakawan di Perpustakaan Kota, maka ia memahami sistem katalog. Sinta bukan pustakawan di sana. Pernyataan yang tepat adalah ...",
+   "opsi": {
+    "A": "Sinta pasti tidak memahami sistem katalog perpustakaan",
+    "B": "Sinta pasti memahami sistem katalog perpustakaan",
+    "C": "Semua yang memahami sistem katalog adalah pustakawan",
+    "D": "Sinta akan memahami katalog jika tidak menjadi pustakawan",
+    "E": "Belum dapat dipastikan apakah Sinta memahami katalog"
+   },
+   "kunci": "E",
+   "alasan": {
+    "A": "Kekeliruan invers.",
+    "B": "Tidak ada premis yang menjaminnya.",
+    "C": "Membalik premis.",
+    "D": "Hubungan itu tidak ada dalam premis.",
+    "E": "Benar. Menyangkal syarat tidak menentukan akibat."
+   },
+   "sumber": "Soal karangan; kekeliruan invers (UT MPMT5103 Modul 1)"
+  },
+  {
+   "id": "14-11", "tes": "TIU", "modul": "14", "kompetensi": "silogisme", "tingkat": "aplikasi",
+   "soal": "Ingkaran dari \"Jika Dimas lulus seleksi, maka ia ditempatkan di Medan\" adalah ...",
+   "opsi": {
+    "A": "Jika Dimas tidak lulus seleksi, maka ia tidak ditempatkan di Medan",
+    "B": "Dimas lulus seleksi, tetapi tidak ditempatkan di Medan",
+    "C": "Jika Dimas tidak ditempatkan di Medan, maka ia tidak lulus seleksi",
+    "D": "Dimas tidak lulus seleksi, tetapi ditempatkan di Medan",
+    "E": "Jika Dimas lulus seleksi, maka ia tidak ditempatkan di Medan"
+   },
+   "kunci": "B",
+   "alasan": {
+    "A": "Ini invers, bukan ingkaran.",
+    "B": "Benar. Ingkaran jika p maka q adalah p dan tidak q.",
+    "C": "Ini kontraposisi, setara dengan pernyataan asal.",
+    "D": "Tidak bertentangan dengan pernyataan asal.",
+    "E": "Masih bisa benar bersama pernyataan asal bila Dimas tidak lulus."
+   },
+   "sumber": "Soal karangan; ingkaran implikasi (UT MPMT5103 Modul 1)"
+  },
+  {
+   "id": "14-12", "tes": "TIU", "modul": "14", "kompetensi": "silogisme", "tingkat": "aplikasi",
+   "soal": "Pernyataan yang setara dengan \"Jika air keran keruh, maka saringan diganti\" adalah ...",
+   "opsi": {
+    "A": "Jika saringan diganti, maka air keran sebelumnya keruh",
+    "B": "Jika air keran tidak keruh, maka saringan tidak diganti",
+    "C": "Air keran keruh, tetapi saringan tidak diganti",
+    "D": "Jika saringan tidak diganti, maka air keran tidak keruh",
+    "E": "Jika air keran keruh, maka saringan tidak perlu diganti"
+   },
+   "kunci": "D",
+   "alasan": {
+    "A": "Konvers, belum tentu benar.",
+    "B": "Invers, belum tentu benar.",
+    "C": "Ini ingkaran pernyataan asal.",
+    "D": "Benar. Kontraposisi setara dengan pernyataan asal.",
+    "E": "Bertentangan dengan akibat pada pernyataan asal."
+   },
+   "sumber": "Soal karangan; kontraposisi (Poliban Press, Logika Matematika)"
+  },
+  {
+   "id": "14-13", "tes": "TIU", "modul": "14", "kompetensi": "silogisme", "tingkat": "hots",
+   "soal": "Jika pemasok terlambat, produksi tertunda. Jika produksi tertunda, pengiriman mundur. Jika pengiriman mundur, pelanggan mendapat potongan harga. Bulan ini pelanggan tidak mendapat potongan harga. Simpulan yang pasti benar adalah ...",
+   "opsi": {
+    "A": "Produksi tertunda, tetapi pengiriman tidak mundur",
+    "B": "Pemasok terlambat, tetapi produksi berjalan sesuai jadwal",
+    "C": "Pemasok tidak terlambat bulan ini",
+    "D": "Pengiriman bulan ini lebih cepat daripada jadwal",
+    "E": "Potongan harga hanya diberikan karena pemasok terlambat"
+   },
+   "kunci": "C",
+   "alasan": {
+    "A": "Jika produksi tertunda, pengiriman pasti mundur.",
+    "B": "Jika pemasok terlambat, produksi pasti tertunda.",
+    "C": "Benar. Modus tollens berantai dari potongan harga sampai pemasok.",
+    "D": "Tidak mundur belum berarti lebih cepat.",
+    "E": "Premis tidak menutup sebab lain bagi potongan harga."
+   },
+   "sumber": "Soal karangan; transitivitas dan modus tollens (UT MPMT5103 Modul 1)"
+  },
+  {
+   "id": "14-14", "tes": "TIU", "modul": "14", "kompetensi": "silogisme", "tingkat": "hots",
+   "soal": "Semua relawan Posko Timur sudah divaksin. Tidak ada orang yang sudah divaksin yang menjalani karantina. Sebagian mahasiswa Teknik adalah relawan Posko Timur. Simpulan yang pasti benar adalah ...",
+   "opsi": {
+    "A": "Sebagian mahasiswa Teknik sedang menjalani karantina",
+    "B": "Semua mahasiswa Teknik tidak sedang menjalani karantina",
+    "C": "Semua yang tidak menjalani karantina sudah divaksin",
+    "D": "Semua orang yang sudah divaksin adalah relawan Posko Timur",
+    "E": "Sebagian mahasiswa Teknik tidak menjalani karantina"
+   },
+   "kunci": "E",
+   "alasan": {
+    "A": "Tidak ada premis yang menjamin ada mahasiswa Teknik yang dikarantina.",
+    "B": "Hanya sebagian mahasiswa Teknik yang diketahui relawan.",
+    "C": "Membalik premis kedua.",
+    "D": "Membalik premis pertama.",
+    "E": "Benar. Mahasiswa yang relawan sudah divaksin, sehingga tidak dikarantina."
+   },
+   "sumber": "Soal karangan; rantai premis kategoris (IIQ, Ilmu Logika)"
+  },
+  {
+   "id": "14-15", "tes": "TIU", "modul": "14", "kompetensi": "silogisme", "tingkat": "hots",
+   "soal": "Semua pengurus inti menghadiri rapat pleno. Sebagian anggota divisi humas tidak menghadiri rapat pleno. Simpulan yang pasti benar adalah ...",
+   "opsi": {
+    "A": "Sebagian anggota divisi humas bukan pengurus inti",
+    "B": "Sebagian anggota divisi humas adalah pengurus inti",
+    "C": "Semua anggota divisi humas bukan pengurus inti",
+    "D": "Semua yang menghadiri rapat pleno adalah pengurus inti",
+    "E": "Tidak ada pengurus inti yang berasal dari divisi humas"
+   },
+   "kunci": "A",
+   "alasan": {
+    "A": "Benar. Yang tidak hadir tidak mungkin pengurus inti.",
+    "B": "Premis tidak menjamin ada pengurus inti di humas.",
+    "C": "Anggota humas lain bisa saja pengurus inti.",
+    "D": "Membalik premis pertama.",
+    "E": "Pengurus inti dari humas yang hadir masih mungkin."
+   },
+   "sumber": "Soal karangan; modus tollens pada pernyataan universal (UT MPMT5103 Modul 1)"
+  },
+  {
+   "id": "14-16", "tes": "TIU", "modul": "14", "kompetensi": "silogisme", "tingkat": "hots",
+   "soal": "Semua auditor bersertifikat bekerja teliti. Sebagian pegawai Dinas Perhubungan bekerja teliti. Pernyataan yang paling tepat adalah ...",
+   "opsi": {
+    "A": "Sebagian pegawai Dinas Perhubungan adalah auditor bersertifikat",
+    "B": "Tidak ada pegawai Dinas Perhubungan yang auditor bersertifikat",
+    "C": "Sebagian pegawai Dinas Perhubungan tidak bekerja dengan teliti",
+    "D": "Belum pasti ada pegawai Dinas itu yang auditor bersertifikat",
+    "E": "Semua pegawai yang bekerja teliti adalah auditor bersertifikat"
+   },
+   "kunci": "D",
+   "alasan": {
+    "A": "Pegawai yang teliti bisa saja bukan auditor.",
+    "B": "Kemungkinan adanya auditor tidak tertutup.",
+    "C": "Sebagian teliti tidak berarti sisanya tidak.",
+    "D": "Benar. Sama-sama teliti tidak menghubungkan kedua kelompok.",
+    "E": "Membalik premis pertama."
+   },
+   "sumber": "Soal karangan; uji validitas dengan contoh tandingan (UT MPMT5103 Modul 1)"
+  },
+  {
+   "id": "14-17", "tes": "TIU", "modul": "14", "kompetensi": "silogisme", "tingkat": "hots",
+   "soal": "Bendahara berjanji, \"Jika semua berkas lengkap, maka dana dicairkan hari ini.\" Keadaan yang membuktikan janji itu tidak benar adalah ...",
+   "opsi": {
+    "A": "Ada berkas yang tidak lengkap dan dana tidak dicairkan hari ini",
+    "B": "Semua berkas lengkap, tetapi dana tidak dicairkan hari ini",
+    "C": "Ada berkas yang tidak lengkap, tetapi dana dicairkan hari ini",
+    "D": "Dana dicairkan hari ini dan semua berkas ternyata lengkap",
+    "E": "Semua berkas tidak lengkap dan dana dicairkan minggu depan"
+   },
+   "kunci": "B",
+   "alasan": {
+    "A": "Syaratnya tidak terpenuhi, janji tidak dilanggar.",
+    "B": "Benar. Syarat terpenuhi tetapi akibat tidak terjadi (p dan tidak q).",
+    "C": "Janji tidak melarang pencairan saat berkas belum lengkap.",
+    "D": "Ini sesuai dengan janji.",
+    "E": "Syarat tidak terpenuhi, janji tidak dilanggar."
+   },
+   "sumber": "Soal karangan; ingkaran implikasi (UT MPMT5103 Modul 1)"
+  },
+  {
+   "id": "14-18", "tes": "TIU", "modul": "14", "kompetensi": "silogisme", "tingkat": "hots",
+   "soal": "Jika semua anggota tim hadir, maka uji coba dimulai pukul sembilan. Uji coba ternyata tidak dimulai pukul sembilan. Simpulan yang pasti benar adalah ...",
+   "opsi": {
+    "A": "Ada anggota tim yang tidak hadir",
+    "B": "Semua anggota tim tidak hadir",
+    "C": "Semua anggota tim datang terlambat",
+    "D": "Uji coba hari itu dibatalkan",
+    "E": "Hanya ketua tim yang tidak hadir"
+   },
+   "kunci": "A",
+   "alasan": {
+    "A": "Benar. Modus tollens, lalu ingkaran semua hadir adalah ada yang tidak hadir.",
+    "B": "Cukup satu yang tidak hadir; semua absen belum pasti.",
+    "C": "Keterlambatan tidak dapat dipastikan.",
+    "D": "Tidak mulai pukul sembilan belum berarti batal.",
+    "E": "Siapa yang tidak hadir tidak diketahui."
+   },
+   "sumber": "Soal karangan; modus tollens dan ingkaran kuantor (UT MPMT5103 Modul 1)"
+  },
+  {
+   "id": "14-19", "tes": "TIU", "modul": "14", "kompetensi": "silogisme", "tingkat": "hots",
+   "soal": "Semua proposal yang didanai telah lolos telaah. Semua proposal yang lolos telaah memiliki rincian biaya. Sebagian proposal bidang kesehatan didanai. Proposal R tidak memiliki rincian biaya. Simpulan yang pasti benar adalah ...",
+   "opsi": {
+    "A": "Proposal R bukan proposal bidang kesehatan",
+    "B": "Proposal R lolos telaah, tetapi tidak didanai",
+    "C": "Proposal R tidak didanai",
+    "D": "Semua proposal bidang kesehatan memiliki rincian biaya",
+    "E": "Setiap proposal yang memiliki rincian biaya akan didanai"
+   },
+   "kunci": "C",
+   "alasan": {
+    "A": "R bisa saja proposal kesehatan yang tidak didanai.",
+    "B": "Tanpa rincian biaya, R tidak lolos telaah.",
+    "C": "Benar. Tanpa rincian biaya berarti tidak lolos telaah, sehingga tidak didanai.",
+    "D": "Hanya sebagian proposal kesehatan yang diketahui didanai.",
+    "E": "Membalik arah rantai premis."
+   },
+   "sumber": "Soal karangan; transitivitas dan modus tollens (UT MPMT5103 Modul 1)"
+  },
+  {
+   "id": "14-20", "tes": "TIU", "modul": "14", "kompetensi": "silogisme", "tingkat": "hots",
+   "soal": "Jika petugas piket datang, maka ruang arsip dibuka. Jika ruang arsip dibuka, maka sebagian berkas lama dipindai. Hari ini tidak ada satu pun berkas lama yang dipindai. Simpulan yang pasti benar adalah ...",
+   "opsi": {
+    "A": "Ruang arsip dibuka, tetapi petugas piket tidak datang",
+    "B": "Petugas piket datang, tetapi alat pemindai sedang rusak",
+    "C": "Sebagian berkas lama akan dipindai pada keesokan hari",
+    "D": "Semua berkas lama sudah dipindai sebelum hari ini",
+    "E": "Petugas piket tidak datang pada hari ini"
+   },
+   "kunci": "E",
+   "alasan": {
+    "A": "Jika ruang dibuka, pasti ada berkas yang dipindai.",
+    "B": "Jika petugas datang, pasti ada berkas yang dipindai.",
+    "C": "Premis tidak berbicara tentang besok.",
+    "D": "Riwayat pemindaian tidak disebut.",
+    "E": "Benar. Ingkaran sebagian adalah tidak ada, lalu modus tollens dua kali."
+   },
+   "sumber": "Soal karangan; ingkaran kuantor dan modus tollens (UT MPMT5103 Modul 1)"
+  }
+ ]
+}

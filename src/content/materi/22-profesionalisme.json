@@ -1,0 +1,153 @@
+{
+ "modul": "22",
+ "judul": "Profesionalisme",
+ "kompetensi": "profesionalisme",
+ "status": "terverifikasi",
+ "tujuan": [
+  "Menyebut butir kisi-kisi profesionalisme: keahlian, akuntabilitas, integritas, dan komitmen.",
+  "Menggunakan kewajiban dan larangan ASN atau PNS untuk menimbang tindakan.",
+  "Membedakan tindakan yang tuntas dari tindakan yang hanya aman bagi diri sendiri."
+ ],
+ "peta": [
+  "Apa yang dinilai",
+  "Pemetaan ke BerAKHLAK",
+  "Kewajiban pegawai ASN",
+  "Kewajiban dan larangan PNS",
+  "Cara memilih jawaban",
+  "Contoh dibahas"
+ ],
+ "bagian": [
+  {
+   "judul": "Apa yang dinilai",
+   "label": "Resmi",
+   "paragraf": [
+    "Kisi-kisi SKD merumuskan profesionalisme sebagai menampilkan keahlian di bidangnya, mengedepankan akuntabilitas dan integritas, serta menunjukkan komitmen bekerja dan berkontribusi dalam organisasi.",
+    "Kisi-kisi tidak menyebut peraturan. Peraturan di bawah adalah pendalaman untuk memberi dasar pada pilihan Anda."
+   ],
+   "tabel": {
+    "kolom": ["Butir", "Wujudnya dalam kasus (contoh penyusun)"],
+    "baris": [
+     ["Keahlian", "Bekerja dengan mutu terbaik, mau belajar, jujur soal keterbatasan."],
+     ["Akuntabilitas", "Mengakui dan memperbaiki kesalahan, punya catatan dan bukti."],
+     ["Integritas", "Perkataan dan tindakan selaras, menolak penyalahgunaan wewenang."],
+     ["Komitmen dan kontribusi", "Menuntaskan tugas, memberi masukan, mendukung keputusan sah."]
+    ]
+   },
+   "rujukan": [1]
+  },
+  {
+   "judul": "Pemetaan ke nilai dasar ASN",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Tujuh nilai dasar ASN termuat dalam Pasal 3 ayat (2) UU 20/2023, dengan panduan perilaku dalam SE MenPANRB 20/2021. Surat edaran itu terbit merujuk UU 5/2014 yang sudah dicabut, dan keberlakuan formalnya BELUM TERVERIFIKASI. Pemetaan di tabel ini buatan penyusun.",
+    "Menurut surat edaran tersebut, instansi tidak boleh menambah atau mengurangi definisi dan panduan perilaku, tetapi harus melengkapi contoh kode perilaku."
+   ],
+   "tabel": {
+    "kolom": ["Butir kisi-kisi", "Nilai", "Panduan perilaku"],
+    "baris": [
+     ["Keahlian", "Kompeten", "Tingkatkan kompetensi menjawab tantangan yang berubah, bantu orang lain belajar, kerjakan dengan kualitas terbaik."],
+     ["Akuntabilitas dan integritas", "Akuntabel", "Jujur, bertanggung jawab, cermat, disiplin, berintegritas, pakai barang milik negara efektif dan efisien, tidak menyalahgunakan kewenangan."],
+     ["Komitmen", "Loyal", "Pegang Pancasila, UUD, NKRI, dan pemerintah sah, jaga nama baik, jaga rahasia jabatan dan negara."]
+    ]
+   },
+   "rujukan": [2, 3]
+  },
+  {
+   "judul": "Kewajiban pegawai ASN",
+   "label": "Resmi",
+   "paragraf": [
+    "UU 20/2023 berlaku sejak 31 Oktober 2023 dan mencabut UU 5/2014. Peraturan pelaksana UU lama tetap berlaku sepanjang tidak bertentangan (Pasal 75)."
+   ],
+   "butir": [
+    "Setia pada Pancasila, UUD, NKRI, dan pemerintah yang sah (Pasal 24).",
+    "Menaati peraturan serta melaksanakan nilai dasar, kode etik, dan kode perilaku.",
+    "Menjaga netralitas.",
+    "Bersedia ditempatkan di seluruh NKRI dan perwakilan di luar negeri.",
+    "Pelanggaran kewajiban dikenai hukuman disiplin (Pasal 24 ayat (2))."
+   ],
+   "rujukan": [2]
+  },
+  {
+   "judul": "Kewajiban PNS menurut PP 94/2021",
+   "label": "Resmi",
+   "paragraf": [
+    "PP 94/2021 tercatat berlaku. Peraturan ini berlaku untuk PNS, bukan PPPK."
+   ],
+   "butir": [
+    "Melaksanakan kebijakan pejabat berwenang, menaati peraturan, serta bertugas dengan pengabdian, jujur, sadar, dan bertanggung jawab (Pasal 3).",
+    "Menunjukkan integritas dan keteladanan dalam sikap, ucapan, dan tindakan, di dalam maupun di luar kedinasan (Pasal 3).",
+    "Menyimpan rahasia jabatan dan bersedia ditempatkan di seluruh NKRI (Pasal 3).",
+    "Mengutamakan kepentingan negara dan segera melapor kepada atasan soal hal yang membahayakan keamanan atau merugikan keuangan negara (Pasal 4).",
+    "Melaporkan harta kekayaan, masuk kerja dan menaati jam kerja, serta menggunakan dan memelihara barang negara (Pasal 4).",
+    "Memberi bawahan kesempatan mengembangkan kompetensi (Pasal 4).",
+    "Menolak pemberian terkait tugas dan fungsi, kecuali penghasilan yang sah (Pasal 4)."
+   ],
+   "rujukan": [4, 5]
+  },
+  {
+   "judul": "Larangan PNS menurut PP 94/2021",
+   "label": "Resmi",
+   "butir": [
+    "Menyalahgunakan wewenang, atau menjadi perantara keuntungan dengan kewenangan orang lain yang diduga mengandung konflik kepentingan.",
+    "Menjadi pegawai atau bekerja untuk negara lain (huruf c); bekerja pada lembaga atau organisasi internasional tanpa izin atau penugasan PPK (huruf d); bekerja pada perusahaan, konsultan, atau LSM asing kecuali ditugaskan PPK (huruf e).",
+    "Memindahtangankan barang atau dokumen milik negara secara tidak sah, memungut di luar ketentuan, atau melakukan kegiatan yang merugikan negara.",
+    "Sewenang-wenang terhadap bawahan atau menghalangi tugas kedinasan.",
+    "Menerima hadiah terkait jabatan atau meminta sesuatu terkait jabatan.",
+    "Melakukan atau tidak melakukan tindakan yang merugikan pihak yang dilayani.",
+    "Mendukung calon dalam pemilu atau pilkada, misalnya lewat kampanye, atribut, fasilitas negara, keputusan berpihak, atau dukungan KTP."
+   ],
+   "rujukan": [4]
+  },
+  {
+   "judul": "Cara memilih jawaban",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Soal TKP memberi lima tindakan yang semuanya tampak masuk akal. Nilai 1 sampai 5 pada latihan ini adalah rancangan penyusun, bukan kunci resmi.",
+    "Tanyakan berurutan: apakah jujur dan sesuai aturan, apakah tanggung jawab diambil, apakah hasil pekerjaan benar-benar terjaga, dan apakah penyebabnya ditangani agar tidak terulang."
+   ],
+   "tabel": {
+    "kolom": ["Nilai", "Ciri umum tindakan"],
+    "baris": [
+     ["5", "Jujur, dalam wewenang, tuntas, dan mencegah masalah terulang."],
+     ["4", "Benar dan bertanggung jawab, tetapi tindak lanjutnya belum lengkap."],
+     ["3", "Aman secara aturan, tetapi hanya sebatas kewajiban minimum."],
+     ["2", "Menunda, mengalihkan, atau menyelesaikan dengan cara yang kurang terbuka."],
+     ["1", "Membiarkan masalah atau ikut arus."]
+    ]
+   },
+   "rujukan": [1, 4]
+  },
+  {
+   "judul": "Contoh dibahas",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Kasus 1. Anda diberi tugas di luar keahlian. Pilihan terkuat: menerima, menyampaikan keterbatasan dengan jujur, mempelajarinya, dan meminta bimbingan. Menyanggupi tanpa bicara berisiko pada mutu, sedangkan menolak menutup kontribusi.",
+    "Kasus 2. Anda menemukan kesalahan sendiri pada laporan yang sudah terkirim. Akui, perbaiki, dan beri tahu atasan. Memperbaiki diam-diam menghilangkan akuntabilitas.",
+    "Kasus 3. Anda tidak setuju dengan kebijakan yang sah. Sampaikan masukan lewat jalur resmi sambil tetap melaksanakannya.",
+    "Kasus 4. Rekan mengajak memakai mobil dinas untuk urusan pribadi. Tolak dan ingatkan. Penolakan yang santun menjaga integritas tanpa mempermalukan."
+   ],
+   "rujukan": [2, 4]
+  }
+ ],
+ "jebakan": [
+  "Menerima tugas di luar keahlian dengan diam agar tampak sanggup.",
+  "Memperbaiki kesalahan diam-diam: hasil mungkin baik, tetapi tidak akuntabel.",
+  "Menunda pelaksanaan kebijakan sah sampai masukan Anda diterima.",
+  "Loyal kepada atasan disamakan dengan loyal kepada negara: Loyal dalam surat edaran menunjuk Pancasila, UUD, NKRI, dan pemerintah sah.",
+  "PP 94/2021 berlaku untuk PNS, bukan PPPK.",
+  "Lembur sendirian terlihat berkomitmen, tetapi belum tentu menyelesaikan penyebabnya."
+ ],
+ "ringkasan": [
+  "Empat butir: keahlian, akuntabilitas, integritas, komitmen.",
+  "Kompeten, Akuntabel, dan Loyal adalah pemetaan penyusun yang paling dekat.",
+  "Jawaban terkuat jujur, sesuai wewenang, tuntas, dan mencegah pengulangan.",
+  "Nilai 1 sampai 5 pada latihan adalah rancangan penyusun, bukan kunci resmi."
+ ],
+ "sumber": [
+  { "id": 1, "judul": "Kepmen PANRB Nomor 674 Tahun 2026 (kisi-kisi SKD)", "url": "https://jdih.menpan.go.id/dokumen-hukum/keputusan-menteri-pendayagunaan-aparatur-negara-dan-reformasi-birokrasi-nomor-674-tahun-2026-tentang-2140", "diakses": "2026-12-29" },
+  { "id": 2, "judul": "UU 20/2023 tentang Aparatur Sipil Negara", "url": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf", "diakses": "2026-12-29" },
+  { "id": 3, "judul": "SE PANRB 20/2021 (nilai dasar BerAKHLAK)", "url": "https://peraturan.bpk.go.id/Download/396873/SE%20PANRB%20Nomor%2020%20Tahun%202021.pdf", "diakses": "2026-12-29" },
+  { "id": 4, "judul": "PP 94/2021 tentang Disiplin PNS", "url": "https://peraturan.bpk.go.id/Download/170383/PP%20Nomor%2094%20Tahun%202021.pdf", "diakses": "2026-12-29" },
+  { "id": 5, "judul": "Halaman peraturan PP 94/2021", "url": "https://peraturan.bpk.go.id/Details/177031/pp-no-94-tahun-2021", "diakses": "2026-12-29" }
+ ]
+}

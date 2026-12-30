@@ -1,0 +1,166 @@
+{
+  "judul": "Modul 10 · Bahasa Indonesia",
+  "menit": 18,
+  "soal": [
+    {
+      "id": "10-01", "tes": "TWK", "modul": "10", "kompetensi": "Bahasa Indonesia", "tingkat": "dasar",
+      "soal": "Paragraf yang ide pokoknya terletak di awal disebut paragraf ...",
+      "opsi": { "A": "induktif", "B": "campuran", "C": "deduktif", "D": "ineratif", "E": "menyebar" },
+      "kunci": "C",
+      "alasan": { "A": "Pada paragraf induktif, kalimat topik berada di akhir.", "B": "Paragraf campuran memuat gagasan utama di awal dan di akhir.", "C": "Benar. Ide pokok paragraf deduktif berada di awal.", "D": "Paragraf ineratif memuat ide pokok di tengah.", "E": "Pada pola ini ide pokok tersebar, tidak hanya di awal." },
+      "sumber": "Seri Penyuluhan Paragraf (Badan Bahasa, 2019), hlm. PDF 72–76"
+    },
+    {
+      "id": "10-02", "tes": "TWK", "modul": "10", "kompetensi": "Bahasa Indonesia", "tingkat": "dasar",
+      "soal": "Kelompok kata yang seluruhnya merupakan bentuk baku adalah ...",
+      "opsi": { "A": "risiko, nasihat, izin", "B": "resiko, nasihat, izin", "C": "risiko, nasehat, izin", "D": "analisa, praktik, apotek", "E": "analisis, praktek, apotik" },
+      "kunci": "A",
+      "alasan": { "A": "Benar. Ketiganya bentuk baku.", "B": "Bentuk baku dari resiko adalah risiko.", "C": "Bentuk baku dari nasehat adalah nasihat.", "D": "Bentuk baku dari analisa adalah analisis.", "E": "Praktek dan apotik tidak baku." },
+      "sumber": "KBBI: risiko, nasihat, izin, analisis, praktik, apotek"
+    },
+    {
+      "id": "10-03", "tes": "TWK", "modul": "10", "kompetensi": "Bahasa Indonesia", "tingkat": "dasar",
+      "soal": "Penulisan di dan ke yang tepat terdapat pada kalimat ...",
+      "opsi": { "A": "Berkas itu di simpan dalam lemari.", "B": "Berkas itu disimpan dilemari arsip.", "C": "Berkas itu dibawa kekantor pusat.", "D": "Berkas itu di kirim ke kantor pusat.", "E": "Berkas itu disimpan di lemari arsip." },
+      "kunci": "E",
+      "alasan": { "A": "Imbuhan di- pada disimpan ditulis serangkai.", "B": "Kata depan di ditulis terpisah: di lemari.", "C": "Kata depan ke ditulis terpisah: ke kantor.", "D": "Imbuhan di- pada dikirim ditulis serangkai.", "E": "Benar. Imbuhan serangkai dan kata depan terpisah." },
+      "sumber": "EYD V: Kata Depan dan Kata Turunan"
+    },
+    {
+      "id": "10-04", "tes": "TWK", "modul": "10", "kompetensi": "Bahasa Indonesia", "tingkat": "dasar",
+      "soal": "Rumusan \"Bahasa Negara ialah Bahasa Indonesia\" terdapat dalam UUD 1945 ...",
+      "opsi": { "A": "Pasal 35", "B": "Pasal 36", "C": "Pasal 36A", "D": "Pasal 36B", "E": "Pasal 37" },
+      "kunci": "B",
+      "alasan": { "A": "Pasal 35 mengatur Bendera Negara, yaitu Sang Merah Putih.", "B": "Benar. Rumusan itu terdapat dalam Pasal 36.", "C": "Pasal 36A mengatur Lambang Negara, yaitu Garuda Pancasila dengan semboyan Bhinneka Tunggal Ika.", "D": "Pasal 36B mengatur Lagu Kebangsaan, yaitu Indonesia Raya.", "E": "Pasal 37 mengatur perubahan Undang-Undang Dasar." },
+      "sumber": "UUD 1945 Pasal 36"
+    },
+    {
+      "id": "10-05", "tes": "TWK", "modul": "10", "kompetensi": "Bahasa Indonesia", "tingkat": "dasar",
+      "soal": "Konjungsi antarkalimat yang menyatakan tambahan adalah ...",
+      "opsi": { "A": "Namun", "B": "Sebaliknya", "C": "Sesudah itu", "D": "Selain itu", "E": "Sesungguhnya" },
+      "kunci": "D",
+      "alasan": { "A": "Namun menyatakan pertentangan.", "B": "Sebaliknya menyatakan kebalikan.", "C": "Sesudah itu menyatakan kelanjutan.", "D": "Benar. Selain itu menambahkan hal lain.", "E": "Sesungguhnya menyatakan keadaan sebenarnya." },
+      "sumber": "Seri Penyuluhan Paragraf, hlm. PDF 29–36"
+    },
+    {
+      "id": "10-06", "tes": "TWK", "modul": "10", "kompetensi": "Bahasa Indonesia", "tingkat": "aplikasi",
+      "soal": "Bacalah paragraf berikut.\n\"Kebun kecil di halaman sekolah menjadi ruang belajar bagi siswa. Di sana mereka mengukur luas petak untuk pelajaran matematika. Mereka juga mencatat pertumbuhan tanaman untuk pelajaran sains. Hasil pengamatan itu kemudian ditulis sebagai laporan.\"\nIde pokok paragraf tersebut adalah ...",
+      "opsi": { "A": "Siswa mengukur luas petak di halaman sekolah", "B": "Kebun sekolah menjadi ruang belajar bagi siswa", "C": "Pertumbuhan tanaman dicatat dalam pelajaran sains", "D": "Laporan pengamatan ditulis oleh para siswa", "E": "Halaman sekolah perlu diperluas untuk berkebun" },
+      "kunci": "B",
+      "alasan": { "A": "Ini kalimat pengembang, hanya salah satu contoh kegiatan.", "B": "Benar. Ada pada kalimat pertama dan dikembangkan kalimat berikutnya.", "C": "Ini rincian pendukung.", "D": "Ini rincian lanjutan, bukan gagasan yang menaungi semua kalimat.", "E": "Tidak dibahas dalam paragraf." },
+      "sumber": "Seri Penyuluhan Paragraf, hlm. PDF 12–14"
+    },
+    {
+      "id": "10-07", "tes": "TWK", "modul": "10", "kompetensi": "Bahasa Indonesia", "tingkat": "aplikasi",
+      "soal": "Kalimat yang efektif adalah ...",
+      "opsi": { "A": "Meskipun hujan turun, tetapi rapat tetap dimulai.", "B": "Beberapa usulan-usulan warga sudah dicatat panitia.", "C": "Walaupun sudah diingatkan, namun ia tetap terlambat.", "D": "Meskipun hujan turun, rapat warga tetap dimulai.", "E": "Panitia bertugas mencatat tamu dan pembagian kursi." },
+      "kunci": "D",
+      "alasan": { "A": "Meskipun dan tetapi dipakai ganda.", "B": "Beberapa dan bentuk ulang usulan-usulan tidak hemat.", "C": "Walaupun dan namun dipakai ganda dalam satu kalimat.", "D": "Benar. Hanya satu konjungsi pertentangan dan unsurnya jelas.", "E": "Mencatat dan pembagian tidak sejajar." },
+      "sumber": "Seri Penyuluhan Kalimat, bab VIII"
+    },
+    {
+      "id": "10-08", "tes": "TWK", "modul": "10", "kompetensi": "Bahasa Indonesia", "tingkat": "aplikasi",
+      "soal": "Pemuda dari berbagai suku bertemu dalam sebuah kemah. Mereka memakai bahasa Indonesia sehingga dapat saling memahami dan merasa sebagai satu bangsa. Peristiwa itu paling tepat menggambarkan fungsi bahasa Indonesia sebagai ...",
+      "opsi": { "A": "pemersatu suku-suku bangsa", "B": "bahasa resmi dalam kenegaraan", "C": "pengantar dalam dunia pendidikan", "D": "sarana dokumentasi kegiatan niaga", "E": "sarana pengembangan ilmu dan seni" },
+      "kunci": "A",
+      "alasan": { "A": "Benar. Termasuk fungsi sebagai bahasa persatuan.", "B": "Kemah itu bukan kegiatan kenegaraan.", "C": "Cerita tidak menyangkut pengantar pendidikan.", "D": "Tidak ada kegiatan niaga.", "E": "Tidak ada pengembangan ilmu atau seni." },
+      "sumber": "UU 24/2009 Pasal 25 ayat (2) dan (3)"
+    },
+    {
+      "id": "10-09", "tes": "TWK", "modul": "10", "kompetensi": "Bahasa Indonesia", "tingkat": "aplikasi",
+      "soal": "Penggunaan tanda koma yang tepat terdapat pada kalimat ...",
+      "opsi": { "A": "Kegiatan hari itu ditunda, karena hujan deras.", "B": "Dia ingin hadir tetapi jadwalnya sudah penuh.", "C": "Oleh karena itu kegiatan hari ini harus ditunda.", "D": "Kami membeli kertas, tinta dan map untuk rapat.", "E": "Karena hujan deras, kegiatan hari itu ditunda." },
+      "kunci": "E",
+      "alasan": { "A": "Koma tidak dipakai jika induk kalimat mendahului anak kalimat.", "B": "Perlu koma sebelum tetapi.", "C": "Perlu koma setelah Oleh karena itu.", "D": "Perincian perlu koma juga sebelum dan.", "E": "Benar. Anak kalimat mendahului induk kalimat sehingga diikuti koma." },
+      "sumber": "EYD V: Tanda Koma"
+    },
+    {
+      "id": "10-10", "tes": "TWK", "modul": "10", "kompetensi": "Bahasa Indonesia", "tingkat": "aplikasi",
+      "soal": "Penggunaan huruf kapital yang tepat terdapat pada kalimat ...",
+      "opsi": { "A": "Anak-anak itu senang sekali mandi di Sungai.", "B": "Ibu membeli Jeruk Bali di pasar dekat rumah.", "C": "Acara itu dibuka oleh Gubernur Papua Barat.", "D": "Lomba itu diadakan pada bulan agustus nanti.", "E": "Sebelum pergi, saya bertanya, \"Kapan bapak pulang?\"" },
+      "kunci": "C",
+      "alasan": { "A": "Sungai tanpa nama diri ditulis dengan huruf kecil.", "B": "Jeruk bali adalah nama jenis sehingga berhuruf kecil.", "C": "Benar. Jabatan yang diikuti nama tempat ditulis kapital.", "D": "Nama bulan ditulis kapital: Agustus.", "E": "Sapaan kekerabatan ditulis kapital: Bapak." },
+      "sumber": "EYD V: Huruf Kapital"
+    },
+    {
+      "id": "10-11", "tes": "TWK", "modul": "10", "kompetensi": "Bahasa Indonesia", "tingkat": "aplikasi",
+      "soal": "Bacalah kalimat berikut.\n\"Panitia sudah menyebarkan undangan sejak seminggu lalu. ..., hanya separuh undangan yang hadir pada acara itu.\"\nKonjungsi yang tepat untuk mengisi bagian rumpang adalah ...",
+      "opsi": { "A": "Namun", "B": "Selain itu", "C": "Kemudian", "D": "Lagi pula", "E": "Dengan demikian" },
+      "kunci": "A",
+      "alasan": { "A": "Benar. Kalimat kedua bertentangan dengan harapan dari kalimat pertama.", "B": "Selain itu menambahkan hal lain, padahal hubungannya pertentangan.", "C": "Kemudian hanya menyatakan kelanjutan.", "D": "Lagi pula menyatakan tambahan.", "E": "Dengan demikian menandai simpulan." },
+      "sumber": "Seri Penyuluhan Paragraf, hlm. PDF 29–36"
+    },
+    {
+      "id": "10-12", "tes": "TWK", "modul": "10", "kompetensi": "Bahasa Indonesia", "tingkat": "aplikasi",
+      "soal": "Penulisan partikel pun yang tepat terdapat pada kalimat ...",
+      "opsi": { "A": "Apapun keputusannya, kami akan mendukung.", "B": "Meski pun lelah, ia tetap menyelesaikannya.", "C": "Walau pun jauh, mereka datang tepat waktu.", "D": "Siapapun boleh mendaftar pada kegiatan itu.", "E": "Apa pun keputusannya, kami akan mendukung." },
+      "kunci": "E",
+      "alasan": { "A": "Pun pada apa pun ditulis terpisah.", "B": "Meskipun adalah kata penghubung yang ditulis serangkai.", "C": "Walaupun adalah kata penghubung yang ditulis serangkai.", "D": "Pun setelah siapa ditulis terpisah.", "E": "Benar. Pun ditulis terpisah." },
+      "sumber": "EYD V: Partikel"
+    },
+    {
+      "id": "10-13", "tes": "TWK", "modul": "10", "kompetensi": "Bahasa Indonesia", "tingkat": "hots",
+      "soal": "Bacalah paragraf berikut.\n\"Sebelum antrean daring diterapkan, warga datang sejak subuh untuk mengambil nomor. Setelah diterapkan, warga datang mendekati jam layanan yang dipilih. Ruang tunggu tidak lagi penuh. Namun, sebagian warga lanjut usia masih meminta bantuan petugas untuk mendaftar.\"\nSimpulan yang paling sesuai dengan seluruh isi paragraf adalah ...",
+      "opsi": { "A": "Antrean daring menyelesaikan semua masalah layanan bagi warga", "B": "Antrean daring sebaiknya dihapus karena menyulitkan warga lanjut usia", "C": "Warga lanjut usia tidak dapat memperoleh layanan sejak antrean daring", "D": "Antrean daring mengurangi penumpukan, tetapi sebagian warga masih perlu bantuan", "E": "Petugas layanan harus ditambah karena ruang tunggu masih selalu penuh" },
+      "kunci": "D",
+      "alasan": { "A": "Berlebihan; masih ada warga yang perlu bantuan.", "B": "Tidak didukung; paragraf juga menunjukkan manfaatnya.", "C": "Mereka meminta bantuan mendaftar, bukan tidak dapat dilayani.", "D": "Benar. Mencakup manfaat dan kendala yang disebut.", "E": "Bertentangan dengan pernyataan bahwa ruang tunggu tidak lagi penuh." },
+      "sumber": "Seri Penyuluhan Paragraf, hlm. PDF 24–26 dan 74–76; bacaan buatan sendiri"
+    },
+    {
+      "id": "10-14", "tes": "TWK", "modul": "10", "kompetensi": "Bahasa Indonesia", "tingkat": "hots",
+      "soal": "Bacalah paragraf berikut.\n\"(1) Perpustakaan desa kini lebih ramai dikunjungi. (2) Pengelola menambah jam buka hingga malam. (3) Jalan menuju pasar desa baru saja diaspal. (4) Koleksi buku anak juga diperbanyak. (5) Setiap akhir pekan diadakan kegiatan mendongeng di ruang baca.\"\nAgar paragraf memenuhi syarat kesatuan, kalimat yang harus dikeluarkan adalah ...",
+      "opsi": { "A": "kalimat (1)", "B": "kalimat (2)", "C": "kalimat (3)", "D": "kalimat (4)", "E": "kalimat (5)" },
+      "kunci": "C",
+      "alasan": { "A": "Ini kalimat topik.", "B": "Mendukung: jam buka terkait ramainya kunjungan.", "C": "Benar. Pengaspalan jalan pasar menyimpang dari gagasan tentang perpustakaan.", "D": "Mendukung: koleksi terkait daya tarik perpustakaan.", "E": "Mendukung: kegiatan diadakan di ruang baca perpustakaan." },
+      "sumber": "Seri Penyuluhan Paragraf, hlm. PDF 24–26; bacaan buatan sendiri"
+    },
+    {
+      "id": "10-15", "tes": "TWK", "modul": "10", "kompetensi": "Bahasa Indonesia", "tingkat": "hots",
+      "soal": "Bacalah paragraf berikut.\n\"Kantor itu mengganti formulir kertas dengan formulir elektronik. ..., waktu pengisian menjadi lebih singkat. ..., sebagian pegawai belum terbiasa menggunakannya.\"\nPasangan penghubung yang paling tepat adalah ...",
+      "opsi": { "A": "Sebaliknya; Selain itu", "B": "Akibatnya; Namun", "C": "Namun; Oleh karena itu", "D": "Selain itu; Dengan demikian", "E": "Sesudah itu; Jadi" },
+      "kunci": "B",
+      "alasan": { "A": "Waktu yang singkat bukan kebalikan dari penggantian formulir.", "B": "Benar. Yang pertama menunjukkan akibat, yang kedua pertentangan.", "C": "Urutan hubungannya terbalik.", "D": "Kalimat terakhir bukan simpulan.", "E": "Jadi menandai simpulan, padahal kalimat terakhir berisi pertentangan." },
+      "sumber": "Seri Penyuluhan Paragraf, hlm. PDF 29–36 dan 74–76"
+    },
+    {
+      "id": "10-16", "tes": "TWK", "modul": "10", "kompetensi": "Bahasa Indonesia", "tingkat": "hots",
+      "soal": "Bacalah paragraf berikut.\n\"Di pasar, pedagang mulai membawa sisa sayur ke bak kompos. Di sekolah, siswa memisahkan daun kering dari plastik. Di perumahan, warga menimbun sisa dapur dalam wadah tertutup. Jadi, pengolahan sampah organik mulai dilakukan di berbagai lingkungan.\"\nPola dan ide pokok paragraf tersebut adalah ...",
+      "opsi": { "A": "deduktif; pedagang membawa sisa sayur ke bak kompos", "B": "deduktif; pengolahan sampah organik mulai meluas", "C": "induktif; siswa memisahkan daun kering dari plastik", "D": "induktif; warga menimbun sisa dapur di perumahan", "E": "induktif; pengolahan sampah organik mulai meluas" },
+      "kunci": "E",
+      "alasan": { "A": "Kalimat pertama hanya peristiwa khusus.", "B": "Ide pokoknya tepat, tetapi letaknya di akhir sehingga bukan deduktif.", "C": "Itu rincian, bukan ide pokok.", "D": "Itu rincian, bukan ide pokok.", "E": "Benar. Peristiwa khusus diikuti simpulan sebagai kalimat topik." },
+      "sumber": "Seri Penyuluhan Paragraf, hlm. PDF 72–76; bacaan buatan sendiri"
+    },
+    {
+      "id": "10-17", "tes": "TWK", "modul": "10", "kompetensi": "Bahasa Indonesia", "tingkat": "hots",
+      "soal": "Bacalah paragraf berikut.\n\"Bus sekolah membantu siswa tiba tepat waktu. Rutenya melewati tiga dusun yang jauh dari sekolah. Sementara itu, kantin sekolah perlu menyediakan makanan sehat. Menu kantin sebaiknya memuat sayur dan buah.\"\nPerbaikan yang paling tepat untuk paragraf tersebut adalah ...",
+      "opsi": { "A": "memindahkan kalimat tentang rute ke akhir paragraf", "B": "menambahkan kata jadi di awal kalimat tentang menu", "C": "memisahkan pembahasan bus dan kantin ke dua paragraf", "D": "menghapus kalimat pertama agar paragraf lebih ringkas", "E": "mengganti kata sementara itu dengan kata oleh karena itu" },
+      "kunci": "C",
+      "alasan": { "A": "Dua gagasan utama tetap tercampur.", "B": "Penanda simpulan tidak menyatukan dua gagasan.", "C": "Benar. Dua gagasan utama dipisahkan ke paragraf berbeda.", "D": "Gagasan tentang bus justru kehilangan kalimat topik.", "E": "Kantin bukan akibat dari bus sekolah." },
+      "sumber": "Seri Penyuluhan Paragraf, hlm. PDF 24–26; bacaan buatan sendiri"
+    },
+    {
+      "id": "10-18", "tes": "TWK", "modul": "10", "kompetensi": "Bahasa Indonesia", "tingkat": "hots",
+      "soal": "Sebuah surat tugas memuat kalimat: \"Tugas panitia adalah pendaftaran peserta, menyusun jadwal, dan dibagikannya konsumsi.\" Perbaikan yang paling tepat adalah ...",
+      "opsi": { "A": "Tugas panitia adalah pendaftaran peserta, menyusun jadwal, dan membagikan konsumsi.", "B": "Tugas panitia adalah mendaftar peserta, menyusun jadwal, dan membagikan konsumsi.", "C": "Tugas panitia adalah peserta didaftar, menyusun jadwal, dan pembagian konsumsi.", "D": "Tugas panitia adalah mendaftar peserta, jadwal disusun, dan dibagikannya konsumsi.", "E": "Tugas panitia adalah pendaftaran peserta, jadwal disusun, dan membagikan konsumsi." },
+      "kunci": "B",
+      "alasan": { "A": "Pendaftaran tidak sejajar dengan menyusun dan membagikan.", "B": "Benar. Ketiga unsur memakai bentuk kata kerja aktif.", "C": "Bentuk ketiga unsur berbeda.", "D": "Kata kerja aktif bercampur dengan bentuk pasif.", "E": "Kata benda, bentuk pasif, dan kata kerja aktif bercampur." },
+      "sumber": "Seri Penyuluhan Kalimat, bab VIII (kesejajaran)"
+    },
+    {
+      "id": "10-19", "tes": "TWK", "modul": "10", "kompetensi": "Bahasa Indonesia", "tingkat": "hots",
+      "soal": "Seorang pegawai menulis: \"Walaupun para peserta-peserta sudah hadir, tetapi acara belum dimulai.\" Perbaikan yang paling tepat adalah ...",
+      "opsi": { "A": "Walaupun para peserta sudah hadir, tetapi acara belum dimulai.", "B": "Walaupun peserta-peserta sudah hadir, namun acara belum dimulai.", "C": "Para peserta-peserta sudah hadir, tetapi acara belum dimulai.", "D": "Walaupun para peserta sudah hadir, acara belum dimulai.", "E": "Walaupun para peserta-peserta sudah hadir, acara belum dimulai." },
+      "kunci": "D",
+      "alasan": { "A": "Konjungsi pertentangan masih ganda.", "B": "Konjungsi masih ganda.", "C": "Bentuk para peserta-peserta masih berlebihan.", "D": "Benar. Penanda jamak tidak berlebihan dan konjungsinya tunggal.", "E": "Penanda jamak masih berlebihan." },
+      "sumber": "Seri Penyuluhan Kalimat, bab VIII (kehematan dan konjungsi)"
+    },
+    {
+      "id": "10-20", "tes": "TWK", "modul": "10", "kompetensi": "Bahasa Indonesia", "tingkat": "hots",
+      "soal": "Bacalah paragraf berikut.\n\"Berjalan kaki ke kantor memberi Raka waktu untuk menyiapkan rencana kerja. Di sepanjang jalan, ia mengurutkan tugas yang harus diselesaikan. ....\"\nKalimat yang paling tepat untuk melanjutkan paragraf tersebut secara padu adalah ...",
+      "opsi": { "A": "Setibanya di kantor, ia tinggal memulai dari tugas yang paling mendesak.", "B": "Sebaliknya, kantor tempatnya bekerja baru saja dicat dengan warna putih.", "C": "Selain itu, harga sepatu di toko dekat kantornya cenderung makin mahal.", "D": "Namun, teman sekantornya lebih senang membaca buku pada akhir pekan.", "E": "Oleh karena itu, semua pegawai wajib berjalan kaki menuju kantor mereka." },
+      "kunci": "A",
+      "alasan": { "A": "Benar. Melanjutkan gagasan tentang rencana kerja Raka.", "B": "Warna kantor tidak berkaitan dan tidak ada hubungan kebalikan.", "C": "Harga sepatu menyimpang dari gagasan utama.", "D": "Kebiasaan teman tidak berkaitan.", "E": "Simpulan itu tidak didukung oleh pengalaman satu orang." },
+      "sumber": "Seri Penyuluhan Paragraf, hlm. PDF 24–28; bacaan buatan sendiri"
+    }
+  ]
+}

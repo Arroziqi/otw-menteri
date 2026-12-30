@@ -1,0 +1,126 @@
+{
+ "judul": "Latihan Deret Angka",
+ "menit": 14,
+ "soal": [
+  {
+   "id": "17-01", "tes": "TIU", "modul": "17", "kompetensi": "deret angka", "tingkat": "dasar",
+   "soal": "7, 13, 19, 25, ...",
+   "opsi": {"A": "30", "B": "31", "C": "32", "D": "33", "E": "37"},
+   "kunci": "B",
+   "alasan": {"A": "Hanya menambah 5, padahal bedanya 6.", "B": "Benar. Setiap suku ditambah 6: 25 + 6 = 31.", "C": "Menambah 7, bukan 6.", "D": "Menambah 8, bukan 6.", "E": "Ini suku sesudah 31, bukan suku berikutnya."},
+   "sumber": "Soal karangan; barisan aritmetika 25 + 6"
+  },
+  {
+   "id": "17-02", "tes": "TIU", "modul": "17", "kompetensi": "deret angka", "tingkat": "dasar",
+   "soal": "96, 89, 82, 75, ...",
+   "opsi": {"A": "66", "B": "69", "C": "67", "D": "68", "E": "61"},
+   "kunci": "D",
+   "alasan": {"A": "Mengurangi 9, bukan 7.", "B": "Mengurangi 6, bukan 7.", "C": "Mengurangi 8, bukan 7.", "D": "Benar. Setiap suku dikurangi 7: 75 - 7 = 68.", "E": "Ini suku sesudah 68."},
+   "sumber": "Soal karangan; barisan aritmetika 75 - 7"
+  },
+  {
+   "id": "17-03", "tes": "TIU", "modul": "17", "kompetensi": "deret angka", "tingkat": "dasar",
+   "soal": "4, 12, 36, 108, ...",
+   "opsi": {"A": "324", "B": "216", "C": "180", "D": "432", "E": "144"},
+   "kunci": "A",
+   "alasan": {"A": "Benar. Setiap suku dikali 3: 108 × 3 = 324.", "B": "Mengalikan 2, padahal rasionya 3.", "C": "Mengulang selisih terakhir, yaitu 72.", "D": "Mengalikan 4, padahal rasionya 3.", "E": "Menambah 36, bukan mengalikan 3."},
+   "sumber": "Soal karangan; barisan geometri 108 × 3"
+  },
+  {
+   "id": "17-04", "tes": "TIU", "modul": "17", "kompetensi": "deret angka", "tingkat": "dasar",
+   "soal": "640, 320, 160, 80, ...",
+   "opsi": {"A": "0", "B": "20", "C": "60", "D": "70", "E": "40"},
+   "kunci": "E",
+   "alasan": {"A": "Mengulang pengurangan 80.", "B": "Ini suku sesudah 40.", "C": "Mengurangi 20 tidak sesuai pola.", "D": "Mengurangi 10 tidak sesuai pola.", "E": "Benar. Setiap suku dibagi 2: 80 : 2 = 40."},
+   "sumber": "Soal karangan; barisan geometri 80 : 2"
+  },
+  {
+   "id": "17-05", "tes": "TIU", "modul": "17", "kompetensi": "deret angka", "tingkat": "aplikasi",
+   "soal": "5, 7, 11, 17, 25, ...",
+   "opsi": {"A": "33", "B": "34", "C": "35", "D": "36", "E": "37"},
+   "kunci": "C",
+   "alasan": {"A": "Mengulang selisih 8.", "B": "Menambah 9, padahal selisih naik 2.", "C": "Benar. Selisihnya 2, 4, 6, 8, lalu 10: 25 + 10 = 35.", "D": "Menambah 11, bukan 10.", "E": "Menambah 12, melompati satu tingkat."},
+   "sumber": "Soal karangan; 25 + 10"
+  },
+  {
+   "id": "17-06", "tes": "TIU", "modul": "17", "kompetensi": "deret angka", "tingkat": "aplikasi",
+   "soal": "10, 11, 14, 23, 50, ...",
+   "opsi": {"A": "131", "B": "77", "C": "104", "D": "123", "E": "150"},
+   "kunci": "A",
+   "alasan": {"A": "Benar. Selisihnya 1, 3, 9, 27 (tiap selisih dikali 3), berikutnya 81: 50 + 81 = 131.", "B": "Mengulang selisih 27.", "C": "Selisih hanya dikali 2.", "D": "Menambah 73, bukan 81.", "E": "Mengalikan suku terakhir dengan 3."},
+   "sumber": "Soal karangan; 50 + 81"
+  },
+  {
+   "id": "17-07", "tes": "TIU", "modul": "17", "kompetensi": "deret angka", "tingkat": "aplikasi",
+   "soal": "5, 10, 7, 14, 11, 22, ...",
+   "opsi": {"A": "44", "B": "18", "C": "25", "D": "26", "E": "19"},
+   "kunci": "E",
+   "alasan": {"A": "Mengalikan 2, padahal giliran mengurangi 3.", "B": "Mengurangi 4, bukan 3.", "C": "Menambah 3, padahal seharusnya mengurangi.", "D": "Menambah 4 tidak sesuai pola.", "E": "Benar. Aturannya kali 2 lalu kurang 3 bergantian: 22 - 3 = 19."},
+   "sumber": "Soal karangan; 22 - 3"
+  },
+  {
+   "id": "17-08", "tes": "TIU", "modul": "17", "kompetensi": "deret angka", "tingkat": "aplikasi",
+   "soal": "3, 40, 7, 35, 11, 30, ...",
+   "opsi": {"A": "25", "B": "15", "C": "14", "D": "34", "E": "16"},
+   "kunci": "B",
+   "alasan": {"A": "Ini suku posisi genap berikutnya, bukan posisi ketujuh.", "B": "Benar. Posisi ganjil 3, 7, 11 ditambah 4, sehingga 15. Posisi genap 40, 35, 30 dikurangi 5.", "C": "Menambah 3, bukan 4.", "D": "Menambah 4 pada suku posisi genap.", "E": "Menambah 5, bukan 4."},
+   "sumber": "Soal karangan; 11 + 4"
+  },
+  {
+   "id": "17-09", "tes": "TIU", "modul": "17", "kompetensi": "deret angka", "tingkat": "aplikasi",
+   "soal": "2, 6, 18, ..., 162, 486. Bilangan yang tepat untuk mengisi titik-titik adalah ...",
+   "opsi": {"A": "36", "B": "72", "C": "90", "D": "54", "E": "108"},
+   "kunci": "D",
+   "alasan": {"A": "Hanya dikali 2 dari 18.", "B": "Dikali 4 dari 18, tidak sesuai rasio.", "C": "Ini rata-rata 18 dan 162, padahal polanya perkalian.", "D": "Benar. Rasionya 3: 18 × 3 = 54 dan 54 × 3 = 162.", "E": "Dikali 6 dari 18, sehingga tidak cocok dengan 162."},
+   "sumber": "Soal karangan; 18 × 3"
+  },
+  {
+   "id": "17-10", "tes": "TIU", "modul": "17", "kompetensi": "deret angka", "tingkat": "aplikasi",
+   "soal": "Pada barisan aritmetika 8, 14, 20, 26, ..., suku ke-15 adalah ...",
+   "opsi": {"A": "86", "B": "90", "C": "92", "D": "98", "E": "104"},
+   "kunci": "C",
+   "alasan": {"A": "Ini suku ke-14.", "B": "Hanya menghitung 15 × 6.", "C": "Benar. Un = a + (n - 1)b, sehingga 8 + 14 × 6 = 92.", "D": "Ini suku ke-16.", "E": "Ini suku ke-17."},
+   "sumber": "Soal karangan; 8 + 14 × 6"
+  },
+  {
+   "id": "17-11", "tes": "TIU", "modul": "17", "kompetensi": "deret angka", "tingkat": "hots",
+   "soal": "2, 81, 6, 27, 18, 9, ..., ...",
+   "opsi": {"A": "36 dan 3", "B": "54 dan 6", "C": "3 dan 54", "D": "30 dan 3", "E": "54 dan 3"},
+   "kunci": "E",
+   "alasan": {"A": "18 hanya dikali 2, padahal rasionya 3.", "B": "Bilangan kedua yang diisi seharusnya 9 : 3 = 3.", "C": "Nilainya benar, tetapi urutan posisinya terbalik.", "D": "Suku posisi ganjil dikali 3, bukan ditambah 12.", "E": "Benar. Posisi ganjil 2, 6, 18 dikali 3, sehingga 54. Posisi genap 81, 27, 9 dibagi 3, sehingga 3."},
+   "sumber": "Soal karangan; 18 × 3 dan 9 : 3"
+  },
+  {
+   "id": "17-12", "tes": "TIU", "modul": "17", "kompetensi": "deret angka", "tingkat": "hots",
+   "soal": "100, 98, 94, 87, 76, ...",
+   "opsi": {"A": "65", "B": "61", "C": "60", "D": "59", "E": "54"},
+   "kunci": "C",
+   "alasan": {"A": "Mengulang pengurangan 11.", "B": "Mengurangi 15, padahal seharusnya 16.", "C": "Benar. Pengurangnya 2, 4, 7, 11; kenaikannya 2, 3, 4, lalu 5. Pengurang berikutnya 16, sehingga 76 - 16 = 60.", "D": "Mengurangi 17, bukan 16.", "E": "Mengurangi dua kali 11 tidak sesuai pola."},
+   "sumber": "Soal karangan; 76 - 16"
+  },
+  {
+   "id": "17-13", "tes": "TIU", "modul": "17", "kompetensi": "deret angka", "tingkat": "hots",
+   "soal": "4, 7, 14, 17, 34, 37, 74, ...",
+   "opsi": {"A": "77", "B": "148", "C": "94", "D": "84", "E": "114"},
+   "kunci": "A",
+   "alasan": {"A": "Benar. Aturannya tambah 3 lalu kali 2 bergantian: 74 + 3 = 77.", "B": "Mengalikan 2, padahal giliran menambah 3.", "C": "Menambah 20 tidak sesuai aturan.", "D": "Menambah 10 tidak sesuai aturan.", "E": "Menambah 40 tidak sesuai aturan."},
+   "sumber": "Soal karangan; 74 + 3"
+  },
+  {
+   "id": "17-14", "tes": "TIU", "modul": "17", "kompetensi": "deret angka", "tingkat": "hots",
+   "soal": "1, 50, 4, 45, 9, 40, 16, 35, ...",
+   "opsi": {"A": "30", "B": "23", "C": "21", "D": "25", "E": "36"},
+   "kunci": "D",
+   "alasan": {"A": "Ini suku posisi genap berikutnya.", "B": "Mengulang selisih 7, padahal selisih naik 2.", "C": "Menambah 5 mengambil aturan lapis lain.", "D": "Benar. Posisi ganjil 1, 4, 9, 16 berselisih 3, 5, 7, lalu 9, sehingga 25. Posisi genap dikurangi 5.", "E": "Ini suku ganjil sesudah 25."},
+   "sumber": "Soal karangan; 16 + 9"
+  },
+  {
+   "id": "17-15", "tes": "TIU", "modul": "17", "kompetensi": "deret angka", "tingkat": "hots",
+   "soal": "3, 5, 9, 15, 23, 34, 45. Satu bilangan pada deret tersebut salah, yaitu ...",
+   "opsi": {"A": "23", "B": "34", "C": "45", "D": "15", "E": "9"},
+   "kunci": "B",
+   "alasan": {"A": "23 sesuai karena 15 + 8 = 23.", "B": "Benar. Selisihnya seharusnya 2, 4, 6, 8, 10, 12, sehingga 34 seharusnya 33 dan 33 + 12 = 45.", "C": "45 salah dipakai di sini: suku keenam yang benar (33) ditambah 12 = 45.", "D": "15 sesuai karena 9 + 6 = 15.", "E": "9 sesuai karena 5 + 4 = 9."},
+   "sumber": "Soal karangan; 23 + 10 = 33"
+  }
+ ]
+}

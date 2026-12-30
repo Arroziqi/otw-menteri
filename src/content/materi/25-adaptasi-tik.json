@@ -1,0 +1,164 @@
+{
+ "modul": "25",
+ "judul": "Adaptasi TIK",
+ "kompetensi": "adaptasi TIK",
+ "status": "terverifikasi",
+ "tujuan": [
+  "Menjelaskan apa yang dinilai pada kompetensi adaptasi TIK dalam TKP.",
+  "Memilih tindakan yang memanfaatkan teknologi untuk mempermudah tugas tanpa melanggar etika.",
+  "Mengenali kewajiban pokok saat menangani data pribadi.",
+  "Menghindari jawaban yang menolak teknologi atau memakainya tanpa pikir panjang."
+ ],
+ "peta": [
+  "Yang dinilai menurut kisi-kisi",
+  "Nilai Adaptif bagi ASN",
+  "Pelindungan data pribadi",
+  "Etika dan larangan di ruang digital",
+  "Cara penilaian TKP",
+  "Cara memilih jawaban",
+  "Contoh dibahas"
+ ],
+ "bagian": [
+  {
+   "judul": "Yang dinilai menurut kisi-kisi",
+   "label": "Resmi",
+   "paragraf": [
+    "Kisi-kisi TKP menilai adaptasi terhadap perkembangan teknologi informasi dan komunikasi dengan tujuan: mampu menyesuaikan diri terhadap perkembangan dan perubahan TIK melalui penerimaan serta pemanfaatan TIK secara bijak guna mempermudah penyelesaian tugas, dengan tetap mematuhi prinsip etis yang relevan."
+   ],
+   "butir": [
+    "Menyesuaikan diri: mau belajar ketika cara kerja berubah.",
+    "Menerima dan memanfaatkan: teknologi dipakai, bukan sekadar disetujui.",
+    "Secara bijak: dipilih sesuai kebutuhan dan risikonya.",
+    "Mempermudah tugas: hasil kerja menjadi lebih cepat, tepat, atau mudah dijangkau.",
+    "Tetap etis: data, hak orang lain, dan aturan dijaga."
+   ],
+   "rujukan": [1]
+  },
+  {
+   "judul": "Nilai Adaptif bagi ASN",
+   "label": "Resmi",
+   "paragraf": [
+    "Pasal 4 UU 20/2023 memuat nilai dasar Adaptif: terus berinovasi dan antusias dalam menggerakkan serta menghadapi perubahan."
+   ],
+   "butir": [
+    "Cepat menyesuaikan diri.",
+    "Terus berinovasi dan mengembangkan kreativitas.",
+    "Bertindak proaktif."
+   ],
+   "rujukan": [2]
+  },
+  {
+   "judul": "Data pribadi menurut UU 27/2022",
+   "label": "Resmi",
+   "paragraf": [
+    "ASN sering memegang data warga. Undang-Undang Pelindungan Data Pribadi membedakan data spesifik dan data umum, serta memberi hak kepada orang yang datanya diproses (subjek data)."
+   ],
+   "tabel": {
+    "kolom": ["Hal", "Isi pokok"],
+    "baris": [
+     ["Contoh data spesifik (Pasal 4)", "Data kesehatan, biometrik, genetika, catatan kejahatan, data anak, dan data lain sesuai peraturan."],
+     ["Contoh data umum (Pasal 4)", "Nama lengkap, jenis kelamin, agama, status perkawinan, dan data yang dikombinasikan untuk mengidentifikasi seseorang."],
+     ["Hak subjek data (Pasal 5 sampai 9)", "Mendapat informasi, memperbaiki data, mengakses dan memperoleh salinan, mengakhiri pemrosesan atau menghapus, serta menarik persetujuan."],
+     ["Prinsip (Pasal 16 ayat (2))", "Antara lain pengumpulan terbatas, spesifik, sah, dan transparan; sesuai tujuan; menjamin hak subjek; akurat."],
+     ["Dasar pemrosesan (Pasal 20)", "Pengendali wajib punya dasar, antara lain persetujuan sah eksplisit, perjanjian, kewajiban hukum, atau kepentingan vital."],
+     ["Keamanan (Pasal 35 dan 36)", "Wajib melindungi keamanan data dan menjaga kerahasiaannya."],
+     ["Kegagalan pelindungan (Pasal 46 ayat (1))", "Pemberitahuan tertulis paling lambat 3 x 24 jam kepada subjek data dan lembaga."],
+     ["Petugas pelindungan data (Pasal 53 ayat (1))", "Wajib ditunjuk antara lain bila data diproses untuk pelayanan publik."],
+     ["Larangan (Pasal 65 dan 66)", "Memperoleh, mengumpulkan, mengungkapkan, atau menggunakan data pribadi orang lain secara melawan hukum; membuat data pribadi palsu."]
+    ]
+   },
+   "butir": [
+    "Pelanggaran kewajiban tertentu dikenai sanksi administratif (Pasal 57), sedangkan pelanggaran larangan diancam pidana (Pasal 67 dan 68)."
+   ],
+   "rujukan": [3]
+  },
+  {
+   "judul": "Larangan di ruang digital",
+   "label": "Resmi",
+   "paragraf": [
+    "UU ITE (11/2008) diubah dengan UU 19/2016 dan UU 1/2024. UU 1/2026 kemudian mencabut sejumlah pasalnya, antara lain ketentuan tentang muatan kesusilaan, penghinaan, ujaran kebencian, akses ilegal, dan intersepsi yang lama. Perbuatan itu tetap dilarang dan diatur dalam KUHP (UU 1/2023). Jadi jangan menghafal nomor pasal UU ITE lama untuk perbuatan tersebut."
+   ],
+   "butir": [
+    "Pasal 27 ayat (2): mendistribusikan muatan perjudian.",
+    "Pasal 27A: menyerang kehormatan atau nama baik orang dengan menuduhkan suatu hal agar diketahui umum melalui sistem elektronik.",
+    "Pasal 27B: pemerasan dengan ancaman.",
+    "Pasal 28 ayat (1): berita bohong atau menyesatkan yang merugikan materiel konsumen.",
+    "Pasal 28 ayat (3): menyebarkan berita bohong yang diketahuinya, yang menimbulkan kerusuhan di masyarakat.",
+    "Pasal 29: mengirim langsung kepada korban ancaman kekerasan atau hal yang menakut-nakuti.",
+    "Pasal 32, 33, dan 35: mengubah, merusak, atau memindahkan informasi elektronik tanpa hak, mengganggu sistem elektronik, serta memanipulasi data agar dianggap otentik."
+   ],
+   "rujukan": [4, 5, 6]
+  },
+  {
+   "judul": "Cara penilaian TKP",
+   "label": "Resmi",
+   "paragraf": [
+    "Menurut kisi-kisi, jawaban TKP bernilai paling rendah 1 dan paling tinggi 5, sedangkan soal yang tidak dijawab bernilai 0. Jangan mengosongkan soal."
+   ],
+   "rujukan": [1]
+  },
+  {
+   "judul": "Cara memilih jawaban",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Nilai 1 sampai 5 pada soal latihan modul ini adalah rancangan penyusun, bukan kunci resmi. Soal TIK jarang menguji hafalan aplikasi; yang dibandingkan adalah sikap Anda terhadap perubahan dan cara Anda memakainya."
+   ],
+   "butir": [
+    "Terima perubahannya lebih dulu, lalu pelajari. Menunda sampai terpaksa bernilai rendah.",
+    "Jaga data dan aturan. Cara tercepat yang membocorkan data bukan jawaban terbaik.",
+    "Bantu orang lain ikut mampu, termasuk warga yang belum terbiasa dengan layanan digital.",
+    "Selesaikan akar: perbaiki proses, bukan hanya gejalanya.",
+    "Sesuai wewenang: pemakaian alat baru untuk data kantor perlu persetujuan unit yang berwenang."
+   ],
+   "tabel": {
+    "kolom": ["Pola tindakan", "Perkiraan mutu dalam latihan"],
+    "baris": [
+     ["Memanfaatkan teknologi, menjaga etika, dan membantu orang lain", "Paling tuntas"],
+     ["Memanfaatkan dengan aman, tetapi hanya untuk diri sendiri", "Baik"],
+     ["Menunggu pelatihan atau perintah", "Sedang"],
+     ["Meminta orang lain mengerjakan bagian digital", "Lemah"],
+     ["Kembali ke cara lama", "Paling lemah"]
+    ]
+   },
+   "rujukan": [1, 2]
+  },
+  {
+   "judul": "Contoh dibahas 1: aplikasi baru yang merepotkan",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Situasi: kantor mewajibkan aplikasi persuratan baru dan pekerjaan Anda melambat pada minggu pertama. Kembali memakai surat cetak berarti menolak perubahan. Meminta rekan muda mengunggahkan surat menyelesaikan tugas hari itu, tetapi Anda tidak menyesuaikan diri. Menunggu pelatihan resmi wajar, namun pasif. Mempelajari panduan dan berlatih sendiri sudah baik. Paling tuntas: berlatih sendiri, mencatat kendala untuk diteruskan kepada pengelola aplikasi, dan berbagi cara yang berhasil kepada rekan."
+   ],
+   "rujukan": [1, 2]
+  },
+  {
+   "judul": "Contoh dibahas 2: daftar data warga diminta lewat pesan",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Situasi: seseorang yang mengaku dari instansi lain meminta daftar penerima bantuan lewat aplikasi pesan. Langsung mengirim berisiko mengungkapkan data secara melawan hukum. Mengirim sebagian nama tetap mengungkapkan data. Mengabaikan pesan aman, tetapi permintaan yang mungkin sah tidak dilayani. Menolak sambil menyarankan surat resmi sudah baik. Paling tuntas: memastikan identitas dan dasar permintaan, meneruskannya kepada atasan atau petugas pelindungan data, lalu membagikan hanya data yang diperlukan lewat saluran resmi bila disetujui."
+   ],
+   "rujukan": [3]
+  }
+ ],
+ "jebakan": [
+  "Cepat memakai teknologi belum berarti bijak bila datanya terbuka kepada yang tidak berhak.",
+  "Menghindari teknologi demi keamanan tidak memenuhi tujuan mempermudah tugas.",
+  "Data umum seperti nama lengkap tetap data pribadi yang harus dilindungi.",
+  "Niat baik tidak cukup untuk meneruskan kabar yang belum diperiksa.",
+  "Perbuatan yang pasal UU ITE lamanya dicabut tidak otomatis menjadi boleh; ketentuannya pindah ke KUHP."
+ ],
+ "ringkasan": [
+  "Kisi-kisi: menyesuaikan diri, menerima dan memanfaatkan TIK secara bijak, mempermudah tugas, tetap etis.",
+  "Nilai Adaptif: cepat menyesuaikan diri, berinovasi, proaktif.",
+  "Data pribadi: punya dasar pemrosesan, sesuai tujuan, dijaga keamanan dan kerahasiaannya.",
+  "Kegagalan pelindungan data diberitahukan tertulis paling lambat 3 x 24 jam.",
+  "Nilai pada latihan ini rancangan penyusun, bukan kunci resmi."
+ ],
+ "sumber": [
+  { "id": 1, "judul": "Kepmen PANRB 674/2026, kisi-kisi SKD (salinan pihak ketiga)", "url": "https://media.pejuangpns.com/dokumen/formasi-cpns-2026/kepmenpanrb-674-2026-fd9ae6ee6a8f.pdf", "diakses": "2026-12-29" },
+  { "id": 2, "judul": "UU 20/2023 tentang Aparatur Sipil Negara", "url": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf", "diakses": "2026-12-29" },
+  { "id": 3, "judul": "UU 27/2022 tentang Pelindungan Data Pribadi", "url": "https://peraturan.bpk.go.id/Download/224884/UU%20Nomor%2027%20Tahun%202022.pdf", "diakses": "2026-12-29" },
+  { "id": 4, "judul": "UU 11/2008 tentang Informasi dan Transaksi Elektronik", "url": "https://peraturan.bpk.go.id/Download/26683/UU%20Nomor%2011%20Tahun%202008.pdf", "diakses": "2026-12-29" },
+  { "id": 5, "judul": "UU 1/2024 tentang Perubahan Kedua UU ITE", "url": "https://peraturan.bpk.go.id/Download/332870/UU%20Nomor%201%20Tahun%202024.pdf", "diakses": "2026-12-29" },
+  { "id": 6, "judul": "UU 1/2026 tentang Penyesuaian Pidana", "url": "https://peraturan.bpk.go.id/Download/400929/UU%20Nomor%201%20Tahun%202026.pdf", "diakses": "2026-12-29" }
+ ]
+}

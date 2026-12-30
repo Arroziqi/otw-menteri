@@ -1,0 +1,150 @@
+{
+ "modul": "12",
+ "judul": "Perbandingan Kuantitatif",
+ "kompetensi": "perbandingan kuantitatif",
+ "status": "terverifikasi",
+ "tujuan": [
+  "Menentukan apakah x lebih besar, lebih kecil, sama dengan y, atau hubungannya tidak dapat ditentukan.",
+  "Menguji kesimpulan dengan bilangan positif, negatif, nol, dan pecahan.",
+  "Memakai sifat pertidaksamaan, akar, dan kuadrat tanpa salah tanda.",
+  "Membandingkan data dengan memperhatikan satuan, persentase, proporsi, dan banyaknya data."
+ ],
+ "peta": [
+  "Cakupan menurut kisi-kisi",
+  "Cara cepat mengerjakan",
+  "Sifat pertidaksamaan",
+  "Akar, kuadrat, dan pecahan",
+  "Membandingkan data",
+  "Contoh dibahas"
+ ],
+ "bagian": [
+  {
+   "judul": "Cakupan menurut kisi-kisi",
+   "label": "Resmi",
+   "paragraf": [
+    "Kisi-kisi TIU menyebut perbandingan kuantitatif sebagai kemampuan menarik kesimpulan berdasarkan dua atau tiga data kuantitatif."
+   ],
+   "rujukan": [1]
+  },
+  {
+   "judul": "Cara cepat mengerjakan",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Catatan sumber: semua bagian berlabel Pendalaman, termasuk jebakan dan ringkasan, belum diverifikasi ke buku atau terbitan resmi. Rujukan ke Kepmen hanya menunjukkan cakupan, bukan sumber aturan hitungnya. Periksa setiap aturan dengan hitungan.",
+    "Kesimpulan yang mungkin ada empat: x > y, x < y, x = y, atau hubungan tidak dapat ditentukan. Pilih yang terakhir bila dua nilai yang sama-sama memenuhi syarat menghasilkan hubungan berbeda. Langkah di bawah adalah strategi latihan modul ini; soal latihan memberi sekitar 55 detik per soal."
+   ],
+   "butir": [
+    "Baca syarat lebih dulu: apakah bilangannya positif, negatif, bulat, atau di antara 0 dan 1.",
+    "Jika kedua nilai dapat dihitung pasti, hitung atau sederhanakan lalu bandingkan.",
+    "Jika memuat variabel, coba beberapa nilai yang diizinkan syarat: positif, negatif, nol, dan pecahan.",
+    "Begitu dua percobaan memberi hubungan berbeda, jawabannya tidak dapat ditentukan.",
+    "Jika semua percobaan sama hasilnya, cari alasan umum, misalnya tanda dari selisih x - y. Beberapa contoh saja belum membuktikan."
+   ],
+   "rujukan": [1]
+  },
+  {
+   "judul": "Sifat pertidaksamaan",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Sifat berikut memungkinkan perbandingan tanpa mengetahui nilai variabel."
+   ],
+   "tabel": {
+    "kolom": ["Syarat", "Kesimpulan", "Uji angka"],
+    "baris": [
+     ["a > b", "a + c > b + c", "5 > 2, maka 5 - 10 > 2 - 10"],
+     ["a > b dan c > 0", "ac > bc", "5 > 2, maka 15 > 6"],
+     ["a > b dan c < 0", "ac < bc (tanda berbalik)", "5 > 2, maka -15 < -6"],
+     ["a > b > 0", "1/a < 1/b", "5 > 2, maka 1/5 < 1/2"],
+     ["a > b dan b > c", "a > c", "5 > 2 dan 2 > -1, maka 5 > -1"]
+    ]
+   },
+   "butir": [
+    "Jangan mengalikan atau membagi dengan variabel yang tandanya belum diketahui.",
+    "Jika pengalinya 0, kedua ruas menjadi sama, yaitu 0."
+   ],
+   "rujukan": [1]
+  },
+  {
+   "judul": "Akar, kuadrat, dan pecahan",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Persamaan x^2 = 9 memberi x = 3 atau x = -3. Sebaliknya, akar(9) hanya bernilai 3 karena akar utama tidak negatif. Akibatnya akar(x^2) sama dengan nilai mutlak x, bukan selalu x."
+   ],
+   "tabel": {
+    "kolom": ["Nilai x", "Urutan", "Contoh"],
+    "baris": [
+     ["0 < x < 1", "x^2 < x < akar(x)", "x = 0,25: 0,0625 < 0,25 < 0,5"],
+     ["x > 1", "akar(x) < x < x^2", "x = 4: 2 < 4 < 16"],
+     ["x = 0 atau x = 1", "x^2 = x = akar(x)", "0 dan 1 tidak berubah"]
+    ]
+   },
+   "butir": [
+    "a > b tidak menjamin a^2 > b^2. Contoh: 1 > -2, tetapi 1 < 4.",
+    "Untuk a dan b tidak negatif, akar(a x b) = akar(a) x akar(b).",
+    "Umumnya akar(a + b) tidak sama dengan akar(a) + akar(b). Contoh: akar(9 + 16) = 5, sedangkan akar(9) + akar(16) = 7."
+   ],
+   "rujukan": [1]
+  },
+  {
+   "judul": "Membandingkan data",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Sebelum membandingkan, samakan satuan (rupiah, jam, unit), skala (ribuan atau juta), dan periode.",
+    "Tiga ukuran yang sering tertukar: perubahan nilai (selisih), persentase perubahan, dan proporsi terhadap total."
+   ],
+   "tabel": {
+    "kolom": ["Ukuran", "Cara hitung", "Contoh"],
+    "baris": [
+     ["Perubahan nilai (selisih)", "nilai baru - nilai lama", "Dari 50 ke 60: selisih 10"],
+     ["Persentase perubahan", "selisih dibagi nilai lama, dikali 100%", "10/50 = 20%"],
+     ["Proporsi", "bagian dibagi total, dikali 100%", "60 dari 240 = 25%"]
+    ]
+   },
+   "butir": [
+    "Rata-rata atau persentase tanpa jumlah data tidak cukup untuk membandingkan jumlah. Contoh: 50% dari 10 orang adalah 5, sedangkan 20% dari 100 orang adalah 20."
+   ],
+   "rujukan": [1]
+  },
+  {
+   "judul": "Contoh dibahas",
+   "label": "Pendalaman",
+   "tabel": {
+    "kolom": ["Diketahui", "Jalan pikir", "Kesimpulan"],
+    "baris": [
+     ["x = 5/9 dan y = 0,55", "5/9 = 0,555..., sedikit lebih dari 0,55.", "x > y"],
+     ["x = akar(50) dan y = 7", "7 = akar(49), dan 50 lebih dari 49.", "x > y"],
+     ["a < 0, x = 3a dan y = 2a", "x - y = a, dan a negatif.", "x < y"],
+     ["x = a^2 dan y = a", "a = 2 memberi x > y, tetapi a = 0,5 memberi x < y.", "Tidak dapat ditentukan"],
+     ["x^2 = 4 dan y = -3", "x bernilai 2 atau -2, keduanya lebih dari -3.", "x > y"],
+     ["x = 0,3 ribu unit dan y = 300 unit", "0,3 ribu sama dengan 300.", "x = y"],
+     ["Regu A naik dari 20 ke 30 poin, regu B dari 80 ke 100 poin", "Selisih B lebih besar (20 lawan 10), tetapi persentase A lebih besar (50% lawan 25%).", "Tergantung ukuran yang ditanyakan"]
+    ]
+   },
+   "rujukan": [1]
+  }
+ ],
+ "jebakan": [
+  "Menganggap variabel pasti bilangan bulat positif padahal soal tidak menyatakannya.",
+  "Lupa membalik tanda saat mengalikan atau membagi dengan bilangan negatif.",
+  "Mengira x^2 = 9 hanya berarti x = 3, atau mengira akar(9) bernilai 3 atau -3.",
+  "Langsung memilih tidak dapat ditentukan hanya karena ada dua nilai x. Periksa dulu apakah hubungannya memang berubah.",
+  "Membandingkan angka yang satuan atau skalanya berbeda.",
+  "Menyamakan persentase yang lebih besar dengan jumlah yang lebih besar.",
+  "Menganggap naik sekian persen lalu turun sekian persen mengembalikan nilai awal."
+ ],
+ "ringkasan": [
+  "Empat kesimpulan: lebih besar, lebih kecil, sama, atau tidak dapat ditentukan.",
+  "Uji positif, negatif, nol, dan pecahan sesuai syarat soal.",
+  "Dikali bilangan negatif, tanda pertidaksamaan berbalik.",
+  "Di antara 0 dan 1: x^2 < x < akar(x). Di atas 1 urutannya terbalik.",
+  "Untuk data, periksa satuan, skala, periode, dan banyaknya data."
+ ],
+ "sumber": [
+  {
+   "id": 1,
+   "judul": "Kepmen PANRB 674/2026 (dibaca dari salinan pihak ketiga; tautan ke portal JDIH Kementerian PANRB)",
+   "url": "https://jdih.menpan.go.id/",
+   "diakses": "2026-12-29"
+  }
+ ]
+}

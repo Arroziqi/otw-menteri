@@ -1,0 +1,18 @@
+{
+  "formasi": "CPNS Kementerian Keuangan",
+  "skd": { "mulai": "2027-02-02", "selesai": "2027-02-21" },
+  "tes": { "kolom": ["Tes", "Soal", "Maks", "Ambang umum"], "baris": [["TWK", "30", "150", "65"], ["TIU", "35", "175", "80"], ["TKP", "45", "225", "166"]] },
+  "akhir": { "kolom": ["Tahap", "Bobot"], "baris": [["SKD", "40% dari nilai akhir"], ["SKB", "60% dari nilai akhir"], ["SKB: CAT BKN", "50% dari SKB"], ["SKB: psikotes (menggugurkan)", "30% dari SKB"], ["SKB: kesehatan dan kebugaran (menggugurkan)", "20% dari SKB"]] },
+  "jadwal": { "kolom": ["Tanggal", "TWK", "TIU / TKP"], "baris": [
+    ["30 Des – 3 Jan", "Diagnostik", "Tes diagnostik, lalu atur porsi belajar"],
+    ["4 – 10 Jan", "Pancasila, bacaan", "Berhitung, deret, pelayanan publik"],
+    ["11 – 17 Jan", "UUD 1945", "Perbandingan, soal cerita, jejaring, sosial budaya"],
+    ["18 – 24 Jan", "Lembaga negara, NKRI, Bhinneka", "Silogisme, analitis, induktif, TIK"],
+    ["25 – 31 Jan", "Sejarah, nasionalisme, integritas, bela negara", "Figural, anti radikalisme"],
+    ["1 Feb – ujian", "Ulang catatan salah", "Tryout tiap 2 hari"]
+  ] },
+  "sumber": [
+    { "id": 1, "judul": "Kepmen PANRB 674/2026 (salinan pihak ketiga)", "url": "https://media.pejuangpns.com/dokumen/formasi-cpns-2026/kepmenpanrb-674-2026-fd9ae6ee6a8f.pdf", "diakses": "2026-12-29" },
+    { "id": 2, "judul": "Pengumuman Kemenkeu PENG-1/PANREK/2026 (salinan pihak ketiga)", "url": "https://rekrutmencpns.id/dokumen/2026/kemenkeu-pengumuman-cpns-2026.pdf", "diakses": "2026-12-29" }
+  ]
+}

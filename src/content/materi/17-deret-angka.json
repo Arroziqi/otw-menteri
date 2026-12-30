@@ -1,0 +1,128 @@
+{
+ "modul": "17",
+ "judul": "Deret Angka",
+ "kompetensi": "deret angka",
+ "status": "terverifikasi",
+ "tujuan": [
+  "Menemukan pola hubungan antarangka pada deret satu lapis dan dua lapis.",
+  "Memakai rumus suku ke-n barisan aritmetika dan geometri.",
+  "Memeriksa aturan pada semua suku sebelum memilih jawaban."
+ ],
+ "peta": [
+  "Cakupan menurut kisi-kisi",
+  "Aritmetika dan geometri",
+  "Cara cepat mengerjakan",
+  "Pola bertingkat",
+  "Dua lapis dan operasi bergantian",
+  "Contoh dibahas"
+ ],
+ "bagian": [
+  {
+   "judul": "Cakupan menurut kisi-kisi",
+   "label": "Resmi",
+   "paragraf": [
+    "Kisi-kisi TIU menyebut deret angka sebagai kemampuan melihat pola hubungan angka."
+   ],
+   "rujukan": [1]
+  },
+  {
+   "judul": "Aritmetika dan geometri",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Barisan adalah daftar bilangan berurutan dengan pola tertentu, sedangkan deret adalah jumlah suku-sukunya. Soal yang disebut deret angka di modul ini meminta pola pada daftar bilangannya."
+   ],
+   "tabel": {
+    "kolom": ["Jenis", "Ciri", "Suku ke-n", "Contoh"],
+    "baris": [
+     ["Aritmetika", "Selisih (b) dua suku berurutan tetap", "a + (n - 1)b", "3, 8, 13, 18 dengan b = 5"],
+     ["Geometri", "Rasio (r) terhadap suku sebelumnya tetap", "a × r^(n - 1)", "2, 6, 18, 54 dengan r = 3"]
+    ]
+   },
+   "butir": [
+    "a adalah suku pertama.",
+    "Selisih boleh negatif, misalnya 10, 7, 4, 1 dengan b = -3."
+   ],
+   "rujukan": [2]
+  },
+  {
+   "judul": "Cara cepat mengerjakan",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Urutan berikut adalah strategi latihan yang disusun untuk modul ini, bukan ketentuan resmi ujian."
+   ],
+   "butir": [
+    "Hitung selisih antarsuku. Jika tetap, deretnya aritmetika.",
+    "Jika tidak, hitung rasionya. Jika tetap, deretnya geometri.",
+    "Jika belum, lihat pola pada deretan selisih (tingkat kedua).",
+    "Jika angkanya naik turun atau melompat, pisahkan suku posisi ganjil dan genap.",
+    "Jika masih belum, coba dua operasi yang bergantian, misalnya kali lalu kurang.",
+    "Uji aturan itu pada semua suku, bukan hanya dua suku pertama."
+   ],
+   "rujukan": [1, 2]
+  },
+  {
+   "judul": "Pola bertingkat",
+   "label": "Pendalaman",
+   "paragraf": [
+    "BELUM TERVERIFIKASI: pola ini tidak ditemukan di sumber yang dibuka. Contohnya disusun untuk latihan. Rujukan bagian ini hanya mendukung cakupan deret angka.",
+    "Selisih antarsuku belum tetap, tetapi selisih dari selisih tetap. Pada 2, 3, 6, 11, 18 selisihnya 1, 3, 5, 7, sehingga selisih berikutnya 9 dan sukunya 27.",
+    "Selisih juga dapat membentuk barisan geometri. Pada 5, 6, 8, 12, 20 selisihnya 1, 2, 4, 8, sehingga suku berikutnya 20 + 16 = 36."
+   ],
+   "rujukan": [1]
+  },
+  {
+   "judul": "Dua lapis dan operasi bergantian",
+   "label": "Pendalaman",
+   "paragraf": [
+    "BELUM TERVERIFIKASI: pola ini tidak ditemukan di sumber yang dibuka. Contohnya disusun untuk latihan. Rujukan bagian ini hanya mendukung cakupan deret angka.",
+    "Pada dua lapis, suku posisi ganjil dan genap membentuk dua barisan terpisah. Pada operasi bergantian, satu barisan dikenai dua aturan secara bergiliran."
+   ],
+   "butir": [
+    "Sebelum menjawab, tentukan suku yang ditanya berada di posisi ganjil atau genap.",
+    "Jika yang ditanya dua suku, jawab menurut urutan posisinya."
+   ],
+   "rujukan": [1]
+  },
+  {
+   "judul": "Contoh dibahas",
+   "label": "Pendalaman",
+   "tabel": {
+    "kolom": ["Deret", "Jalan pikir", "Suku berikutnya"],
+    "baris": [
+     ["3, 8, 13, 18", "Selisih tetap 5.", "23"],
+     ["2, 3, 6, 11, 18", "Selisih 1, 3, 5, 7, lalu 9.", "27"],
+     ["3, 6, 4, 8, 6, 12", "Kali 2 dan kurang 2 bergantian. Giliran kurang 2.", "10"],
+     ["6, 30, 9, 27, 12, 24", "Posisi ganjil 6, 9, 12 tambah 3. Posisi genap 30, 27, 24 kurang 3. Posisi ketujuh ganjil.", "15"]
+    ]
+   },
+   "rujukan": [1, 2]
+  }
+ ],
+ "jebakan": [
+  "Menetapkan aturan hanya dari dua suku pertama.",
+  "Mengulang selisih terakhir padahal selisihnya terus berubah.",
+  "Memaksakan satu pola pada deret yang sebenarnya dua lapis.",
+  "Menjawab suku dari lapis yang salah.",
+  "Salah menghitung n: suku ke-n memakai (n - 1) kali beda atau rasio."
+ ],
+ "ringkasan": [
+  "Periksa selisih, rasio, selisih tingkat kedua, dua lapis, lalu operasi bergantian.",
+  "Aritmetika: Un = a + (n - 1)b.",
+  "Geometri: Un = a × r^(n - 1).",
+  "Aturan harus cocok pada semua suku yang diberikan."
+ ],
+ "sumber": [
+  {
+   "id": 1,
+   "judul": "Kepmen PANRB 674/2026 (dibaca dari salinan pihak ketiga; tautan ke portal JDIH Kementerian PANRB)",
+   "url": "https://jdih.menpan.go.id/",
+   "diakses": "2026-12-29"
+  },
+  {
+   "id": 2,
+   "judul": "Direktorat SMA, Modul Matematika Umum Kelas XI KD 3.6 Barisan dan Deret, 2020 (dibaca dari salinan Wayback)",
+   "url": "https://repositori.kemendikdasmen.go.id/21963/1/XI_Matematika-Umum_KD-3.6_Final.pdf",
+   "diakses": "2026-12-29"
+  }
+ ]
+}

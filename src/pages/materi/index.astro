@@ -1,0 +1,12 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../components/templates/BaseLayout.astro';
+import { RakMateri } from '../../components/organisms/RakMateri';
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const daftar = (await getCollection('materi'))
+  .sort((a, b) => a.data.modul.localeCompare(b.data.modul))
+  .map((m) => ({ modul: m.data.modul, judul: m.data.judul, keterangan: `${m.data.bagian.length} bagian · ${m.data.sumber.length} sumber`, href: `${base}/materi/${m.id}/` }));
+---
+<BaseLayout title="Materi">
+  <RakMateri client:load kunci="materi" daftar={daftar}><h1 slot="judul">Materi</h1></RakMateri>
+</BaseLayout>

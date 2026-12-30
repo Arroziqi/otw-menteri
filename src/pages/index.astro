@@ -1,0 +1,18 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../components/templates/BaseLayout.astro';
+import { Dashboard } from '../components/organisms/Dashboard';
+import daftar from '../content/data/modul.json';
+import ujian from '../content/data/ujian.json';
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const ada = await getCollection('materi');
+// Urutan belajar dari modul.json; modul lain (TIU, TKP) menyusul menurut nomor.
+const lain = ada.filter((e) => !daftar.some((m) => m.modul === e.data.modul)).map((e) => ({ modul: e.data.modul, judul: e.data.judul })).sort((a, b) => a.modul.localeCompare(b.modul));
+const modul = [...daftar, ...lain].map((m) => {
+  const e = ada.find((x) => x.data.modul === m.modul);
+  return { ...m, href: e && `${base}/materi/${e.id}/` };
+});
+---
+<BaseLayout title="Beranda">
+  <Dashboard client:load mulai={ujian.skd.mulai} modul={modul} />
+</BaseLayout>

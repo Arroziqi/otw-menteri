@@ -1,0 +1,144 @@
+{
+ "modul": "03",
+ "judul": "Pembukaan UUD 1945",
+ "kompetensi": "empat konsensus kebangsaan",
+ "status": "terverifikasi",
+ "tujuan": [
+  "Mengenali bunyi keempat alinea Pembukaan UUD 1945 dan membedakan isinya.",
+  "Membedakan cita-cita negara (alinea II) dari tujuan negara (alinea IV).",
+  "Menjelaskan kedudukan Pembukaan dan batas perubahan UUD menurut Pasal 37.",
+  "Menerapkan isi Pembukaan dan pokok-pokok pikirannya dalam studi kasus."
+ ],
+ "peta": [
+  "Bunyi empat alinea",
+  "Tujuan negara dan dasar negara dalam alinea IV",
+  "Kedudukan Pembukaan dan perubahan UUD",
+  "Pokok-pokok pikiran menurut Penjelasan",
+  "Makna tiap alinea",
+  "Dari Piagam Jakarta ke Pembukaan"
+ ],
+ "bagian": [
+  {
+   "judul": "Bunyi empat alinea",
+   "label": "Resmi",
+   "tabel": {
+    "kolom": ["Alinea", "Bunyi"],
+    "baris": [
+     ["I", "Bahwa sesungguhnya kemerdekaan itu ialah hak segala bangsa dan oleh sebab itu, maka penjajahan di atas dunia harus dihapuskan, karena tidak sesuai dengan peri-kemanusiaan dan peri-keadilan."],
+     ["II", "Dan perjuangan pergerakan kemerdekaan Indonesia telah sampailah kepada saat yang berbahagia dengan selamat sentausa mengantarkan rakyat Indonesia ke depan pintu gerbang kemerdekaan Negara Indonesia, yang merdeka, bersatu, berdaulat, adil dan makmur."],
+     ["III", "Atas berkat rakhmat Allah Yang Maha Kuasa dan dengan didorongkan oleh keinginan luhur, supaya berkehidupan kebangsaan yang bebas, maka rakyat Indonesia menyatakan dengan ini kemerdekaannya."],
+     ["IV", "Kemudian dari pada itu untuk membentuk suatu Pemerintah Negara Indonesia yang melindungi segenap bangsa Indonesia dan seluruh tumpah darah Indonesia dan untuk memajukan kesejahteraan umum, mencerdaskan kehidupan bangsa, dan ikut melaksanakan ketertiban dunia yang berdasarkan kemerdekaan, perdamaian abadi dan keadilan sosial, maka disusunlah Kemerdekaan Kebangsaan Indonesia itu dalam suatu Undang-Undang Dasar Negara Indonesia, yang terbentuk dalam suatu susunan Negara Republik Indonesia yang berkedaulatan rakyat dengan berdasarkan kepada Ketuhanan Yang Maha Esa, Kemanusiaan Yang Adil dan Beradab, Persatuan Indonesia dan Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam Permusyawaratan/Perwakilan, serta dengan mewujudkan suatu Keadilan sosial bagi seluruh rakyat Indonesia."]
+    ]
+   },
+   "rujukan": [1, 2]
+  },
+  {
+   "judul": "Isi alinea IV: tujuan dan dasar negara",
+   "label": "Resmi",
+   "paragraf": [
+    "Alinea IV memuat empat tujuan pembentukan Pemerintah Negara Indonesia, penyusunan kemerdekaan kebangsaan dalam suatu Undang-Undang Dasar, susunan negara Republik yang berkedaulatan rakyat, dan lima sila sebagai dasar negara. Kata Pancasila tidak disebut dalam Pembukaan, tetapi rumusannya ada di alinea IV."
+   ],
+   "butir": [
+    "Tujuan 1: melindungi segenap bangsa Indonesia dan seluruh tumpah darah Indonesia.",
+    "Tujuan 2: memajukan kesejahteraan umum.",
+    "Tujuan 3: mencerdaskan kehidupan bangsa.",
+    "Tujuan 4: ikut melaksanakan ketertiban dunia yang berdasarkan kemerdekaan, perdamaian abadi dan keadilan sosial.",
+    "Lima sila: Ketuhanan Yang Maha Esa; Kemanusiaan Yang Adil dan Beradab; Persatuan Indonesia; Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam Permusyawaratan/Perwakilan; Keadilan sosial bagi seluruh rakyat Indonesia."
+   ],
+   "rujukan": [1, 4]
+  },
+  {
+   "judul": "Kedudukan Pembukaan dan perubahan UUD",
+   "label": "Resmi",
+   "paragraf": [
+    "Menurut Aturan Tambahan Pasal II, UUD Negara Republik Indonesia Tahun 1945 terdiri atas Pembukaan dan pasal-pasal. Pasal 37 hanya mengatur perubahan pasal-pasal. Tidak mengubah Pembukaan merupakan salah satu kesepakatan dasar MPR dalam perubahan UUD."
+   ],
+   "tabel": {
+    "kolom": ["Ketentuan Pasal 37", "Isi"],
+    "baris": [
+     ["Pengajuan usul", "Sekurang-kurangnya 1/3 dari jumlah anggota MPR."],
+     ["Kehadiran sidang", "Sekurang-kurangnya 2/3 dari jumlah anggota MPR."],
+     ["Persetujuan", "Sekurang-kurangnya 50% ditambah satu anggota dari seluruh anggota MPR."],
+     ["Ayat (5)", "Bentuk Negara Kesatuan Republik Indonesia tidak dapat diubah."]
+    ]
+   },
+   "rujukan": [1, 4]
+  },
+  {
+   "judul": "Pokok-pokok pikiran Pembukaan",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Empat pokok pikiran diuraikan dalam Penjelasan Umum angka II. Sejak perubahan UUD 1999-2002, Penjelasan bukan lagi bagian UUD, sehingga pokok pikiran ini jangan disebut sebagai isi pasal.",
+    "Menurut Penjelasan, pokok pikiran itu meliputi suasana kebatinan UUD, mewujudkan cita hukum (Rechtsidee) yang menguasai hukum dasar tertulis maupun tidak tertulis, dan dijelmakan dalam pasal-pasal."
+   ],
+   "butir": [
+    "Persatuan: negara melindungi segenap bangsa dan seluruh tumpah darah Indonesia dengan berdasar atas persatuan; negara mengatasi segala paham golongan dan paham perseorangan.",
+    "Keadilan sosial: negara hendak mewujudkan keadilan sosial bagi seluruh rakyat.",
+    "Kedaulatan rakyat: negara berdasar atas kerakyatan dan permusyawaratan perwakilan.",
+    "Ketuhanan dan kemanusiaan: negara berdasar atas Ketuhanan Yang Maha Esa menurut dasar kemanusiaan yang adil dan beradab. UUD harus mewajibkan penyelenggara negara memelihara budi pekerti kemanusiaan yang luhur dan memegang teguh cita-cita moral rakyat yang luhur."
+   ],
+   "rujukan": [3, 4, 1]
+  },
+  {
+   "judul": "Status Penjelasan",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Penjelasan tidak disahkan bersama UUD pada 18 Agustus 1945, melainkan diumumkan dalam Berita Republik Indonesia 1946 nomor 7. Setelah Dekrit 5 Juli 1959, Penjelasan dimuat bersama Pembukaan dan Batang Tubuh."
+   ],
+   "rujukan": [4]
+  },
+  {
+   "judul": "Makna tiap alinea",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Uraian berikut diringkas dari modul diklat Kementerian Pertahanan. Ini bahan diklat, bukan tafsir resmi."
+   ],
+   "tabel": {
+    "kolom": ["Alinea", "Ringkasan", "Uraian"],
+    "baris": [
+     ["I", "Motivasi, dasar, dan pembenaran perjuangan", "Dalil objektif: penjajahan tidak sesuai dengan peri-kemanusiaan dan peri-keadilan. Pernyataan subjektif: aspirasi bangsa untuk membebaskan diri. Melandasi politik luar negeri."],
+     ["II", "Cita-cita bangsa: merdeka, bersatu, berdaulat, adil, makmur", "Perjuangan sampai pada saat menentukan dan momentum itu dimanfaatkan. Kemerdekaan bukan tujuan akhir."],
+     ["III", "Petunjuk atau tekad pelaksanaan", "Motivasi material dan spiritual. Kemerdekaan diperoleh atas berkat rahmat Allah; ada keseimbangan material dan spiritual."],
+     ["IV", "Tugas negara atau tujuan nasional", "Memuat fungsi sekaligus tujuan negara, penyusunan UUD, bentuk Republik yang berkedaulatan rakyat, dan dasar falsafah Pancasila."]
+    ]
+   },
+   "rujukan": [5]
+  },
+  {
+   "judul": "Dari Piagam Jakarta ke Pembukaan",
+   "label": "Pendalaman",
+   "butir": [
+    "22 Juni 1945: Panitia Sembilan menyusun rancangan Pembukaan, yang oleh Yamin disebut Piagam Jakarta.",
+    "Sila pertama dalam rancangan itu: Ketuhanan, dengan kewajiban menjalankan syariat Islam bagi pemeluk-pemeluknya.",
+    "18 Agustus 1945: rumusan itu menjadi Ketuhanan Yang Maha Esa.",
+    "Keppres 150/1959 (Dekrit 5 Juli) menyatakan Piagam Jakarta menjiwai UUD 1945 dan merupakan suatu rangkaian kesatuan dengan Konstitusi tersebut."
+   ],
+   "rujukan": [7, 8, 1, 6]
+  }
+ ],
+ "jebakan": [
+  "Teks alinea IV berbunyi Pemerintah Negara Indonesia, bukan Pemerintahan Negara Indonesia.",
+  "Merdeka, bersatu, berdaulat, adil dan makmur adalah cita-cita di alinea II, bukan empat tujuan negara di alinea IV.",
+  "Kata Pancasila tidak tertulis dalam Pembukaan, walaupun rumusan lima sila ada di alinea IV.",
+  "Pasal 37 mengatur perubahan pasal-pasal, bukan Pembukaan.",
+  "Pokok-pokok pikiran berasal dari Penjelasan, dan Penjelasan bukan lagi bagian UUD."
+ ],
+ "ringkasan": [
+  "Alinea I: kemerdekaan hak segala bangsa dan penjajahan harus dihapuskan.",
+  "Alinea II: perjuangan mengantarkan ke pintu gerbang kemerdekaan negara yang merdeka, bersatu, berdaulat, adil dan makmur.",
+  "Alinea III: pernyataan kemerdekaan atas berkat rakhmat Allah dan dorongan keinginan luhur.",
+  "Alinea IV: empat tujuan negara, Undang-Undang Dasar, Republik berkedaulatan rakyat, dan lima sila.",
+  "UUD 1945 terdiri atas Pembukaan dan pasal-pasal.",
+  "Empat pokok pikiran: persatuan, keadilan sosial, kedaulatan rakyat, serta Ketuhanan dan kemanusiaan."
+ ],
+ "sumber": [
+  { "id": 1, "judul": "UUD 1945 (Satu Naskah)", "url": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf", "diakses": "2026-12-29" },
+  { "id": 2, "judul": "UUD 1945 naskah asli", "url": "https://peraturan.bpk.go.id/Download/92283/UUD45.pdf", "diakses": "2026-12-29" },
+  { "id": 3, "judul": "Penjelasan UUD 1945 (JDIH Kemenkeu)", "url": "https://jdih.kemenkeu.go.id/api/download/FullText/1945/UUDTAHUN~1945UUDPenj.htm", "diakses": "2026-12-29" },
+  { "id": 4, "judul": "Materi Sosialisasi Empat Pilar MPR RI", "url": "https://mpr.go.id/img/sosialisasi/file/1610333787_file_mpr.pdf", "diakses": "2026-12-29" },
+  { "id": 5, "judul": "Modul Ujian Dinas PNS Kemhan 2018", "url": "https://www.kemhan.go.id/ropeg/wp-content/uploads/2018/09/Modul_Udin_KPPI_2018.pdf", "diakses": "2026-12-29" },
+  { "id": 6, "judul": "Keputusan Presiden Nomor 150 Tahun 1959", "url": "https://peraturan.bpk.go.id/Download/87103/Kepres%20No.150%20Tahun%201959.pdf", "diakses": "2026-12-29" },
+  { "id": 7, "judul": "BPIP-ANRI, Naskah Sumber Arsip Dasar Negara II", "url": "https://bpip.go.id/assets/file/publikasi/2026/05/25/3Ewhr0M25FmBZnrY3qXYcvp6eKmqK2IdbcBKUftX.pdf", "diakses": "2026-12-29" },
+  { "id": 8, "judul": "Materi Empat Pilar di Pusdik MK", "url": "https://pusdik.mkri.id/materi/materi_222_4%20Pilar%20MPR%20RI%20.pdf", "diakses": "2026-12-29" }
+ ]
+}

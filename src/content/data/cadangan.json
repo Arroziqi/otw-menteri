@@ -1,0 +1,28 @@
+{
+  "judul": "Data & cadangan",
+  "penjelasan": "Riwayat latihan, nilai tryout, catatan salah, stabilo, dan pilihan tampilan hanya disimpan di browser pada perangkat ini. Tidak ada akun dan tidak ada yang dikirim ke server. Menghapus data browser, memakai mode penyamaran, atau berganti perangkat membuat data tidak ikut.",
+  "eksporJudul": "Simpan cadangan",
+  "eksporTeks": "Unduh satu berkas JSON berisi semua data belajar. Simpan di tempat aman.",
+  "eksporTombol": "Unduh cadangan",
+  "imporJudul": "Pulihkan dari cadangan",
+  "imporTeks": "Pilih berkas cadangan dari perangkat ini atau perangkat lain.",
+  "imporPilih": "Berkas cadangan (.json)",
+  "konfirmasiJudul": "Timpa data di perangkat ini?",
+  "konfirmasiTeks": "Data belajar yang ada sekarang akan diganti seluruhnya, tidak digabung. Bila ragu, unduh cadangan dulu.",
+  "dibuat": "Cadangan dibuat",
+  "ringkasan": { "riwayat": "pengerjaan", "salah": "soal salah", "tryout": "nilai tryout luar" },
+  "timpa": "Ya, timpa",
+  "batal": "Batal",
+  "berhasil": "Data dipulihkan.",
+  "gagalSimpan": "Gagal menyimpan: penyimpanan browser penuh atau diblokir. Data lama tidak diubah.",
+  "diblokir": "Browser memblokir penyimpanan, jadi data belajar tidak bisa dibaca atau disimpan. Izinkan penyimpanan situs ini atau keluar dari mode penyamaran.",
+  "penuh": "Perubahan terakhir tidak tersimpan: penyimpanan browser penuh atau diblokir.",
+  "tautan": "Data tersimpan di perangkat ini saja",
+  "galat": {
+    "ukuran": "Berkas terlalu besar untuk sebuah cadangan.",
+    "bukanJson": "Berkas tidak bisa dibaca sebagai JSON.",
+    "bukanCadangan": "Ini bukan berkas cadangan OTW Menteri.",
+    "versi": "Versi cadangan ini tidak dikenali.",
+    "isi": "Isi cadangan rusak, tidak ada yang diubah. Bagian bermasalah:"
+  }
+}

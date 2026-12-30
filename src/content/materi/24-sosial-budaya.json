@@ -1,0 +1,160 @@
+{
+ "modul": "24",
+ "judul": "Sosial Budaya",
+ "kompetensi": "sosial budaya",
+ "status": "terverifikasi",
+ "tujuan": [
+  "Menjelaskan apa yang dinilai pada kompetensi sosial budaya dalam TKP.",
+  "Memakai tingkatan Perekat Bangsa untuk membandingkan mutu lima tindakan.",
+  "Memilih tindakan yang menghargai keragaman, menyelesaikan akar masalah, dan sesuai wewenang.",
+  "Mengenali jebakan jawaban yang tampak sopan tetapi tidak menyelesaikan apa-apa."
+ ],
+ "peta": [
+  "Yang dinilai menurut kisi-kisi",
+  "Perekat Bangsa dan lima tingkatannya",
+  "Nilai Harmonis bagi ASN",
+  "Cara penilaian TKP",
+  "Cara memilih jawaban",
+  "Situasi yang sering muncul",
+  "Contoh dibahas"
+ ],
+ "bagian": [
+  {
+   "judul": "Yang dinilai menurut kisi-kisi",
+   "label": "Resmi",
+   "paragraf": [
+    "Kisi-kisi TKP menilai sosial budaya dengan tujuan: mampu membangun hubungan sosial yang positif dengan orang lain, didasari penghargaan terhadap keragaman latar belakang sosial budaya, untuk mewujudkan komunitas sosial yang harmonis dan terintegrasi."
+   ],
+   "butir": [
+    "Hubungan sosial yang positif: Anda membangun dan menjaga hubungan, bukan sekadar menghindari pertengkaran.",
+    "Penghargaan terhadap keragaman: perbedaan latar belakang diterima dan diperhitungkan.",
+    "Harmonis dan terintegrasi: hasil akhirnya orang yang berbeda tetap bisa hidup dan bekerja bersama."
+   ],
+   "rujukan": [1]
+  },
+  {
+   "judul": "Perekat Bangsa dalam PermenPANRB 38/2017",
+   "label": "Resmi",
+   "paragraf": [
+    "Kamus kompetensi ASN memuat kompetensi sosial kultural bernama Perekat Bangsa (kode SK.01). Isinya: kemampuan mempromosikan sikap toleransi, keterbukaan, dan peka terhadap perbedaan individu atau kelompok; menjadi perpanjangan tangan pemerintah dalam mempersatukan masyarakat; membangun hubungan sosial psikologis di tengah kemajemukan; serta menjaga persatuan dan kesatuan."
+   ],
+   "tabel": {
+    "kolom": ["Level", "Inti", "Contoh indikator"],
+    "baris": [
+     ["1", "Peka memahami dan menerima kemajemukan", "Menerima dan peka terhadap perbedaan, terbuka dan ingin belajar, mampu bekerja bersama orang berlatar berbeda."],
+     ["2", "Aktif mengembangkan sikap saling menghargai, menekankan persamaan dan persatuan", "Peduli keberagaman, membangun hubungan baik, tenang dan mengendalikan emosi saat ada pertentangan."],
+     ["3", "Mempromosikan dan mengembangkan toleransi dan persatuan", "Mempromosikan sikap menghargai, memetakan kondisi sosial agar respons sesuai budaya setempat dan potensi salah paham diketahui, menjadi mediator konflik."],
+     ["4", "Mendayagunakan perbedaan secara konstruktif dan kreatif", "Mewakili pemerintah menjaga persatuan, mendayagunakan perbedaan untuk tujuan organisasi, membuat program yang mengakomodasi perbedaan."],
+     ["5", "Wakil pemerintah membangun hubungan sosial psikologis", "Menciptakan kelekatan ASN dengan pemangku kepentingan, mengomunikasikan dampak risiko dan rekomendasi korektif, membuat kebijakan yang mengakomodasi perbedaan."]
+    ]
+   },
+   "rujukan": [2, 3]
+  },
+  {
+   "judul": "Nilai Harmonis bagi ASN",
+   "label": "Resmi",
+   "paragraf": [
+    "Pasal 4 UU 20/2023 memuat nilai dasar Harmonis, yaitu saling peduli dan menghargai perbedaan."
+   ],
+   "butir": [
+    "Menghargai setiap orang tanpa membedakan latar belakang.",
+    "Suka menolong.",
+    "Membangun lingkungan kerja yang kondusif."
+   ],
+   "rujukan": [4]
+  },
+  {
+   "judul": "Cara penilaian TKP",
+   "label": "Resmi",
+   "paragraf": [
+    "Menurut kisi-kisi, jawaban TKP bernilai paling rendah 1 dan paling tinggi 5, sedangkan soal yang tidak dijawab bernilai 0. TKP terdiri dari 45 butir. Karena itu, jangan mengosongkan soal."
+   ],
+   "rujukan": [1]
+  },
+  {
+   "judul": "Tentang nilai pada latihan ini",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Nilai 1 sampai 5 pada soal latihan modul ini adalah rancangan penyusun, bukan kunci resmi. Tingkatan Perekat Bangsa dipakai sebagai alat bantu menyusun gradasi; penilaian TKP yang resmi tidak diketahui diturunkan dari tingkatan tersebut."
+   ],
+   "rujukan": [1, 2]
+  },
+  {
+   "judul": "Cara memilih jawaban",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Kelima pilihan biasanya sama-sama terdengar wajar. Bedakan dari seberapa tuntas dan seberapa jauh dampaknya. Ajukan empat pertanyaan secara berurutan."
+   ],
+   "butir": [
+    "Apakah semua pihak dihargai? Tindakan yang memihak satu kelompok atau meminta satu pihak selalu mengalah turun nilainya.",
+    "Apakah akar masalahnya ditangani? Sering kali akarnya informasi yang tidak dipahami, kebiasaan yang tidak diakomodasi, atau prasangka.",
+    "Apakah pihak terkait diajak bicara? Keputusan bersama lebih kuat daripada keputusan sepihak.",
+    "Apakah sesuai peran Anda? Lakukan sendiri yang menjadi wewenang Anda, dan bawa ke atasan atau forum yang tepat untuk hal di luar wewenang."
+   ],
+   "tabel": {
+    "kolom": ["Pola tindakan", "Perkiraan mutu dalam latihan"],
+    "baris": [
+     ["Mendengar semua pihak, menyepakati jalan keluar, dan menjaganya agar berlanjut", "Paling tuntas"],
+     ["Membantu langsung dan menjaga hubungan, tetapi belum menyentuh akar", "Baik"],
+     ["Menyerahkan urusan kepada atasan atau pihak lain tanpa ikut terlibat", "Sedang"],
+     ["Menunggu keadaan reda dengan sendirinya", "Lemah"],
+     ["Menjaga jarak agar tidak terseret", "Paling lemah"]
+    ]
+   },
+   "rujukan": [1, 2]
+  },
+  {
+   "judul": "Situasi yang sering muncul",
+   "label": "Pendalaman",
+   "tabel": {
+    "kolom": ["Situasi", "Arah yang dicari"],
+    "baris": [
+     ["Rekan baru berbeda daerah merasa canggung", "Libatkan dalam pekerjaan, beri ruang bercerita, ajak tim ikut menyesuaikan diri."],
+     ["Warga tidak memahami bahasa layanan", "Bantu saat itu juga, lalu usulkan perbaikan layanan."],
+     ["Candaan tentang suku atau logat", "Tegur dengan sopan, pulihkan orang yang terdampak, sepakati etika tim."],
+     ["Jadwal kegiatan berbenturan dengan ibadah atau adat", "Musyawarahkan jadwal yang dapat diterima bersama."],
+     ["Program ditolak karena tidak sesuai kebiasaan setempat", "Petakan kondisi sosial, dengar tokoh dan warga, sesuaikan cara pelaksanaan."],
+     ["Dua kelompok berselisih", "Tetap tenang, dengar keduanya, tengahi, libatkan pihak berwenang bila perlu."]
+    ]
+   },
+   "rujukan": [2, 4]
+  },
+  {
+   "judul": "Contoh dibahas 1: candaan di ruang kerja",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Situasi: beberapa rekan menirukan logat pegawai baru. Ia tersenyum, tetapi belakangan jarang ikut berbicara. Apa yang Anda lakukan?",
+    "Ikut tersenyum agar suasana tidak kaku adalah yang paling lemah karena candaan dibiarkan terus. Menjauh dari obrolan itu sedikit lebih baik, tetapi pegawai baru tidak terbantu. Melapor langsung ke atasan menunjukkan kepedulian, namun melompati percakapan yang bisa Anda lakukan sendiri. Menghibur pegawai baru secara pribadi membantu, tetapi sumbernya belum disentuh. Paling tuntas: menegur rekan dengan sopan, mengajak pegawai baru terlibat, lalu mengusulkan kesepakatan tim tentang cara bercanda yang saling menghargai."
+   ],
+   "rujukan": [1, 4]
+  },
+  {
+   "judul": "Contoh dibahas 2: jadwal dan hari ibadah",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Situasi: Anda menyusun jadwal sosialisasi, lalu seorang warga menyampaikan bahwa waktunya bertepatan dengan ibadah sebagian warga. Mempertahankan jadwal karena sudah diumumkan mengabaikan keragaman. Meminta warga yang berhalangan membaca ringkasan saja memberi informasi, tetapi mereka tetap tidak ikut. Menambah satu sesi khusus membantu, namun memisahkan warga. Pilihan paling tuntas adalah berkonsultasi dengan perwakilan warga, mengusulkan waktu pengganti kepada atasan, dan memasukkan kalender ibadah serta adat ke dalam penyusunan jadwal berikutnya."
+   ],
+   "rujukan": [1, 2]
+  }
+ ],
+ "jebakan": [
+  "Diam demi menjaga suasana tampak rukun, padahal masalahnya tetap ada.",
+  "Memperlakukan semua orang dengan cara yang persis sama belum tentu adil bila kebutuhannya berbeda.",
+  "Memisahkan kelompok yang berbeda meredam gesekan sesaat, tetapi berlawanan dengan komunitas yang terintegrasi.",
+  "Melapor ke atasan baik bila masalah di luar wewenang, tetapi lemah bila dipakai untuk menghindari percakapan yang bisa Anda lakukan.",
+  "Jawaban yang paling panjang atau paling bersemangat belum tentu paling tepat."
+ ],
+ "ringkasan": [
+  "Kata kunci kisi-kisi: hubungan sosial positif, menghargai keragaman, harmonis, terintegrasi.",
+  "Perekat Bangsa bergerak dari menerima, menghargai, menengahi, sampai mendayagunakan perbedaan.",
+  "Nilai Harmonis: menghargai tanpa membedakan latar belakang, suka menolong, lingkungan kerja kondusif.",
+  "Cari tindakan yang menghargai semua pihak, menyentuh akar, melibatkan mereka, dan sesuai wewenang.",
+  "Nilai pada latihan ini rancangan penyusun, bukan kunci resmi."
+ ],
+ "sumber": [
+  { "id": 1, "judul": "Kepmen PANRB 674/2026, kisi-kisi SKD (salinan pihak ketiga)", "url": "https://media.pejuangpns.com/dokumen/formasi-cpns-2026/kepmenpanrb-674-2026-fd9ae6ee6a8f.pdf", "diakses": "2026-12-29" },
+  { "id": 2, "judul": "PermenPANRB 38/2017 tentang Standar Kompetensi Jabatan ASN", "url": "https://peraturan.bpk.go.id/Download/123418/PERMENPAN%20NOMOR%2038%20TAHUN%202017.pdf", "diakses": "2026-12-29" },
+  { "id": 3, "judul": "Halaman status PermenPANRB 38/2017", "url": "https://peraturan.bpk.go.id/Details/132633/permen-pan-rb-no-38-tahun-2017", "diakses": "2026-12-29" },
+  { "id": 4, "judul": "UU 20/2023 tentang Aparatur Sipil Negara", "url": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf", "diakses": "2026-12-29" }
+ ]
+}

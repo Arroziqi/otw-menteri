@@ -1,0 +1,166 @@
+{
+  "judul": "Modul 05 · Lembaga Negara",
+  "menit": 18,
+  "soal": [
+    {
+      "id": "05-01", "tes": "TWK", "modul": "05", "kompetensi": "empat konsensus kebangsaan", "tingkat": "dasar",
+      "soal": "Menurut UUD 1945, Majelis Permusyawaratan Rakyat terdiri atas ...",
+      "opsi": { "A": "Anggota DPR dan utusan daerah yang diangkat", "B": "Anggota DPD dan utusan golongan yang dipilih", "C": "Anggota DPR dan anggota DPD hasil pemilu", "D": "Anggota DPR, DPD, dan seluruh DPRD provinsi", "E": "Pimpinan DPR, pimpinan DPD, dan para menteri" },
+      "kunci": "C",
+      "alasan": { "A": "Pasal 2 ayat (1) tidak menyebut utusan daerah yang diangkat.", "B": "Utusan golongan tidak termasuk susunan MPR.", "C": "Benar. MPR terdiri atas anggota DPR dan DPD yang dipilih lewat pemilu.", "D": "Anggota DPRD bukan anggota MPR.", "E": "Keanggotaan tidak terbatas pada pimpinan dan menteri tidak termasuk." },
+      "sumber": "UUD 1945 Pasal 2 ayat (1)"
+    },
+    {
+      "id": "05-02", "tes": "TWK", "modul": "05", "kompetensi": "empat konsensus kebangsaan", "tingkat": "dasar",
+      "soal": "Tiga fungsi Dewan Perwakilan Rakyat menurut Pasal 20A ayat (1) UUD 1945 adalah ...",
+      "opsi": { "A": "Legislasi, anggaran, dan pengawasan", "B": "Legislasi, interpelasi, dan pengawasan", "C": "Anggaran, angket, dan pertimbangan", "D": "Legislasi, anggaran, dan pemeriksaan", "E": "Pengawasan, imunitas, dan legislasi" },
+      "kunci": "A",
+      "alasan": { "A": "Benar. Inilah tiga fungsi DPR.", "B": "Interpelasi adalah hak DPR, bukan fungsi.", "C": "Angket adalah hak DPR, bukan fungsi.", "D": "Pemeriksaan keuangan negara dilakukan BPK.", "E": "Imunitas adalah hak anggota." },
+      "sumber": "UUD 1945 Pasal 20A ayat (1)"
+    },
+    {
+      "id": "05-03", "tes": "TWK", "modul": "05", "kompetensi": "empat konsensus kebangsaan", "tingkat": "dasar",
+      "soal": "Sembilan hakim konstitusi ditetapkan Presiden. Komposisi pengajuannya adalah ...",
+      "opsi": { "A": "Tiga oleh MPR, tiga oleh DPR, tiga oleh Presiden", "B": "Tiga oleh KY, tiga oleh DPR, tiga oleh Presiden", "C": "Tiga oleh MA, tiga oleh DPD, tiga oleh Presiden", "D": "Tiga oleh MA, tiga oleh DPR, tiga oleh KY", "E": "Tiga oleh MA, tiga oleh DPR, tiga oleh Presiden" },
+      "kunci": "E",
+      "alasan": { "A": "MPR tidak mengajukan hakim konstitusi.", "B": "KY mengusulkan hakim agung, bukan hakim konstitusi.", "C": "DPD tidak mengajukan hakim konstitusi.", "D": "KY tidak termasuk pengaju; Presiden termasuk.", "E": "Benar. Masing-masing tiga oleh MA, DPR, dan Presiden." },
+      "sumber": "UUD 1945 Pasal 24C ayat (3)"
+    },
+    {
+      "id": "05-04", "tes": "TWK", "modul": "05", "kompetensi": "empat konsensus kebangsaan", "tingkat": "dasar",
+      "soal": "Lembaga yang bertugas memeriksa pengelolaan dan tanggung jawab keuangan negara secara bebas dan mandiri adalah ...",
+      "opsi": { "A": "Dewan Perwakilan Rakyat", "B": "Badan Pemeriksa Keuangan", "C": "Bank sentral Republik Indonesia", "D": "Dewan Perwakilan Daerah", "E": "Mahkamah Agung" },
+      "kunci": "B",
+      "alasan": { "A": "DPR menerima hasil pemeriksaan dan menjalankan fungsi pengawasan.", "B": "Benar. Tugas ini diberikan kepada BPK.", "C": "Bank sentral diatur dalam Pasal 23D dengan urusan yang berbeda.", "D": "DPD menerima hasil pemeriksaan, bukan memeriksa.", "E": "MA memegang kekuasaan kehakiman." },
+      "sumber": "UUD 1945 Pasal 23E"
+    },
+    {
+      "id": "05-05", "tes": "TWK", "modul": "05", "kompetensi": "empat konsensus kebangsaan", "tingkat": "dasar",
+      "soal": "Dalam memberi amnesti dan abolisi, Presiden memperhatikan pertimbangan ...",
+      "opsi": { "A": "Mahkamah Agung", "B": "Mahkamah Konstitusi", "C": "Komisi Yudisial", "D": "Dewan Perwakilan Rakyat", "E": "Dewan Perwakilan Daerah" },
+      "kunci": "D",
+      "alasan": { "A": "Pertimbangan MA untuk grasi dan rehabilitasi.", "B": "MK tidak memberi pertimbangan untuk hak ini.", "C": "KY tidak terlibat dalam hak ini.", "D": "Benar. Amnesti dan abolisi memakai pertimbangan DPR.", "E": "DPD tidak disebut dalam Pasal 14." },
+      "sumber": "UUD 1945 Pasal 14"
+    },
+    {
+      "id": "05-06", "tes": "TWK", "modul": "05", "kompetensi": "empat konsensus kebangsaan", "tingkat": "aplikasi",
+      "soal": "Seorang terpidana mengajukan permohonan grasi. Sebelum memutuskan, Presiden harus memperhatikan pertimbangan ...",
+      "opsi": { "A": "Dewan Perwakilan Rakyat", "B": "Mahkamah Agung", "C": "Mahkamah Konstitusi", "D": "Komisi Yudisial", "E": "Majelis Permusyawaratan Rakyat" },
+      "kunci": "B",
+      "alasan": { "A": "Pertimbangan DPR untuk amnesti dan abolisi.", "B": "Benar. Grasi memakai pertimbangan MA.", "C": "Tidak diatur dalam Pasal 14.", "D": "KY mengurus usul hakim agung dan perilaku hakim.", "E": "Tidak diatur dalam Pasal 14." },
+      "sumber": "UUD 1945 Pasal 14"
+    },
+    {
+      "id": "05-07", "tes": "TWK", "modul": "05", "kompetensi": "empat konsensus kebangsaan", "tingkat": "aplikasi",
+      "soal": "DPR dan Presiden telah menyetujui bersama sebuah RUU. Sampai 30 hari berlalu, Presiden belum mengesahkannya. Akibatnya ...",
+      "opsi": { "A": "RUU gugur dan diajukan lagi pada masa sidang berikut", "B": "RUU dikembalikan kepada DPR untuk dibahas ulang", "C": "RUU baru berlaku setelah disetujui oleh MPR", "D": "RUU sah menjadi undang-undang dan wajib diundangkan", "E": "RUU berubah menjadi Perppu sampai disahkan Presiden" },
+      "kunci": "D",
+      "alasan": { "A": "Tidak disahkan tidak membuat RUU gugur.", "B": "Tidak ada ketentuan pembahasan ulang.", "C": "MPR tidak terlibat dalam pengesahan undang-undang.", "D": "Benar. Demikian Pasal 20 ayat (5).", "E": "Perppu ditetapkan Presiden dalam kegentingan memaksa." },
+      "sumber": "UUD 1945 Pasal 20 ayat (4) dan (5)"
+    },
+    {
+      "id": "05-08", "tes": "TWK", "modul": "05", "kompetensi": "empat konsensus kebangsaan", "tingkat": "aplikasi",
+      "soal": "Sebuah organisasi menilai suatu peraturan daerah bertentangan dengan undang-undang. Pengujian materinya terhadap undang-undang diajukan kepada ...",
+      "opsi": { "A": "Mahkamah Agung", "B": "Mahkamah Konstitusi", "C": "Komisi Yudisial", "D": "Dewan Perwakilan Daerah", "E": "Badan Pemeriksa Keuangan" },
+      "kunci": "A",
+      "alasan": { "A": "Benar. MA menguji peraturan di bawah undang-undang terhadap undang-undang.", "B": "MK menguji undang-undang terhadap UUD.", "C": "KY tidak mengadili perkara.", "D": "DPD bukan lembaga peradilan.", "E": "BPK memeriksa keuangan negara." },
+      "sumber": "UUD 1945 Pasal 24A ayat (1)"
+    },
+    {
+      "id": "05-09", "tes": "TWK", "modul": "05", "kompetensi": "empat konsensus kebangsaan", "tingkat": "aplikasi",
+      "soal": "Ada lowongan hakim agung. Urutan pengisiannya menurut UUD 1945 adalah ...",
+      "opsi": { "A": "MA mengusulkan, KY menyetujui, Presiden menetapkan", "B": "Presiden mengusulkan, DPR menyetujui, MA menetapkan", "C": "DPR mengusulkan, KY menyetujui, Presiden menetapkan", "D": "KY mengusulkan, Presiden menyetujui, DPR menetapkan", "E": "KY mengusulkan, DPR menyetujui, Presiden menetapkan" },
+      "kunci": "E",
+      "alasan": { "A": "Usul datang dari KY, bukan MA.", "B": "Presiden tidak mengusulkan dan MA tidak menetapkan.", "C": "Peran DPR adalah menyetujui.", "D": "Peran DPR dan Presiden tertukar.", "E": "Benar. Usul KY, persetujuan DPR, penetapan Presiden." },
+      "sumber": "UUD 1945 Pasal 24A ayat (3)"
+    },
+    {
+      "id": "05-10", "tes": "TWK", "modul": "05", "kompetensi": "empat konsensus kebangsaan", "tingkat": "aplikasi",
+      "soal": "Jabatan Wakil Presiden lowong, sedangkan Presiden tetap menjabat. Cara pengisiannya adalah ...",
+      "opsi": { "A": "Presiden menunjuk langsung salah seorang menteri", "B": "DPR memilih dari dua calon usulan partai politik", "C": "MPR memilih dari dua calon usulan Presiden", "D": "MPR memilih dari dua calon usulan pimpinan DPR", "E": "KPU menggelar pemilu khusus untuk Wakil Presiden" },
+      "kunci": "C",
+      "alasan": { "A": "Tidak ada penunjukan langsung.", "B": "Pemilihnya MPR dan pengusulnya Presiden.", "C": "Benar. MPR memilih paling lama dalam 60 hari.", "D": "Calon diusulkan Presiden.", "E": "UUD tidak mengatur pemilu khusus untuk keadaan ini." },
+      "sumber": "UUD 1945 Pasal 8 ayat (2)"
+    },
+    {
+      "id": "05-11", "tes": "TWK", "modul": "05", "kompetensi": "empat konsensus kebangsaan", "tingkat": "aplikasi",
+      "soal": "DPR sedang membahas RUU tentang pemekaran daerah. Peran DPD terhadap RUU tersebut menurut UUD 1945 adalah ...",
+      "opsi": { "A": "Mengesahkan RUU bersama dengan Presiden", "B": "Dapat mengajukan dan ikut membahasnya", "C": "Menolak RUU sehingga pembahasan berhenti", "D": "Mengujinya terhadap UUD setelah disahkan", "E": "Hanya menerima salinan setelah diundangkan" },
+      "kunci": "B",
+      "alasan": { "A": "Pengesahan dilakukan Presiden.", "B": "Benar. Pemekaran termasuk bidang usul dan pembahasan DPD.", "C": "Hak veto DPD tidak diatur.", "D": "Pengujian terhadap UUD adalah wewenang MK.", "E": "DPD berperan sejak tahap usul dan pembahasan." },
+      "sumber": "UUD 1945 Pasal 22D ayat (1) dan (2)"
+    },
+    {
+      "id": "05-12", "tes": "TWK", "modul": "05", "kompetensi": "empat konsensus kebangsaan", "tingkat": "aplikasi",
+      "soal": "DPR tidak menyetujui rancangan APBN yang diajukan Presiden. Langkah yang berlaku menurut UUD 1945 adalah ...",
+      "opsi": { "A": "Presiden menetapkan rancangan itu dengan Perppu", "B": "DPD mengambil alih persetujuan rancangan APBN", "C": "MPR bersidang untuk memutus rancangan APBN", "D": "Pemerintah menjalankan APBN tahun yang lalu", "E": "BPK menyusun anggaran pengganti untuk sementara" },
+      "kunci": "D",
+      "alasan": { "A": "Bukan akibat yang diatur Pasal 23.", "B": "DPD memberi pertimbangan, bukan persetujuan.", "C": "MPR tidak memutus APBN.", "D": "Benar. Dipakai APBN tahun lalu.", "E": "BPK memeriksa, bukan menyusun anggaran." },
+      "sumber": "UUD 1945 Pasal 23"
+    },
+    {
+      "id": "05-13", "tes": "TWK", "modul": "05", "kompetensi": "empat konsensus kebangsaan", "tingkat": "hots",
+      "soal": "DPR menduga Presiden melakukan penyuapan. Sidang paripurna yang memenuhi kuorum menyetujui dugaan itu dengan dukungan yang cukup. Seorang anggota mengusulkan agar MPR segera bersidang memberhentikan Presiden. Tanggapan yang tepat adalah ...",
+      "opsi": { "A": "DPR harus lebih dulu meminta MK memeriksa dan memutusnya", "B": "DPR harus lebih dulu meminta MA memeriksa dan memutusnya", "C": "Usul itu tepat karena DPR sudah memenuhi syarat dukungan", "D": "Usul itu tepat asalkan MPR dihadiri dua pertiga anggota", "E": "MK dapat langsung memberhentikan Presiden tanpa MPR" },
+      "kunci": "A",
+      "alasan": { "A": "Benar. Pendapat DPR harus diputus MK sebelum diteruskan ke MPR.", "B": "Lembaganya MK, bukan MA.", "C": "Dukungan DPR hanya syarat untuk mengajukan ke MK.", "D": "Putusan MK tetap diperlukan dan kuorum MPR adalah tiga perempat.", "E": "Pemberhentian diputus MPR." },
+      "sumber": "UUD 1945 Pasal 7B ayat (1), (3), (5), dan (7)"
+    },
+    {
+      "id": "05-14", "tes": "TWK", "modul": "05", "kompetensi": "empat konsensus kebangsaan", "tingkat": "hots",
+      "soal": "MPR beranggotakan N orang hendak memutus usul pemberhentian Presiden setelah putusan MK dan usul DPR diterima, dan Presiden sudah diberi kesempatan menjelaskan. Komposisi yang memenuhi syarat adalah ...",
+      "opsi": { "A": "Hadir 2/3 dari N, setuju 3/4 dari yang hadir", "B": "Hadir 2/3 dari N, setuju 2/3 dari yang hadir", "C": "Hadir 3/4 dari N, setuju 2/3 dari yang hadir", "D": "Hadir 3/4 dari N, setuju 1/2 dari yang hadir", "E": "Hadir 1/2 dari N, setuju 2/3 dari yang hadir" },
+      "kunci": "C",
+      "alasan": { "A": "Angka kehadiran dan persetujuan tertukar.", "B": "Kehadiran 2/3 kurang dari syarat minimal.", "C": "Benar. Minimal 3/4 hadir dan 2/3 dari yang hadir setuju.", "D": "Persetujuan setengah tidak mencukupi.", "E": "Kehadiran setengah tidak mencukupi." },
+      "sumber": "UUD 1945 Pasal 7B ayat (7)"
+    },
+    {
+      "id": "05-15", "tes": "TWK", "modul": "05", "kompetensi": "empat konsensus kebangsaan", "tingkat": "hots",
+      "soal": "Usul perubahan pasal UUD diajukan secara sah. MPR beranggotakan 600 orang (angka ilustrasi), dan sidang dihadiri 450 orang. Sebanyak 270 orang setuju. Keputusan yang tepat adalah ...",
+      "opsi": { "A": "Sah, karena setuju lebih dari separuh yang hadir", "B": "Sah, karena kehadiran melampaui dua pertiga anggota", "C": "Tidak sah, karena kehadiran harus mencapai tiga perempat", "D": "Tidak sah, karena persetujuan harus dua pertiga yang hadir", "E": "Tidak sah, karena setuju belum mencapai 301 anggota" },
+      "kunci": "E",
+      "alasan": { "A": "Ukurannya seluruh anggota, bukan yang hadir.", "B": "Kuorum hadir terpenuhi, tetapi persetujuan belum.", "C": "Kuorum Pasal 37 adalah dua pertiga; tiga perempat untuk pemberhentian Presiden.", "D": "Bukan syarat persetujuan perubahan UUD.", "E": "Benar. Dibutuhkan 50 persen ditambah satu dari seluruh anggota, yaitu 301." },
+      "sumber": "UUD 1945 Pasal 37"
+    },
+    {
+      "id": "05-16", "tes": "TWK", "modul": "05", "kompetensi": "empat konsensus kebangsaan", "tingkat": "hots",
+      "soal": "Presiden dan Wakil Presiden berhenti secara bersamaan. Seorang pengamat menyatakan Ketua MPR otomatis menjadi pelaksana tugas sampai masa jabatan berakhir. Koreksi yang tepat adalah ...",
+      "opsi": { "A": "Ketua DPR menjadi pelaksana tugas sampai pemilu berikutnya", "B": "Menlu, Mendagri, dan Menhan bertugas; MPR lalu memilih pengganti", "C": "Menlu, Mendagri, dan Menhan bertugas sampai masa jabatan habis", "D": "Menko bidang politik bertugas; DPR lalu memilih pengganti", "E": "Menteri tertua bertugas; MPR lalu melantik pemenang kedua pemilu" },
+      "kunci": "B",
+      "alasan": { "A": "Ketua DPR bukan pelaksana tugas.", "B": "Benar. Tiga menteri bersama-sama, lalu paling lambat 30 hari setelah itu MPR memilih dari dua pasangan calon usulan partai pengusung peraih suara terbanyak pertama dan kedua pada pemilu sebelumnya.", "C": "Tugas mereka sementara karena MPR harus memilih pengganti.", "D": "Pemilih pengganti adalah MPR.", "E": "Tidak ada ketentuan demikian dalam pasal yang dirujuk." },
+      "sumber": "UUD 1945 Pasal 8 ayat (3)"
+    },
+    {
+      "id": "05-17", "tes": "TWK", "modul": "05", "kompetensi": "empat konsensus kebangsaan", "tingkat": "hots",
+      "soal": "Presiden menetapkan Perppu. Warga berkata Perppu tidak dapat diuji di Mahkamah Konstitusi karena Pasal 24C ayat (1) hanya menyebut undang-undang. Tanggapan yang paling tepat adalah ...",
+      "opsi": { "A": "Benar, sebab Perppu hanya dapat diuji oleh Mahkamah Agung", "B": "Benar, sebab pengawasan Perppu hanya ada pada tangan DPR", "C": "Salah, sebab MA dan MK bersama-sama harus mengujinya", "D": "Salah, sebab MK menyatakan diri berwenang menguji Perppu", "E": "Salah, sebab UUD menyebut Perppu sebagai wewenang MK" },
+      "kunci": "D",
+      "alasan": { "A": "Pasal 24A ayat (1) memberi MA wewenang menguji peraturan di bawah undang-undang, sedangkan MK sudah menyatakan berwenang menguji Perppu.", "B": "DPR memang menyetujui atau tidak, tetapi MK juga menyatakan berwenang.", "C": "Tidak ada pengujian bersama.", "D": "Benar. Putusan 138/PUU-VII/2009 menyatakan MK berwenang menguji Perppu.", "E": "UUD tidak menyebutnya; dasarnya penafsiran dalam putusan MK." },
+      "sumber": "Putusan MK 138/PUU-VII/2009; UUD 1945 Pasal 22 dan 24C ayat (1)"
+    },
+    {
+      "id": "05-18", "tes": "TWK", "modul": "05", "kompetensi": "empat konsensus kebangsaan", "tingkat": "hots",
+      "soal": "Sebuah partai peserta pemilu yang perolehan suaranya kecil ingin mengusulkan pasangan calon presiden. Temannya berkata partai itu pasti terhalang ambang batas Pasal 222 UU 7/2017. Penilaian yang tepat adalah ...",
+      "opsi": { "A": "Keliru, karena Pasal 222 sudah dinyatakan tidak mengikat", "B": "Keliru, karena calon perseorangan kini boleh diusulkan", "C": "Tepat, karena ambang batas tercantum dalam Pasal 6A UUD", "D": "Tepat, karena ambang batas hanya dapat diubah oleh MPR", "E": "Tepat, karena putusan MK hanya berlaku bagi pemohonnya" },
+      "kunci": "A",
+      "alasan": { "A": "Benar. Putusan 62/PUU-XXII/2024 menyatakan Pasal 222 bertentangan dengan UUD dan tidak mengikat.", "B": "Pasangan calon tetap diusulkan partai atau gabungan partai peserta pemilu.", "C": "Pasal 6A tidak memuat ambang batas tersebut.", "D": "Ambang batas itu ada dalam undang-undang dan sudah diputus MK.", "E": "Putusan menyatakan pasal itu tidak mengikat, bukan hanya bagi pemohon." },
+      "sumber": "Putusan MK 62/PUU-XXII/2024; UUD 1945 Pasal 6A ayat (2)"
+    },
+    {
+      "id": "05-19", "tes": "TWK", "modul": "05", "kompetensi": "empat konsensus kebangsaan", "tingkat": "hots",
+      "soal": "Seorang mahasiswa menyimpulkan bahwa ke depan DPRD akan selalu dipilih serentak dengan DPR dan Presiden karena bunyi Pasal 22E ayat (2) UUD tidak berubah. Koreksi yang tepat adalah ...",
+      "opsi": { "A": "Benar, sebab putusan MK tidak dapat memengaruhi jadwal pemilu", "B": "Keliru, sebab DPRD tidak lagi dipilih melalui pemilihan umum", "C": "Keliru, sebab UUD sudah diamendemen untuk memisahkan pemilu", "D": "Keliru, sebab pemilu daerah akan digelar sebelum pemilu nasional", "E": "Keliru, sebab MK memutus pemilu daerah dipisah dari yang nasional" },
+      "kunci": "E",
+      "alasan": { "A": "Putusan MK 135 justru mengatur pemisahan ke depan.", "B": "Putusan itu memisahkan waktu, bukan menghapus pemilihan DPRD.", "C": "Bunyi Pasal 22E ayat (1) dan (2) tidak berubah.", "D": "Pemilu daerah digelar 2 sampai 2,5 tahun setelah pelantikan.", "E": "Benar. Putusan 135/PUU-XXII/2024 memisahkan pemilu nasional dan daerah ke depan." },
+      "sumber": "Putusan MK 135/PUU-XXII/2024; UUD 1945 Pasal 22E"
+    },
+    {
+      "id": "05-20", "tes": "TWK", "modul": "05", "kompetensi": "empat konsensus kebangsaan", "tingkat": "hots",
+      "soal": "Dua lembaga negara yang kewenangannya diberikan UUD berselisih tentang siapa yang berwenang atas suatu urusan. Forum yang tepat untuk memutusnya adalah ...",
+      "opsi": { "A": "Mahkamah Agung pada tingkat kasasi", "B": "Majelis Permusyawaratan Rakyat dalam sidang", "C": "Mahkamah Konstitusi dengan putusan final", "D": "Presiden sebagai pemegang kekuasaan pemerintahan", "E": "Komisi Yudisial sebagai lembaga yang mandiri" },
+      "kunci": "C",
+      "alasan": { "A": "Sengketa ini bukan perkara kasasi.", "B": "Wewenang MPR dalam Pasal 3 tidak mencakup sengketa ini.", "C": "Benar. MK memutus pada tingkat pertama dan terakhir.", "D": "Presiden bukan pemutus sengketa kewenangan.", "E": "KY tidak mengadili perkara." },
+      "sumber": "UUD 1945 Pasal 24C ayat (1)"
+    }
+  ]
+}

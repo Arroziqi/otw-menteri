@@ -1,0 +1,13 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../components/templates/BaseLayout.astro';
+import { Quiz } from '../../components/organisms/Quiz';
+export async function getStaticPaths() {
+  return (await getCollection('soal')).map((s) => ({ params: { id: s.id }, props: { id: s.id, set: s.data } }));
+}
+const { id, set } = Astro.props;
+---
+<BaseLayout title={set.judul} tenang>
+  <h1 data-tenang>{set.judul}</h1>
+  <Quiz client:load id={id} set={set} />
+</BaseLayout>

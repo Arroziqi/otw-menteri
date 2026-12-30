@@ -1,0 +1,43 @@
+---
+import '../../styles/global.css';
+import { Logo } from '../atoms/Logo';
+import { Latar } from '../atoms/Latar';
+import { PeringatanSimpan } from '../molecules/PeringatanSimpan';
+import cadangan from '../../content/data/cadangan.json';
+const { title, lebar = false, tenang = false } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const menu = [['', 'Beranda'], ['materi/', 'Materi'], ['latihan/', 'Latihan'], ['salah/', 'Ulang salah'], ['info/', 'Info ujian']];
+const kini = Astro.url.pathname.slice(base.length);
+const aktif = (u: string) => (u ? kini.startsWith(`/${u}`) : kini === '/');
+---
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" /><meta name="robots" content="noindex" />
+  <link rel="icon" type="image/svg+xml" href={`${import.meta.env.BASE_URL.replace(/\/$/, '')}/favicon.svg`} />
+  <title>{title} · OTW Menteri</title>
+  <script is:inline>
+    let t; try { t = localStorage.getItem('tema'); } catch {}
+    document.documentElement.dataset.theme = t || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  </script>
+</head>
+<body data-kursor={tenang ? undefined : ''}>
+  {!tenang && <Latar />}
+  <header class="kepala"><div class="wadah">
+    <a class="merek" href={`${base}/`}><Logo /><span>OTW <em>Menteri</em></span></a>
+    <nav aria-label="Utama">{menu.map(([u, t]) => <a href={`${base}/${u}`} aria-current={aktif(u) ? 'page' : undefined}>{t}</a>)}</nav>
+    <button id="tema" type="button" class="btn btn-garis" aria-label="Ganti tema terang atau gelap">◐</button>
+  </div></header>
+  <main class={lebar ? 'wadah wadah-lebar' : 'wadah'}><PeringatanSimpan client:idle /><slot /></main>
+  <footer class="wadah redup">Soal disusun sendiri, bukan soal resmi ujian. {cadangan.tautan}: <a href={`${base}/cadangan/`}>{cadangan.judul}</a></footer>
+</body>
+</html>
+<script>
+  import '../../lib/gulir';
+  import '../../lib/efek';
+  document.getElementById('tema')!.onclick = () => {
+    const d = document.documentElement.dataset;
+    d.theme = d.theme === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('tema', d.theme!); } catch {}
+  };
+</script>

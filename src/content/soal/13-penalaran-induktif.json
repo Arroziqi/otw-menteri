@@ -1,0 +1,506 @@
+{
+ "judul": "Penalaran Induktif",
+ "menit": 23,
+ "soal": [
+  {
+   "id": "13-01", "tes": "TIU", "modul": "13", "kompetensi": "penalaran induktif", "tingkat": "dasar",
+   "soal": "Ciri utama simpulan yang diperoleh melalui penalaran induktif adalah ...",
+   "opsi": {
+    "A": "Pasti benar karena sudah didukung oleh beberapa contoh",
+    "B": "Selalu salah karena contoh yang diamati tidak lengkap",
+    "C": "Dapat wajar diandalkan, tetapi belum pasti kebenarannya",
+    "D": "Ditarik dari satu aturan umum ke satu kejadian khusus",
+    "E": "Tidak memerlukan bukti karena hanya berupa sebuah dugaan"
+   },
+   "kunci": "C",
+   "alasan": {
+    "A": "Banyaknya contoh tidak menjamin kepastian deduktif.",
+    "B": "Simpulan induktif bisa saja benar dan sering dapat diandalkan.",
+    "C": "Benar. Simpulan induktif tidak pasti secara deduktif, tetapi bisa wajar.",
+    "D": "Arah ini menggambarkan penalaran deduktif.",
+    "E": "Induksi justru bertumpu pada bukti dari contoh."
+   },
+   "sumber": "Konsep penalaran induktif (UT MPMT5103 Modul 1, hlm. 1.57)"
+  },
+  {
+   "id": "13-02", "tes": "TIU", "modul": "13", "kompetensi": "penalaran induktif", "tingkat": "dasar",
+   "soal": "Besi, tembaga, aluminium, dan perak yang diuji di kelas memuai saat dipanaskan. Generalisasi yang paling sesuai adalah ...",
+   "opsi": {
+    "A": "Logam cenderung memuai apabila dipanaskan",
+    "B": "Semua benda pasti memuai apabila dipanaskan",
+    "C": "Hanya empat logam itu yang dapat memuai",
+    "D": "Logam memuai karena warnanya berubah",
+    "E": "Benda bukan logam tidak pernah memuai"
+   },
+   "kunci": "A",
+   "alasan": {
+    "A": "Benar. Simpulan umum ini seluas kelompok yang diuji, yaitu logam.",
+    "B": "Terlalu luas karena yang diuji hanya logam.",
+    "C": "Data tidak menutup kemungkinan logam lain memuai.",
+    "D": "Perubahan warna tidak disebut dalam data.",
+    "E": "Benda bukan logam tidak diuji."
+   },
+   "sumber": "Konsep generalisasi (Ubhara, Pertemuan 3, slide 13)"
+  },
+  {
+   "id": "13-03", "tes": "TIU", "modul": "13", "kompetensi": "penalaran induktif", "tingkat": "dasar",
+   "soal": "Jumlah pengunjung taman baca selama empat pekan: 24, 31, 38, 45. Jika pola berlanjut, jumlah pada pekan kelima adalah ...",
+   "opsi": {
+    "A": "49",
+    "B": "50",
+    "C": "51",
+    "D": "53",
+    "E": "52"
+   },
+   "kunci": "E",
+   "alasan": {
+    "A": "Hanya menambah 4, bukan 7.",
+    "B": "Hanya menambah 5, bukan 7.",
+    "C": "Hanya menambah 6, bukan 7.",
+    "D": "Menambah 8, bukan 7.",
+    "E": "Benar. Selisihnya tetap 7, sehingga 45 + 7 = 52."
+   },
+   "sumber": "Pola selisih tetap; 45 + 7"
+  },
+  {
+   "id": "13-04", "tes": "TIU", "modul": "13", "kompetensi": "penalaran induktif", "tingkat": "dasar",
+   "soal": "Manakah penalaran yang menggunakan analogi?",
+   "opsi": {
+    "A": "Semua peserta wajib hadir, Ani peserta, maka Ani wajib hadir",
+    "B": "Motor Ani serupa dengan motor Budi, mungkin sama iritnya",
+    "C": "Sepuluh motor diperiksa satu per satu, semuanya berban baru",
+    "D": "Jalan itu licin karena hujan turun deras sejak pagi hari",
+    "E": "Jika mesin mati maka lampu padam, ternyata mesin kini mati"
+   },
+   "kunci": "B",
+   "alasan": {
+    "A": "Ini menarik simpulan dari aturan umum.",
+    "B": "Benar. Dua hal dibandingkan berdasarkan kesamaannya, lalu ditarik dugaan.",
+    "C": "Ini pengamatan atas sejumlah objek, bukan perbandingan dua hal.",
+    "D": "Ini penjelasan sebab dan akibat.",
+    "E": "Ini bentuk penalaran dari premis bersyarat."
+   },
+   "sumber": "Konsep analogi (Ubhara, Pertemuan 3, slide 14)"
+  },
+  {
+   "id": "13-05", "tes": "TIU", "modul": "13", "kompetensi": "penalaran induktif", "tingkat": "dasar",
+   "soal": "Tanaman di kebun itu tidak pernah tumbuh tanpa air. Namun, sebagian tanaman yang disiram tetap tidak tumbuh. Bagi pertumbuhan, air merupakan ...",
+   "opsi": {
+    "A": "sebab cukup, karena selalu menghasilkan pertumbuhan",
+    "B": "sebab cukup, karena dibutuhkan oleh setiap tanaman",
+    "C": "bukan sebab, karena tidak selalu diikuti pertumbuhan",
+    "D": "sebab perlu, tetapi belum menjamin pertumbuhan",
+    "E": "akibat, karena muncul setelah tanaman mulai tumbuh"
+   },
+   "kunci": "D",
+   "alasan": {
+    "A": "Sebagian tanaman yang disiram tidak tumbuh.",
+    "B": "Dibutuhkan tidak sama dengan memadai.",
+    "C": "Tanpa air tidak ada pertumbuhan, jadi air tetap berperan.",
+    "D": "Benar. Tanpa air tidak tumbuh, tetapi adanya air belum menjamin.",
+    "E": "Air diberikan sebagai syarat tumbuh, bukan hasilnya."
+   },
+   "sumber": "Konsep sebab perlu (IIQ, buku Mantiq, PDF hlm. 141)"
+  },
+  {
+   "id": "13-06", "tes": "TIU", "modul": "13", "kompetensi": "penalaran induktif", "tingkat": "dasar",
+   "soal": "Dua pegawai baru di satu bagian datang terlambat. Seseorang menyimpulkan semua pegawai baru di instansi itu tidak disiplin. Kelemahan utamanya adalah ...",
+   "opsi": {
+    "A": "Simpulannya tidak menyebutkan nama kedua pegawai",
+    "B": "Contohnya terlalu sedikit dan kurang beragam",
+    "C": "Keterlambatan tidak dapat diamati secara langsung",
+    "D": "Pegawai lama tidak diperiksa lebih dahulu",
+    "E": "Simpulan seharusnya ditarik dari satu pegawai"
+   },
+   "kunci": "B",
+   "alasan": {
+    "A": "Nama tidak memengaruhi kekuatan generalisasi.",
+    "B": "Benar. Dua orang dari satu bagian tidak cukup untuk menyimpulkan semua.",
+    "C": "Keterlambatan justru dapat diamati dan dicatat.",
+    "D": "Simpulan tentang pegawai baru tidak bergantung pada pegawai lama.",
+    "E": "Satu contoh membuat dasarnya makin lemah."
+   },
+   "sumber": "Konsep uji generalisasi (IIQ, buku Mantiq, PDF hlm. 130)"
+  },
+  {
+   "id": "13-07", "tes": "TIU", "modul": "13", "kompetensi": "penalaran induktif", "tingkat": "aplikasi",
+   "soal": "Banyak berkas yang selesai diarsipkan: hari ke-1 sebanyak 5, ke-2 sebanyak 8, ke-3 sebanyak 13, ke-4 sebanyak 20. Jika pola berlanjut, hari ke-5 sebanyak ...",
+   "opsi": {
+    "A": "25",
+    "B": "27",
+    "C": "28",
+    "D": "29",
+    "E": "31"
+   },
+   "kunci": "D",
+   "alasan": {
+    "A": "Menambah 5, padahal selisih terus membesar.",
+    "B": "Mengulang selisih terakhir, yaitu 7.",
+    "C": "Menambah 8, padahal selisih naik 2 setiap hari.",
+    "D": "Benar. Selisih 3, 5, 7, lalu 9, sehingga 20 + 9 = 29.",
+    "E": "Menambah 11, melompati satu tahap pola."
+   },
+   "sumber": "Pola selisih bertingkat; 20 + 9"
+  },
+  {
+   "id": "13-08", "tes": "TIU", "modul": "13", "kompetensi": "penalaran induktif", "tingkat": "aplikasi",
+   "soal": "Dalam enam bulan, penjualan es di suatu kios naik pada bulan bersuhu lebih tinggi dan turun pada bulan bersuhu lebih rendah. Perkiraan paling mungkin untuk bulan depan yang diramalkan lebih panas adalah ...",
+   "opsi": {
+    "A": "Penjualan es cenderung naik dibanding bulan ini",
+    "B": "Penjualan es pasti mencapai angka tertinggi",
+    "C": "Penjualan es akan tetap sama dengan bulan ini",
+    "D": "Penjualan es cenderung turun dibanding bulan ini",
+    "E": "Penjualan semua minuman pasti naik dua kali"
+   },
+   "kunci": "A",
+   "alasan": {
+    "A": "Benar. Arah perkiraan mengikuti pola enam bulan tanpa memastikan besarnya.",
+    "B": "Data tidak menjamin rekor baru.",
+    "C": "Berlawanan dengan pola bahwa penjualan ikut berubah.",
+    "D": "Arahnya terbalik dari pola.",
+    "E": "Data hanya tentang es dan tidak menyebut kelipatan."
+   },
+   "sumber": "Konsep perkiraan dari pola"
+  },
+  {
+   "id": "13-09", "tes": "TIU", "modul": "13", "kompetensi": "penalaran induktif", "tingkat": "aplikasi",
+   "soal": "Lampu lorong berkedip dengan urutan: merah, kuning, kuning, hijau, lalu berulang dari merah. Warna pada kedipan ke-23 adalah ...",
+   "opsi": {
+    "A": "Merah",
+    "B": "Hijau",
+    "C": "Kuning",
+    "D": "Biru",
+    "E": "Putih"
+   },
+   "kunci": "C",
+   "alasan": {
+    "A": "Merah berada pada sisa 1.",
+    "B": "Hijau berada pada kelipatan 4.",
+    "C": "Benar. 23 dibagi 4 bersisa 3, dan urutan ketiga adalah kuning.",
+    "D": "Warna biru tidak ada dalam siklus.",
+    "E": "Warna putih tidak ada dalam siklus."
+   },
+   "sumber": "Pola berulang; 23 = 5 x 4 + 3"
+  },
+  {
+   "id": "13-10", "tes": "TIU", "modul": "13", "kompetensi": "penalaran induktif", "tingkat": "aplikasi",
+   "soal": "Pelamar layanan daring: Januari 80, Februari 120, Maret 180, April 270. Jika pola berlanjut, jumlah pada Mei adalah ...",
+   "opsi": {
+    "A": "315",
+    "B": "360",
+    "C": "380",
+    "D": "450",
+    "E": "405"
+   },
+   "kunci": "E",
+   "alasan": {
+    "A": "Hanya menambah 45.",
+    "B": "Mengulang selisih terakhir, yaitu 90.",
+    "C": "Menambah 110 tanpa dasar pola.",
+    "D": "Menambah 180, bukan setengah dari 270.",
+    "E": "Benar. Tiap bulan dikali 1,5, sehingga 270 x 1,5 = 405."
+   },
+   "sumber": "Pola kelipatan tetap; 270 x 1,5"
+  },
+  {
+   "id": "13-11", "tes": "TIU", "modul": "13", "kompetensi": "penalaran induktif", "tingkat": "aplikasi",
+   "soal": "Sekolah X dan Y sama dalam jumlah siswa, luas kantin, dan jam istirahat. Di X, dua jalur antrean mempersingkat waktu beli. Dugaan yang paling wajar adalah ...",
+   "opsi": {
+    "A": "Dua jalur pasti menghapus semua antrean di kantin Y",
+    "B": "Dua jalur mungkin juga mempersingkat waktu beli di Y",
+    "C": "Waktu beli di Y sekarang sama dengan waktu beli di X",
+    "D": "Semua kantin sekolah harus memiliki dua jalur antrean",
+    "E": "Kantin Y tidak dapat memakai pengalaman sekolah lain"
+   },
+   "kunci": "B",
+   "alasan": {
+    "A": "Mempersingkat tidak berarti menghapus, dan analogi tidak memastikan.",
+    "B": "Benar. Kesamaannya berkaitan dengan antrean, dan simpulannya tetap dugaan.",
+    "C": "Waktu beli kedua sekolah tidak diketahui.",
+    "D": "Dua sekolah tidak cukup untuk aturan bagi semua.",
+    "E": "Kesamaan yang relevan membuat pengalaman X dapat dipakai."
+   },
+   "sumber": "Konsep analogi (IIQ, buku Mantiq, PDF hlm. 139)"
+  },
+  {
+   "id": "13-12", "tes": "TIU", "modul": "13", "kompetensi": "penalaran induktif", "tingkat": "aplikasi",
+   "soal": "Empat survei diadakan tentang kepuasan warga kota terhadap bus. Dasar paling kuat untuk menggeneralisasi ke seluruh pengguna bus diperoleh dari ...",
+   "opsi": {
+    "A": "300 pengguna dari berbagai rute, usia, dan jam perjalanan",
+    "B": "500 pengguna dari satu rute pada satu pagi yang sama",
+    "C": "30 pengguna dari berbagai rute pada satu akhir pekan",
+    "D": "400 anggota komunitas penggemar bus pada acara mereka",
+    "E": "20 pengguna yang secara sukarela mengirim keluhan"
+   },
+   "kunci": "A",
+   "alasan": {
+    "A": "Benar. Jumlahnya besar dan variasinya paling luas.",
+    "B": "Jumlahnya besar, tetapi hampir tidak beragam.",
+    "C": "Jumlahnya kecil dan waktunya terbatas.",
+    "D": "Kelompoknya seragam dalam minat terhadap bus.",
+    "E": "Sedikit dan hanya berasal dari orang yang mengeluh."
+   },
+   "sumber": "Konsep jumlah dan variasi sampel (IIQ, buku Mantiq, PDF hlm. 130)"
+  },
+  {
+   "id": "13-13", "tes": "TIU", "modul": "13", "kompetensi": "penalaran induktif", "tingkat": "aplikasi",
+   "soal": "Waktu cetak tercatat: 10 lembar 25 detik, 20 lembar 45 detik, 30 lembar 65 detik. Jika pola berlanjut, waktu untuk 50 lembar adalah ...",
+   "opsi": {
+    "A": "85 detik",
+    "B": "95 detik",
+    "C": "100 detik",
+    "D": "105 detik",
+    "E": "125 detik"
+   },
+   "kunci": "D",
+   "alasan": {
+    "A": "Ini perkiraan untuk 40 lembar.",
+    "B": "Kenaikan untuk dua puluh lembar terakhir kurang 10 detik.",
+    "C": "Menganggap tiap lembar 2 detik tanpa waktu awal.",
+    "D": "Benar. Tiap 10 lembar bertambah 20 detik, sehingga 65 + 40 = 105.",
+    "E": "Menganggap tiap lembar 2,5 detik."
+   },
+   "sumber": "Pola selisih tetap; 65 + 2 x 20"
+  },
+  {
+   "id": "13-14", "tes": "TIU", "modul": "13", "kompetensi": "penalaran induktif", "tingkat": "aplikasi",
+   "soal": "Selama 12 hari, setiap kali pintu gudang dibiarkan terbuka, suhu ruang pendingin di sebelahnya naik. Pada hari pintu tertutup, suhunya stabil. Penjelasan paling mungkin adalah ...",
+   "opsi": {
+    "A": "Kenaikan suhu membuat pintu gudang terbuka sendiri",
+    "B": "Ruang pendingin rusak pada setiap hari dalam sepekan",
+    "C": "Suhu ruang pendingin tidak dipengaruhi keadaan sekitar",
+    "D": "Pintu tertutup membuat suhu ruang terus menurun",
+    "E": "Pintu yang terbuka kemungkinan ikut menaikkan suhu"
+   },
+   "kunci": "E",
+   "alasan": {
+    "A": "Tidak ada keterangan bahwa pintu dapat terbuka sendiri.",
+    "B": "Suhu stabil saat pintu tertutup.",
+    "C": "Bertentangan dengan perbedaan yang berulang.",
+    "D": "Data menyebut suhu stabil, bukan menurun.",
+    "E": "Benar. Penjelasan ini cocok dengan kedua keadaan dan tetap berupa dugaan."
+   },
+   "sumber": "Konsep penjelasan dari pola peristiwa"
+  },
+  {
+   "id": "13-15", "tes": "TIU", "modul": "13", "kompetensi": "penalaran induktif", "tingkat": "aplikasi",
+   "soal": "Seorang peneliti mendapati 1 + 3 = 4, 1 + 3 + 5 = 9, dan 1 + 3 + 5 + 7 = 16. Perkiraan untuk jumlah enam bilangan ganjil positif pertama adalah ...",
+   "opsi": {
+    "A": "25",
+    "B": "32",
+    "C": "36",
+    "D": "42",
+    "E": "49"
+   },
+   "kunci": "C",
+   "alasan": {
+    "A": "Ini jumlah lima bilangan ganjil pertama.",
+    "B": "Bukan kuadrat dari banyaknya bilangan.",
+    "C": "Benar. Pola menunjukkan jumlah n bilangan sama dengan n kuadrat, yaitu 36.",
+    "D": "Ini 6 x 7, bukan pola yang diamati.",
+    "E": "Ini jumlah tujuh bilangan ganjil pertama."
+   },
+   "sumber": "Pola bilangan kuadrat; 1 + 3 + 5 + 7 + 9 + 11 = 36"
+  },
+  {
+   "id": "13-16", "tes": "TIU", "modul": "13", "kompetensi": "penalaran induktif", "tingkat": "hots",
+   "soal": "Sebuah toko roti mencatat: hari promo tanpa hujan laku 200, hari promo saat hujan laku 195, hari biasa tanpa hujan laku 120, hari biasa saat hujan laku 118. Simpulan paling mungkin adalah ...",
+   "opsi": {
+    "A": "Hujan merupakan penyebab utama naiknya penjualan roti",
+    "B": "Promo lebih berkaitan dengan naiknya penjualan daripada cuaca",
+    "C": "Promo dan hujan sama besar pengaruhnya terhadap penjualan",
+    "D": "Penjualan roti tidak berhubungan dengan promo ataupun cuaca",
+    "E": "Promo akan selalu menghasilkan penjualan tepat 200 roti"
+   },
+   "kunci": "B",
+   "alasan": {
+    "A": "Saat hujan penjualan sedikit lebih rendah, bukan naik.",
+    "B": "Benar. Selisih karena promo sekitar 80, sedangkan karena hujan hanya 2 sampai 5.",
+    "C": "Besar selisihnya sangat berbeda.",
+    "D": "Penjualan jelas berbeda antara hari promo dan hari biasa.",
+    "E": "Saat hujan angkanya 195, sehingga tidak selalu 200."
+   },
+   "sumber": "Konsep membandingkan kondisi; selisih 200 - 120 dan 200 - 195"
+  },
+  {
+   "id": "13-17", "tes": "TIU", "modul": "13", "kompetensi": "penalaran induktif", "tingkat": "hots",
+   "soal": "Di kantor A, keluhan antrean turun setelah nomor antrean daring dipakai. Di kantor B, C, dan D yang serupa, hasilnya juga turun. Di kantor E yang jaringannya sering putus, keluhan tidak turun. Simpulan paling mungkin adalah ...",
+   "opsi": {
+    "A": "Antrean daring pasti menurunkan keluhan di kantor mana pun",
+    "B": "Antrean daring tidak berguna karena gagal di salah satu kantor",
+    "C": "Jaringan yang lancar saja sudah cukup untuk menurunkan keluhan",
+    "D": "Keluhan turun hanya karena jumlah pengunjung di kantor berkurang",
+    "E": "Antrean daring cenderung membantu bila jaringannya memadai"
+   },
+   "kunci": "E",
+   "alasan": {
+    "A": "Kantor E menjadi contoh yang berlawanan.",
+    "B": "Satu kegagalan dalam kondisi berbeda tidak menghapus empat hasil lain.",
+    "C": "Data tidak memuat kantor berjaringan lancar tanpa antrean daring.",
+    "D": "Jumlah pengunjung tidak disebut.",
+    "E": "Benar. Simpulan ini menampung empat keberhasilan sekaligus satu pengecualian."
+   },
+   "sumber": "Konsep generalisasi dengan pengecualian"
+  },
+  {
+   "id": "13-18", "tes": "TIU", "modul": "13", "kompetensi": "penalaran induktif", "tingkat": "hots",
+   "soal": "Nasabah koperasi: tahun 1 sebanyak 400, tahun 2 sebanyak 460, tahun 3 sebanyak 520, tahun 4 sebanyak 430 saat kantor tutup tiga bulan, tahun 5 sebanyak 640. Perkiraan paling mungkin untuk tahun 6 bila kantor buka normal adalah ...",
+   "opsi": {
+    "A": "Sekitar 700",
+    "B": "Sekitar 520",
+    "C": "Sekitar 850",
+    "D": "Sekitar 610",
+    "E": "Sekitar 460"
+   },
+   "kunci": "A",
+   "alasan": {
+    "A": "Benar. Di luar tahun gangguan, kenaikannya sekitar 60 per tahun, sehingga 640 + 60 = 700.",
+    "B": "Kembali ke angka tahun 3 tanpa ada keterangan gangguan.",
+    "C": "Memakai lonjakan 210 dari tahun gangguan sebagai pola tahunan.",
+    "D": "Menganggap turun, padahal arah umumnya naik.",
+    "E": "Kembali ke angka tahun 2 tanpa dasar."
+   },
+   "sumber": "Pola tren dengan titik menyimpang; 400, 460, 520, 580, 640, 700"
+  },
+  {
+   "id": "13-19", "tes": "TIU", "modul": "13", "kompetensi": "penalaran induktif", "tingkat": "hots",
+   "soal": "Setelah makan bersama, Ira, Joko, dan Kiki sakit perut. Ira makan soto, sate, dan es. Joko makan soto dan es. Kiki makan es saja. Lina makan soto dan sate dan tidak sakit. Dugaan paling kuat tentang sumbernya adalah ...",
+   "opsi": {
+    "A": "Soto",
+    "B": "Sate",
+    "C": "Soto dan sate",
+    "D": "Es",
+    "E": "Nasi putih"
+   },
+   "kunci": "D",
+   "alasan": {
+    "A": "Kiki sakit tanpa makan soto, dan Lina makan soto tanpa sakit.",
+    "B": "Joko dan Kiki sakit tanpa makan sate.",
+    "C": "Lina makan keduanya dan tidak sakit.",
+    "D": "Benar. Hanya es yang dikonsumsi semua yang sakit dan tidak dikonsumsi Lina.",
+    "E": "Nasi putih tidak ada dalam data."
+   },
+   "sumber": "Konsep mencari kesamaan dan perbedaan antarkasus"
+  },
+  {
+   "id": "13-20", "tes": "TIU", "modul": "13", "kompetensi": "penalaran induktif", "tingkat": "hots",
+   "soal": "Dari 50 peserta yang lulus uji mengetik, semuanya pernah berlatih rutin. Dari 40 peserta lain yang juga berlatih rutin, tidak satu pun lulus. Tidak ada peserta tanpa latihan rutin yang lulus. Simpulan paling mungkin adalah ...",
+   "opsi": {
+    "A": "Latihan rutin sudah cukup untuk membuat peserta lulus",
+    "B": "Latihan rutin tidak berkaitan dengan kelulusan peserta",
+    "C": "Latihan rutin tampaknya perlu, tetapi belum cukup",
+    "D": "Peserta yang gagal pasti tidak pernah berlatih rutin",
+    "E": "Peserta tanpa latihan rutin mempunyai peluang lebih besar"
+   },
+   "kunci": "C",
+   "alasan": {
+    "A": "Ada 40 peserta berlatih rutin yang tidak lulus.",
+    "B": "Semua yang lulus berlatih rutin.",
+    "C": "Benar. Tidak ada yang lulus tanpanya, tetapi adanya latihan belum menjamin lulus.",
+    "D": "Sebagian yang gagal justru berlatih rutin.",
+    "E": "Tidak ada seorang pun tanpa latihan yang lulus."
+   },
+   "sumber": "Konsep sebab perlu (IIQ, buku Mantiq, PDF hlm. 141)"
+  },
+  {
+   "id": "13-21", "tes": "TIU", "modul": "13", "kompetensi": "penalaran induktif", "tingkat": "hots",
+   "soal": "Desa P dan Q sama warna gapura dan jumlah RT. Desa P dan R sama jenis tanah, curah hujan, dan sumber air. Bibit padi baru berhasil di P. Perkiraan paling mungkin adalah ...",
+   "opsi": {
+    "A": "Desa Q lebih berpeluang berhasil karena jumlah RT sama",
+    "B": "Desa Q dan R pasti berhasil karena mirip dengan desa P",
+    "C": "Desa R pasti gagal karena warna gapuranya tidak sama",
+    "D": "Desa Q dan R sama peluangnya karena keduanya desa",
+    "E": "Desa R lebih berpeluang berhasil daripada desa Q"
+   },
+   "kunci": "E",
+   "alasan": {
+    "A": "Jumlah RT tidak berkaitan jelas dengan pertumbuhan padi.",
+    "B": "Analogi tidak memberi kepastian, dan kemiripan Q tidak relevan.",
+    "C": "Warna gapura tidak berkaitan dengan hasil padi.",
+    "D": "Jenis kesamaannya berbeda jauh dalam relevansi.",
+    "E": "Benar. Kesamaan R dengan P menyangkut hal yang berkaitan dengan tanaman."
+   },
+   "sumber": "Konsep analogi pincang (IIQ, buku Mantiq, PDF hlm. 139-140)"
+  },
+  {
+   "id": "13-22", "tes": "TIU", "modul": "13", "kompetensi": "penalaran induktif", "tingkat": "hots",
+   "soal": "Persentase berkas terlambat di unit pengguna sistem baru turun dari 20% ke 8%. Pada periode sama, unit serupa tanpa sistem itu turun dari 20% ke 18%. Jumlah berkas keduanya tetap. Simpulan paling mungkin adalah ...",
+   "opsi": {
+    "A": "Sistem baru tidak berpengaruh sebab kedua unit sama-sama turun",
+    "B": "Sistem baru kemungkinan ikut menurunkan keterlambatan berkas",
+    "C": "Sistem baru menjadi satu-satunya penyebab seluruh penurunan",
+    "D": "Unit tanpa sistem baru sebenarnya bertambah terlambat",
+    "E": "Semua unit akan mencapai 8% setelah memakai sistem baru"
+   },
+   "kunci": "B",
+   "alasan": {
+    "A": "Penurunan 12 poin jauh berbeda dari 2 poin.",
+    "B": "Benar. Unit pengguna turun 12 poin, jauh di atas 2 poin pada pembanding.",
+    "C": "Pembanding juga turun 2 poin tanpa sistem baru.",
+    "D": "Pembanding turun dari 20% ke 18%.",
+    "E": "Satu unit tidak cukup untuk memastikan angka semua unit."
+   },
+   "sumber": "Konsep perbandingan kelompok; 20 - 8 = 12 dan 20 - 18 = 2"
+  },
+  {
+   "id": "13-23", "tes": "TIU", "modul": "13", "kompetensi": "penalaran induktif", "tingkat": "hots",
+   "soal": "Selama 20 pekan, rapat yang agendanya dibagikan sehari sebelumnya rata-rata 45 menit, sedangkan yang tanpa agenda 80 menit. Dua rapat beragenda tetap berlangsung 90 menit karena membahas keadaan darurat. Simpulan paling mungkin adalah ...",
+   "opsi": {
+    "A": "Agenda awal cenderung mempersingkat rapat, dengan pengecualian",
+    "B": "Agenda awal pasti membuat setiap rapat selesai dalam 45 menit",
+    "C": "Agenda awal tidak berguna karena dua rapat tetap berjalan lama",
+    "D": "Rapat tanpa agenda selalu membahas keadaan yang sedang darurat",
+    "E": "Keadaan darurat membuat semua agenda rapat tidak perlu dibagikan"
+   },
+   "kunci": "A",
+   "alasan": {
+    "A": "Benar. Pola rata-rata mendukung dugaan, dan dua kasus darurat menjadi pengecualian.",
+    "B": "45 menit adalah rata-rata, dan ada rapat 90 menit.",
+    "C": "Dua kasus khusus tidak menghapus pola 20 pekan.",
+    "D": "Tidak ada keterangan bahwa rapat tanpa agenda bersifat darurat.",
+    "E": "Data tidak membahas perlu tidaknya agenda saat darurat."
+   },
+   "sumber": "Konsep generalisasi dengan pengecualian"
+  },
+  {
+   "id": "13-24", "tes": "TIU", "modul": "13", "kompetensi": "penalaran induktif", "tingkat": "hots",
+   "soal": "Di tiga kelurahan, sampah tercampur berkurang setelah jadwal angkut terpisah diterapkan. Ketiganya padat penduduk dan memiliki petugas pemilah. Kesimpulan yang cakupannya paling sesuai adalah ...",
+   "opsi": {
+    "A": "Jadwal terpisah akan berhasil di seluruh wilayah negeri",
+    "B": "Jadwal terpisah hanya berhasil di tiga kelurahan tersebut",
+    "C": "Petugas pemilah tidak berperan dalam hasil yang diperoleh",
+    "D": "Di wilayah serupa, jadwal terpisah kemungkinan membantu",
+    "E": "Kepadatan penduduk menjadi penyebab sampah tercampur"
+   },
+   "kunci": "D",
+   "alasan": {
+    "A": "Contohnya hanya tiga dan semuanya berciri sama.",
+    "B": "Data tidak menutup kemungkinan berhasil di tempat lain.",
+    "C": "Peran petugas tidak diuji karena ketiganya memilikinya.",
+    "D": "Benar. Cakupannya dibatasi pada wilayah yang cirinya sama dengan contoh.",
+    "E": "Tidak ada pembanding wilayah yang tidak padat."
+   },
+   "sumber": "Konsep variasi sampel (IIQ, buku Mantiq, PDF hlm. 130)"
+  },
+  {
+   "id": "13-25", "tes": "TIU", "modul": "13", "kompetensi": "penalaran induktif", "tingkat": "hots",
+   "soal": "Rumus dugaan memberi hasil benar saat diuji pada n = 1 sampai 5. Saat diuji pada n = 6, hasilnya salah. Tanggapan yang paling tepat adalah ...",
+   "opsi": {
+    "A": "Rumus tetap berlaku umum karena lima uji lebih banyak daripada satu",
+    "B": "Semua hasil uji n = 1 sampai 5 kini harus dianggap ikut salah",
+    "C": "Klaim berlaku untuk semua n gugur, sehingga rumus perlu ditinjau",
+    "D": "Uji n = 6 boleh diabaikan karena berbeda dari pola sebelumnya",
+    "E": "Rumus sudah terbukti asalkan uji n = 7 memberi hasil yang benar"
+   },
+   "kunci": "C",
+   "alasan": {
+    "A": "Suara terbanyak contoh tidak mengalahkan contoh yang berlawanan.",
+    "B": "Kebenaran lima hasil sebelumnya tidak berubah.",
+    "C": "Benar. Satu contoh yang berlawanan menggugurkan pernyataan umum untuk semua n.",
+    "D": "Data yang berlawanan tidak boleh dibuang karena tidak cocok.",
+    "E": "Satu hasil tambahan tidak membuktikan dan tidak menghapus kegagalan."
+   },
+   "sumber": "Konsep generalisasi terlalu dini (UT MPMT5103 Modul 1, hlm. 1.55-1.56)"
+  }
+ ]
+}

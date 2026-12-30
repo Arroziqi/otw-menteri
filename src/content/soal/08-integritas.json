@@ -1,0 +1,166 @@
+{
+  "judul": "Modul 08 · Integritas",
+  "menit": 18,
+  "soal": [
+    {
+      "id": "08-01", "tes": "TWK", "modul": "08", "kompetensi": "integritas", "tingkat": "dasar",
+      "soal": "Menurut kisi-kisi SKD, nilai integritas tercermin dalam keselarasan ...",
+      "opsi": { "A": "pengetahuan, keterampilan, sikap, dan prestasi", "B": "niat, rencana, pelaksanaan, dan hasil kerja", "C": "pikiran, perkataan, sikap, dan tindakan", "D": "aturan, perintah, kebiasaan, dan laporan", "E": "hak, kewajiban, wewenang, dan tanggung jawab" },
+      "kunci": "C",
+      "alasan": { "A": "Ini bukan unsur keselarasan dalam rumusan integritas.", "B": "Urutan kerja ini tidak disebut dalam rumusan.", "C": "Benar. Sesuai rumusan kisi-kisi.", "D": "Kepatuhan penting, tetapi bukan rumusan integritas.", "E": "Tidak disebut sebagai unsur keselarasan." },
+      "sumber": "Kepmen PANRB 674/2026, kisi-kisi integritas"
+    },
+    {
+      "id": "08-02", "tes": "TWK", "modul": "08", "kompetensi": "integritas", "tingkat": "dasar",
+      "soal": "Dalam pengelompokan sembilan nilai antikorupsi, yang termasuk nilai inti adalah ...",
+      "opsi": { "A": "Jujur, disiplin, dan tanggung jawab", "B": "Adil, berani, dan peduli", "C": "Kerja keras, sederhana, dan mandiri", "D": "Jujur, adil, dan berani", "E": "Disiplin, peduli, dan kerja keras" },
+      "kunci": "A",
+      "alasan": { "A": "Benar. Ketiganya kelompok inti.", "B": "Ini kelompok sikap.", "C": "Ini kelompok etos kerja.", "D": "Adil dan berani termasuk kelompok sikap.", "E": "Peduli termasuk sikap dan kerja keras termasuk etos kerja." },
+      "sumber": "Kemenkes 2014, Buku Ajar PBAK"
+    },
+    {
+      "id": "08-03", "tes": "TWK", "modul": "08", "kompetensi": "integritas", "tingkat": "dasar",
+      "soal": "Nilai dasar ASN yang berarti peduli dan menghargai perbedaan adalah ...",
+      "opsi": { "A": "Kolaboratif", "B": "Adaptif", "C": "Loyal", "D": "Berorientasi Pelayanan", "E": "Harmonis" },
+      "kunci": "E",
+      "alasan": { "A": "Kolaboratif berarti kerja sama yang sinergis.", "B": "Adaptif berarti berinovasi dan antusias menghadapi perubahan.", "C": "Loyal berarti berdedikasi dan mengutamakan bangsa dan negara.", "D": "Nilai ini berarti pelayanan prima.", "E": "Benar. Sesuai arti Harmonis." },
+      "sumber": "SE PANRB 20/2021; UU 20/2023 Pasal 3 ayat (2)"
+    },
+    {
+      "id": "08-04", "tes": "TWK", "modul": "08", "kompetensi": "integritas", "tingkat": "dasar",
+      "soal": "Agar ketentuan gratifikasi dianggap suap tidak berlaku, penerima harus melapor kepada KPK paling lambat ...",
+      "opsi": { "A": "20 hari kerja sejak gratifikasi diterima", "B": "30 hari kerja sejak gratifikasi diterima", "C": "30 hari kalender sejak gratifikasi diterima", "D": "60 hari kerja sejak gratifikasi diterima", "E": "90 hari kalender sejak gratifikasi diterima" },
+      "kunci": "B",
+      "alasan": { "A": "20 hari kerja adalah batas melengkapi laporan yang dikembalikan.", "B": "Benar. Batasnya 30 hari kerja.", "C": "Hitungannya hari kerja, bukan hari kalender.", "D": "Melebihi batas.", "E": "Melebihi batas." },
+      "sumber": "UU 20/2001 Pasal 12C ayat (2)"
+    },
+    {
+      "id": "08-05", "tes": "TWK", "modul": "08", "kompetensi": "integritas", "tingkat": "dasar",
+      "soal": "LHKPN periodik dengan posisi harta per 31 Desember harus disampaikan paling lambat ...",
+      "opsi": { "A": "31 Januari tahun berikutnya", "B": "28 Februari tahun berikutnya", "C": "30 April tahun berikutnya", "D": "31 Maret tahun berikutnya", "E": "30 Juni tahun berikutnya" },
+      "kunci": "D",
+      "alasan": { "A": "Bukan batas yang diatur.", "B": "Bukan batas yang diatur.", "C": "Sudah melewati batas.", "D": "Benar. Batasnya 31 Maret.", "E": "Sudah melewati batas." },
+      "sumber": "Peraturan KPK tentang LHKPN Pasal 4 ayat (3) dan (4)"
+    },
+    {
+      "id": "08-06", "tes": "TWK", "modul": "08", "kompetensi": "integritas", "tingkat": "aplikasi",
+      "soal": "Menjelang evaluasi penawaran, sebuah vendor peserta mengirim parsel kepada Tono, anggota panitia pengadaan. Kurir masih menunggu tanda terima. Tindakan yang paling tepat adalah ...",
+      "opsi": { "A": "Menerima lalu melaporkannya setelah pemenang diumumkan", "B": "Menolak parsel itu dan dapat melaporkan penolakannya", "C": "Menerima lalu membagikannya merata kepada seluruh panitia", "D": "Menerima karena nilainya akan dibuktikan penuntut umum", "E": "Menerima dan memberi nilai vendor secara lebih ketat" },
+      "kunci": "B",
+      "alasan": { "A": "Gratifikasi seperti ini wajib ditolak, apalagi masih dapat ditolak.", "B": "Benar. Berhubungan dengan jabatan dan berlawanan dengan tugas, sehingga wajib ditolak.", "C": "Membagikan tidak menghapus penerimaan.", "D": "Beban pembuktian bukan izin untuk menerima.", "E": "Sikap ketat tidak menghilangkan kewajiban menolak." },
+      "sumber": "Peraturan KPK 1/2026 Pasal 2 ayat (2) dan Pasal 4A"
+    },
+    {
+      "id": "08-07", "tes": "TWK", "modul": "08", "kompetensi": "integritas", "tingkat": "aplikasi",
+      "soal": "Tahun ini Sinta sudah menerima barang senilai total Rp1.200.000 dari seorang rekan kerja. Rekan itu kembali memberinya barang senilai Rp450.000. Tidak ada konflik kepentingan dan instansi tidak melarang. Terhadap pemberian terakhir, penilaian yang tepat adalah ...",
+      "opsi": { "A": "Tidak wajib dilaporkan karena nilainya di bawah Rp500.000", "B": "Tidak wajib dilaporkan karena pemberinya rekan kerja sendiri", "C": "Tidak wajib dilaporkan karena bentuknya barang, bukan uang", "D": "Wajib dilaporkan karena total setahun melewati Rp1.500.000", "E": "Wajib dilaporkan karena semua pemberian rekan kerja dilarang" },
+      "kunci": "D",
+      "alasan": { "A": "Batas per pemberian terpenuhi, tetapi batas total setahun terlampaui.", "B": "Hubungan rekan kerja saja tidak cukup.", "C": "Bentuk barang hanya salah satu syarat.", "D": "Benar. Totalnya menjadi Rp1.650.000.", "E": "Ada pengecualian untuk rekan kerja dengan batas tertentu." },
+      "sumber": "Peraturan KPK 1/2026 Pasal 2 ayat (3) huruf n"
+    },
+    {
+      "id": "08-08", "tes": "TWK", "modul": "08", "kompetensi": "integritas", "tingkat": "aplikasi",
+      "soal": "Hadi ditugasi menilai peserta seleksi pegawai. Ternyata adik kandungnya ikut melamar. Hadi yakin mampu bersikap adil. Langkah yang paling tepat adalah ...",
+      "opsi": { "A": "Mendeklarasikan konflik kepentingan itu kepada atasannya", "B": "Menilai adiknya paling akhir dengan standar yang lebih ketat", "C": "Meminta rekan penilai memeriksa ulang skor tanpa memberi tahu alasan", "D": "Mencatat hubungan itu di buku pribadi lalu tetap menilai", "E": "Meminta adiknya merahasiakan hubungan keluarga mereka" },
+      "kunci": "A",
+      "alasan": { "A": "Benar. Konflik kepentingan aktual wajib dideklarasikan kepada atasan.", "B": "Standar berbeda juga tidak netral dan konflik tetap tersembunyi.", "C": "Pemeriksaan ulang tidak menggantikan deklarasi.", "D": "Catatan pribadi bukan deklarasi kepada atasan.", "E": "Menyembunyikan konflik bertentangan dengan kewajiban deklarasi." },
+      "sumber": "PermenPANRB 17/2024 Pasal 5 dan 6"
+    },
+    {
+      "id": "08-09", "tes": "TWK", "modul": "08", "kompetensi": "integritas", "tingkat": "aplikasi",
+      "soal": "Seorang kenalan meminta Maya, seorang ASN, mengirim rancangan keputusan yang masih rahasia jabatan. Maya menolak dengan sopan. Dalam panduan perilaku BerAKHLAK, tindakan menjaga rahasia jabatan secara khusus tercantum pada nilai ...",
+      "opsi": { "A": "Harmonis", "B": "Akuntabel", "C": "Kompeten", "D": "Berorientasi Pelayanan", "E": "Loyal" },
+      "kunci": "E",
+      "alasan": { "A": "Harmonis menekankan penghargaan dan suasana kondusif.", "B": "Akuntabel tampak relevan, tetapi panduan rahasia jabatan ada pada Loyal.", "C": "Kompeten menekankan belajar dan kualitas.", "D": "Pelayanan tidak berarti memberi informasi rahasia.", "E": "Benar. Menjaga rahasia jabatan dan negara adalah panduan perilaku Loyal." },
+      "sumber": "SE PANRB 20/2021"
+    },
+    {
+      "id": "08-10", "tes": "TWK", "modul": "08", "kompetensi": "integritas", "tingkat": "aplikasi",
+      "soal": "Pada pernikahannya, Dewi, seorang PNS, menerima hadiah Rp2.000.000 dari seorang kenalan. Instansinya tidak mengatur larangan tambahan. Penilaian yang tepat adalah ...",
+      "opsi": { "A": "Tidak wajib dilaporkan karena diberikan pada acara pernikahan", "B": "Tidak wajib dilaporkan karena nilainya di bawah Rp10 juta", "C": "Wajib dilaporkan karena melewati batas pengecualian acara", "D": "Tidak wajib dilaporkan karena pemberinya hanya seorang kenalan", "E": "Wajib dilaporkan hanya bila kenalan itu memintanya kembali" },
+      "kunci": "C",
+      "alasan": { "A": "Pengecualian acara dibatasi Rp1.500.000 per pemberi.", "B": "Rp10 juta mengatur beban pembuktian, bukan pengecualian lapor.", "C": "Benar. Nilainya melebihi Rp1.500.000 per pemberi.", "D": "Kenalan bukan kategori keluarga yang dikecualikan.", "E": "Kewajiban lapor tidak bergantung pada permintaan pemberi." },
+      "sumber": "Peraturan KPK 1/2026 Pasal 2 ayat (3) huruf l"
+    },
+    {
+      "id": "08-11", "tes": "TWK", "modul": "08", "kompetensi": "integritas", "tingkat": "aplikasi",
+      "soal": "Seorang pejabat menerima gratifikasi Rp12 juta yang berhubungan dengan jabatan dan berlawanan dengan tugasnya, lalu tidak melaporkannya. Tentang pembuktian, pernyataan yang tepat adalah ...",
+      "opsi": { "A": "Penerima yang harus membuktikan bahwa itu bukan suap", "B": "Penuntut umum yang harus membuktikan bahwa itu suap", "C": "Pemberi yang harus membuktikan bahwa itu bukan suap", "D": "Atasan penerima yang harus membuktikan bahwa itu suap", "E": "Tidak perlu pembuktian karena statusnya bukan gratifikasi" },
+      "kunci": "A",
+      "alasan": { "A": "Benar. Berlaku untuk nilai Rp10 juta atau lebih.", "B": "Ini berlaku untuk nilai di bawah Rp10 juta.", "C": "Beban tersebut tidak diletakkan pada pemberi.", "D": "Atasan tidak disebut sebagai pihak pembukti.", "E": "Pemberian uang termasuk gratifikasi." },
+      "sumber": "UU 20/2001 Pasal 12B ayat (1)"
+    },
+    {
+      "id": "08-12", "tes": "TWK", "modul": "08", "kompetensi": "integritas", "tingkat": "aplikasi",
+      "soal": "Seorang penyelenggara negara membeli kendaraan dengan uangnya sendiri, tetapi surat kepemilikannya atas nama sepupu. Dalam LHKPN, kendaraan itu ...",
+      "opsi": { "A": "Tidak perlu dicantumkan karena bukan atas namanya", "B": "Dilaporkan oleh sepupu sebagai pemilik tercatat", "C": "Baru dicantumkan setelah namanya dibalik", "D": "Cukup disampaikan lisan kepada atasan langsung", "E": "Tetap dicantumkan sebagai harta penyelenggara negara" },
+      "kunci": "E",
+      "alasan": { "A": "Harta atas nama pihak lain termasuk cakupan.", "B": "Kewajiban ada pada penyelenggara negara.", "C": "Tidak menunggu balik nama.", "D": "Penyampaian lisan bukan pelaporan LHKPN.", "E": "Benar. Harta atas nama pihak lain tetap tercakup." },
+      "sumber": "Peraturan KPK tentang LHKPN Pasal 1"
+    },
+    {
+      "id": "08-13", "tes": "TWK", "modul": "08", "kompetensi": "integritas", "tingkat": "hots",
+      "soal": "Bagas sedang memeriksa berkas izin milik sebuah perusahaan. Sepulang kantor ia mendapati bingkisan mahal dari perusahaan itu, ditinggalkan kurir di rumahnya tanpa sempat ditolak. Agar tanggung jawabnya terpenuhi, Bagas sebaiknya ...",
+      "opsi": { "A": "Menyerahkannya ke panti asuhan dan menyimpan tanda terimanya", "B": "Melaporkannya kepada KPK paling lambat 30 hari kerja", "C": "Menyimpannya utuh dan mengembalikannya setelah izin diputuskan", "D": "Memberi tahu atasan secara lisan dan membagikannya di kantor", "E": "Memeriksa berkas lebih ketat agar bingkisan tidak berpengaruh" },
+      "kunci": "B",
+      "alasan": { "A": "Penyaluran sosial tidak menggantikan pelaporan.", "B": "Benar. Pelaporan dalam 30 hari kerja membuat ketentuan dianggap suap tidak berlaku.", "C": "Menunda tanpa melapor berisiko melewati batas waktu.", "D": "Pemberitahuan lisan dan pembagian bukan pelaporan kepada KPK.", "E": "Objektivitas tidak menghapus kewajiban lapor." },
+      "sumber": "UU 20/2001 Pasal 12C ayat (1) dan (2)"
+    },
+    {
+      "id": "08-14", "tes": "TWK", "modul": "08", "kompetensi": "integritas", "tingkat": "hots",
+      "soal": "Laporan gratifikasi Lina dikembalikan karena belum lengkap. Ia menundanya karena mengira punya 30 hari kerja lagi, sama seperti batas melapor. Nasihat yang paling tepat adalah ...",
+      "opsi": { "A": "Benar, sebab masa melengkapi sama dengan masa melapor", "B": "Tidak perlu dilengkapi, sebab melapor sekali sudah cukup", "C": "Tidak perlu dilengkapi, sebab KPK otomatis menetapkannya", "D": "Lengkapi dalam 20 hari kerja agar statusnya dapat ditetapkan", "E": "Lengkapi dalam 30 hari kalender sejak barang diterima" },
+      "kunci": "D",
+      "alasan": { "A": "Kedua tenggat berbeda.", "B": "Laporan yang tidak dilengkapi tidak ditetapkan statusnya.", "C": "Status tidak ditetapkan bila tidak dilengkapi tepat waktu.", "D": "Benar. Paling lama 20 hari kerja sejak dikembalikan.", "E": "Bukan hitungan yang diatur untuk melengkapi laporan." },
+      "sumber": "Peraturan KPK 1/2026 Pasal 9"
+    },
+    {
+      "id": "08-15", "tes": "TWK", "modul": "08", "kompetensi": "integritas", "tingkat": "hots",
+      "soal": "Fajar, seorang PNS, tahu rekannya memalsukan bukti perjalanan dinas. Rekan itu sedang kesulitan ekonomi dan berjanji tidak mengulanginya. Fajar punya salinan bukti. Sikap yang paling sesuai kewajibannya adalah ...",
+      "opsi": { "A": "Meminta rekan mengembalikan uang lalu menutup persoalan", "B": "Menolak ikut serta dan menunggu pemeriksaan rutin tahunan", "C": "Segera melaporkannya kepada atasan disertai fakta yang ada", "D": "Menyebarkan salinan bukti di media sosial agar segera diusut", "E": "Membimbing rekan secara pribadi demi suasana kerja harmonis" },
+      "kunci": "C",
+      "alasan": { "A": "Pengembalian uang tidak menggantikan kewajiban melapor.", "B": "Tidak ikut serta saja belum memenuhi kewajiban segera melapor.", "C": "Benar. PNS wajib segera melapor bila tahu hal yang merugikan keuangan negara.", "D": "Publikasi bukan pelaporan kepada atasan.", "E": "Keharmonisan tidak membenarkan menutup kerugian negara." },
+      "sumber": "PP 94/2021 Pasal 4"
+    },
+    {
+      "id": "08-16", "tes": "TWK", "modul": "08", "kompetensi": "integritas", "tingkat": "hots",
+      "soal": "Rina melaporkan dugaan korupsi atasannya kepada penegak hukum dengan iktikad baik. Saat perkara masih diperiksa, atasan itu menggugatnya secara perdata atas isi laporan. Penilaian yang tepat adalah ...",
+      "opsi": { "A": "Tuntutan wajib ditunda sampai perkara yang dilaporkan inkracht", "B": "Tuntutan diperiksa lebih dahulu karena menyangkut nama baik", "C": "Perlindungan hanya berlaku untuk pidana, tidak untuk perdata", "D": "Perlindungan baru ada bila Rina berstatus Saksi Pelaku", "E": "Tuntutan diperiksa bersamaan agar kedua pihak setara" },
+      "kunci": "A",
+      "alasan": { "A": "Benar. Penundaan berlaku sampai putusan berkekuatan hukum tetap.", "B": "Perkara yang dilaporkan harus diputus lebih dahulu.", "C": "Perlindungan mencakup pidana dan perdata.", "D": "Pelapor dilindungi tanpa harus menjadi Saksi Pelaku.", "E": "Undang-undang mewajibkan penundaan." },
+      "sumber": "UU 3/2026 Pasal 10 ayat (1) dan (2)"
+    },
+    {
+      "id": "08-17", "tes": "TWK", "modul": "08", "kompetensi": "integritas", "tingkat": "hots",
+      "soal": "Pada Maret 2026, seorang rekanan menyuap pegawai negeri. Seorang staf berkata: \"Pasal 5 UU Tipikor sudah dicabut, jadi suap itu tidak dapat dipidana.\" Koreksi yang tepat adalah ...",
+      "opsi": { "A": "Pasal 5 UU Tipikor masih menjadi acuan sampai seluruhnya dicabut", "B": "Perbuatan itu sekarang mengacu pada Pasal 603 KUHP", "C": "Perbuatan itu sekarang mengacu pada Pasal 604 KUHP", "D": "Penerimanya saja yang dapat dipidana menurut aturan baru", "E": "Perbuatan itu sekarang mengacu pada Pasal 605 KUHP" },
+      "kunci": "E",
+      "alasan": { "A": "Pasal 5 sudah dicabut oleh Pasal 622 KUHP.", "B": "Pasal 603 menggantikan Pasal 2 ayat (1).", "C": "Pasal 604 menggantikan Pasal 3.", "D": "Pasal 605 mengancam pemberi dan penerima.", "E": "Benar. Pasal 5 diganti Pasal 605." },
+      "sumber": "UU 1/2023 Pasal 605, 622, dan 624; UU 1/2026"
+    },
+    {
+      "id": "08-18", "tes": "TWK", "modul": "08", "kompetensi": "integritas", "tingkat": "hots",
+      "soal": "Arif baru menjadi pejabat di unit pengadaan setelah lama bekerja di sebuah perusahaan pemasok. Saat ini tidak ada keputusannya yang menyangkut perusahaan itu, tetapi kelak mungkin ada. Langkah yang paling tepat sekarang adalah ...",
+      "opsi": { "A": "Menunggu tender dibuka karena sekarang belum ada kepentingan", "B": "Mencatatnya dalam daftar kepentingan pribadi secara berkala", "C": "Melarang perusahaan lamanya mengikuti semua pengadaan", "D": "Berjanji kepada rekan kerja akan menilai semua pemasok sama", "E": "Meminta perusahaan lamanya tidak menyebut riwayat kerjanya" },
+      "kunci": "B",
+      "alasan": { "A": "Potensi konflik sudah perlu dicatat.", "B": "Benar. Pengaruh jabatan lama adalah sumber konflik, dan potensinya dicatat; bila menjadi aktual, dideklarasikan.", "C": "Larangan menyeluruh bukan mekanisme yang diatur.", "D": "Janji lisan bukan pencatatan kepentingan.", "E": "Menyamarkan riwayat menghambat pengelolaan konflik." },
+      "sumber": "PermenPANRB 17/2024 Pasal 4, 5, dan 6"
+    },
+    {
+      "id": "08-19", "tes": "TWK", "modul": "08", "kompetensi": "integritas", "tingkat": "hots",
+      "soal": "Capaian kegiatan unit baru 70%. Atasan meminta Wati menulis 100% demi nama baik instansi, dengan alasan sisanya pasti selesai bulan depan. Tindakan yang paling mencerminkan integritas adalah ...",
+      "opsi": { "A": "Menulis 100% disertai catatan jadwal penyelesaian sisanya", "B": "Menunda seluruh laporan sampai capaian benar-benar 100%", "C": "Menyampaikan 70% beserta kendala dan rencana penyelesaiannya", "D": "Menulis 100% setelah atasan memberi perintah secara tertulis", "E": "Meminta rekan lain mengisi angka agar ia tidak ikut memalsukan" },
+      "kunci": "C",
+      "alasan": { "A": "Catatan tidak mengubah angka yang tidak benar.", "B": "Penundaan tidak memenuhi tanggung jawab melaporkan keadaan.", "C": "Benar. Perkataan selaras dengan kenyataan, dan kendalanya dipertanggungjawabkan.", "D": "Perintah tertulis tidak membuat angka menjadi jujur.", "E": "Mengalihkan tindakan tetap membiarkan pemalsuan." },
+      "sumber": "Kepmen PANRB 674/2026, kisi-kisi integritas; SE PANRB 20/2021 (Akuntabel)"
+    },
+    {
+      "id": "08-20", "tes": "TWK", "modul": "08", "kompetensi": "integritas", "tingkat": "hots",
+      "soal": "Doni menerima gratifikasi yang berhubungan dengan jabatan dan berlawanan dengan tugasnya, lalu melapor ke KPK setelah 45 hari kerja. Ia berkata, \"Saya sudah jujur melapor, jadi pasti aman.\" Tanggapan yang tepat adalah ...",
+      "opsi": { "A": "Benar, sebab setiap laporan menghapus dugaan suap", "B": "Benar, asalkan barangnya masih utuh saat dilaporkan", "C": "Salah, sebab laporannya otomatis ditolak tanpa penetapan apa pun", "D": "Salah, sebab Pasal 12B tetap berlaku atas laporan yang terlambat", "E": "Salah, sebab batas melapor sebenarnya hanya 20 hari kerja" },
+      "kunci": "D",
+      "alasan": { "A": "Hanya laporan tepat waktu yang membuat ketentuan suap tidak berlaku.", "B": "Keutuhan barang tidak mengubah keterlambatan.", "C": "Gratifikasinya justru dapat ditetapkan menjadi milik negara.", "D": "Benar. Lewat 30 hari kerja, Pasal 12B tetap berlaku.", "E": "20 hari kerja adalah batas melengkapi laporan." },
+      "sumber": "Peraturan KPK 1/2026 Pasal 17 ayat (3) dan (4); UU 20/2001 Pasal 12C"
+    }
+  ]
+}

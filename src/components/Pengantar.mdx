@@ -1,0 +1,39 @@
+import { ColorItem, ColorPalette, Meta } from '@storybook/addon-docs/blocks';
+import { Logo } from './atoms/Logo';
+
+<Meta title="Pengantar" />
+
+# Gudang komponen OTW Menteri
+
+<Logo ukuran={96} />
+
+Situs belajar mandiri SKD CPNS: Astro statis, React, dan atomic design. Tema terang/gelap bisa diganti lewat tombol **Tema** di bilah atas.
+
+## Warna
+
+Biru-ungu adalah warna utama. **Oranye** warna ketiga, hanya untuk yang perlu menonjol: menu aktif, pita penanda, angka hitung mundur, status. Token hidup di `src/styles/global.css`; komponen memakai token, bukan angka warna.
+
+<ColorPalette>
+  <ColorItem title="Utama" subtitle="--brand / --brand-2" colors={{ '--brand': '#4f46e5', '--brand-2': '#9333ea' }} />
+  <ColorItem title="Aksen" subtitle="--aksen / --aksen-teks (teks di latar terang)" colors={{ '--aksen': '#ff7a1a', '--aksen-teks': '#b34a00' }} />
+  <ColorItem title="Makna" subtitle="berhasil, salah, perhatian" colors={{ '--ok': '#15803d', '--no': '#b91c1c', '--warn': '#a16207' }} />
+  <ColorItem title="Permukaan (terang)" subtitle="latar, kartu, kertas" colors={{ '--bg': '#f6f7fb', '--surface': '#ffffff', '--kertas': '#fffdf8' }} />
+</ColorPalette>
+
+## Huruf dan bentuk
+
+- Judul dan halaman materi: serif sistem (Iowan, Palatino, Georgia), supaya terasa buku.
+- Antarmuka: sans sistem. Tanpa unduhan fon.
+- Sudut `--radius` 14px; bayangan `--shadow`.
+
+## Logo
+
+Buku terbuka membentuk huruf M, dengan bintang oranye. Sumber: `atoms/Logo.tsx` dan `public/favicon.svg`. Tanpa lambang negara atau logo instansi.
+
+## Aturan komponen
+
+- Tingkat: atom → molekul → organisme → template. Teks konten di JSON.
+- Setiap komponen reusable punya `<Nama>.stories.tsx` di sebelahnya, berisi keadaan pentingnya. `npm test` gagal bila ada yang tertinggal.
+- Props diberi tipe dan komentar `/** */` supaya muncul di halaman Docs.
+- Komponen berubah, story ikut diubah.
+- Layar mengerjakan soal tetap tenang; semua gerak menghormati `prefers-reduced-motion`.

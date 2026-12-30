@@ -1,0 +1,366 @@
+{
+ "judul": "Latihan TKP Pelayanan Publik (nilai 1-5 rancangan penyusun)",
+ "menit": 16,
+ "soal": [
+  {"id": "21-01", "tes": "TKP", "modul": "21", "kompetensi": "pelayanan publik", "tingkat": "dasar",
+   "soal": "Seorang warga datang ke loket Anda dan tampak bingung karena belum pernah mengurus layanan tersebut. Tindakan Anda ...",
+   "opsi": {
+    "A": "Memberikan lembar persyaratan dan memintanya membaca dahulu sebelum bertanya lagi.",
+    "B": "Menyapa, menanyakan keperluannya, menjelaskan alurnya, dan memastikan ia paham.",
+    "C": "Menunjuk papan informasi layanan agar ia dapat mempelajari sendiri seluruh tahapannya.",
+    "D": "Menyapa, menjelaskan alur layanan secara lengkap, lalu mempersilakannya mengambil nomor antrean.",
+    "E": "Mengarahkannya ke petugas informasi karena penjelasan alur merupakan bagian tugas petugas itu."
+   },
+   "nilai": {"A": 3, "B": 5, "C": 1, "D": 4, "E": 2},
+   "alasan": {
+    "A": "Nilai 3. Informasi benar diberikan, tetapi sikap ramah dan respons cekatan masih terbatas.",
+    "B": "Nilai 5. Ramah, cekatan, dan tuntas karena kebutuhan digali dan pemahaman dipastikan.",
+    "C": "Nilai 1. Warga yang bingung dibiarkan mencari sendiri sehingga hampir tidak terlayani.",
+    "D": "Nilai 4. Ramah dan informatif, tetapi pemahaman warga belum dipastikan.",
+    "E": "Nilai 2. Urusan dialihkan padahal penjelasan alur dapat diberikan saat itu."
+   },
+   "sumber": "Kisi-kisi Kepmen PANRB 674/2026; UU 25/2009 Pasal 34"},
+  {"id": "21-02", "tes": "TKP", "modul": "21", "kompetensi": "pelayanan publik", "tingkat": "dasar",
+   "soal": "Setelah urusannya selesai, seorang warga menyodorkan amplop sebagai tanda terima kasih atas bantuan Anda. Tindakan Anda ...",
+   "opsi": {
+    "A": "Menerima amplop itu lalu menyerahkannya ke kas kegiatan sosial pegawai di unit Anda.",
+    "B": "Mengatakan bahwa Anda sedang sibuk dan memintanya membawa kembali amplop tersebut.",
+    "C": "Menolak dengan halus, lalu memberitahunya bahwa ia boleh memberi masukan lewat kotak saran.",
+    "D": "Menolak dengan santun, menjelaskan biaya resmi layanan, dan melaporkan kejadian ke atasan.",
+    "E": "Menolak beberapa kali, tetapi akhirnya menerima karena ia memaksa dan tampak tersinggung."
+   },
+   "nilai": {"A": 2, "B": 3, "C": 4, "D": 5, "E": 1},
+   "alasan": {
+    "A": "Nilai 2. Pemberian tetap diterima walau dipakai untuk kegiatan bersama.",
+    "B": "Nilai 3. Pemberian ditolak, tetapi tanpa penjelasan dan sikapnya kurang ramah.",
+    "C": "Nilai 4. Ramah dan tanpa pamrih, tetapi kejadiannya tidak dicatat atau dilaporkan.",
+    "D": "Nilai 5. Tanpa pamrih, ramah, transparan soal biaya, dan akuntabel.",
+    "E": "Nilai 1. Akhirnya menerima sehingga bertentangan dengan pelayanan tanpa pamrih."
+   },
+   "sumber": "Kisi-kisi Kepmen PANRB 674/2026; UU 25/2009 Pasal 34"},
+  {"id": "21-03", "tes": "TKP", "modul": "21", "kompetensi": "pelayanan publik", "tingkat": "dasar",
+   "soal": "Telepon di meja layanan berdering saat Anda sedang melayani seorang warga di depan loket. Rekan di sebelah sedang tidak sibuk. Tindakan Anda ...",
+   "opsi": {
+    "A": "Meminta izin sebentar kepada warga, lalu meminta rekan mengangkat telepon tersebut.",
+    "B": "Meneruskan pelayanan dan membiarkan telepon berdering sampai penelepon mencoba lagi nanti.",
+    "C": "Mengangkat telepon, menjawab seluruh pertanyaan penelepon, lalu kembali melayani warga di loket.",
+    "D": "Meneruskan pelayanan lalu menghubungi kembali nomor itu setelah antrean di loket habis.",
+    "E": "Mengangkat telepon dan meminta penelepon menghubungi lagi satu jam kemudian."
+   },
+   "nilai": {"A": 5, "B": 1, "C": 2, "D": 4, "E": 3},
+   "alasan": {
+    "A": "Nilai 5. Kedua pengguna terlayani cekatan dan warga di loket tetap dihargai.",
+    "B": "Nilai 1. Penelepon diabaikan padahal ada rekan yang dapat membantu.",
+    "C": "Nilai 2. Warga yang hadir dibuat menunggu lama meski ada jalan lain.",
+    "D": "Nilai 4. Warga di loket terlayani dan penelepon ditindaklanjuti, tetapi responsnya tertunda.",
+    "E": "Nilai 3. Penelepon terjawab, namun beban menghubungi dikembalikan kepadanya."
+   },
+   "sumber": "Kisi-kisi Kepmen PANRB 674/2026 (respons cekatan)"},
+  {"id": "21-04", "tes": "TKP", "modul": "21", "kompetensi": "pelayanan publik", "tingkat": "dasar",
+   "soal": "Warga menanyakan tahapan layanan yang dikelola bidang lain, dan Anda tidak mengetahui jawabannya dengan pasti. Tindakan Anda ...",
+   "opsi": {
+    "A": "Memberi jawaban berdasarkan perkiraan Anda sambil menyarankan warga mengeceknya kembali.",
+    "B": "Menyampaikan bahwa hal itu di luar bidang Anda sehingga Anda tidak dapat menjawabnya.",
+    "C": "Menyebutkan ruangan bidang terkait dan mempersilakan warga langsung bertanya di sana.",
+    "D": "Menyebutkan ruangan bidang terkait, nama layanannya, serta jam pelayanan yang berlaku di sana.",
+    "E": "Mengatakan akan memastikan dulu, menghubungi bidang terkait, lalu menyampaikan hasilnya."
+   },
+   "nilai": {"A": 1, "B": 2, "C": 3, "D": 4, "E": 5},
+   "alasan": {
+    "A": "Nilai 1. Informasi perkiraan berisiko menyesatkan warga.",
+    "B": "Nilai 2. Jujur, tetapi warga tidak memperoleh arah apa pun.",
+    "C": "Nilai 3. Warga diarahkan, namun tanpa rincian dan kepastian.",
+    "D": "Nilai 4. Arahan lengkap, tetapi jawaban belum dipastikan untuknya.",
+    "E": "Nilai 5. Akurat, proaktif, dan urusan warga dituntaskan."
+   },
+   "sumber": "Kisi-kisi Kepmen PANRB 674/2026; UU 25/2009 Pasal 34"},
+  {"id": "21-05", "tes": "TKP", "modul": "21", "kompetensi": "pelayanan publik", "tingkat": "dasar",
+   "soal": "Seorang pemohon lanjut usia kesulitan berdiri lama di antrean loket Anda. Tindakan Anda ...",
+   "opsi": {
+    "A": "Mempersilakannya duduk dan memintanya maju ketika nomor antreannya sudah dipanggil.",
+    "B": "Menunggu sampai ia atau keluarganya meminta bantuan agar tidak dianggap membedakan.",
+    "C": "Mendudukkannya, melayani lebih dulu sesuai ketentuan kelompok rentan, dan menjelaskannya ke antrean.",
+    "D": "Meminta pemohon di depannya, atas kerelaan masing-masing, bertukar giliran dengan pemohon tersebut.",
+    "E": "Menyarankannya datang lagi pada jam sepi agar tidak perlu menunggu terlalu lama."
+   },
+   "nilai": {"A": 4, "B": 2, "C": 5, "D": 3, "E": 1},
+   "alasan": {
+    "A": "Nilai 4. Ramah dan membantu, tetapi belum memberi perlakuan khusus dalam urutan.",
+    "B": "Nilai 2. Pasif, padahal pelaksana perlu proaktif.",
+    "C": "Nilai 5. Sesuai asas perlakuan khusus bagi kelompok rentan dan tetap terbuka.",
+    "D": "Nilai 3. Niatnya baik, tetapi tanggung jawab dialihkan kepada pemohon lain.",
+    "E": "Nilai 1. Warga yang sudah datang tidak dilayani dan dibebani kunjungan ulang."
+   },
+   "sumber": "UU 25/2009 Pasal 4 dan 34"},
+  {"id": "21-06", "tes": "TKP", "modul": "21", "kompetensi": "pelayanan publik", "tingkat": "aplikasi",
+   "soal": "Lima menit sebelum loket tutup, seorang warga dari desa jauh datang membawa berkas yang kurang satu dokumen. Tindakan Anda ...",
+   "opsi": {
+    "A": "Menerima berkasnya dan memproses lebih dulu dengan janji dokumen itu disusulkan belakangan.",
+    "B": "Menjelaskan bahwa berkas belum lengkap dan memintanya kembali pada hari kerja berikutnya.",
+    "C": "Memeriksa seluruh berkas, mencatat kekurangan, dan menunjukkan jalur penyerahan susulan yang resmi.",
+    "D": "Memeriksa seluruh berkas, mencatat kekurangannya, dan menjelaskan cara melengkapinya.",
+    "E": "Menyampaikan bahwa loket segera tutup sehingga berkasnya lebih baik diperiksa besok pagi."
+   },
+   "nilai": {"A": 2, "B": 3, "C": 5, "D": 4, "E": 1},
+   "alasan": {
+    "A": "Nilai 2. Membantu, tetapi menyimpang dari persyaratan dalam standar pelayanan.",
+    "B": "Nilai 3. Sesuai prosedur, tetapi warga tidak diberi jalan keluar.",
+    "C": "Nilai 5. Ramah, cermat, dan memberi solusi tanpa melanggar prosedur.",
+    "D": "Nilai 4. Tuntas menjelaskan, namun belum meringankan penyerahan susulan.",
+    "E": "Nilai 1. Berkas bahkan tidak diperiksa padahal masih jam layanan."
+   },
+   "sumber": "Kisi-kisi Kepmen PANRB 674/2026; UU 25/2009 Pasal 21 dan 34"},
+  {"id": "21-07", "tes": "TKP", "modul": "21", "kompetensi": "pelayanan publik", "tingkat": "aplikasi",
+   "soal": "Seorang pemohon marah di loket karena dokumennya belum selesai melewati jangka waktu standar. Tindakan Anda ...",
+   "opsi": {
+    "A": "Mendengarkan, meminta maaf, mengecek penyebabnya, lalu memberi kepastian penyelesaian dan mengawalnya.",
+    "B": "Menjelaskan bahwa keterlambatan berasal dari bagian lain sehingga bukan kesalahan loket Anda.",
+    "C": "Mendengarkan keluhannya, meminta maaf, dan mencatat nomor telepon untuk dikabari nanti.",
+    "D": "Memintanya menenangkan diri terlebih dahulu sebelum Bapak atau Ibu dapat dilayani kembali.",
+    "E": "Mendengarkan keluhannya, meminta maaf, lalu mengarahkannya mengisi formulir pengaduan resmi yang tersedia."
+   },
+   "nilai": {"A": 5, "B": 2, "C": 4, "D": 1, "E": 3},
+   "alasan": {
+    "A": "Nilai 5. Ramah, cekatan, dan menuntaskan masalah dengan kepastian yang dikawal.",
+    "B": "Nilai 2. Membela unit sendiri tanpa menyelesaikan urusan pemohon.",
+    "C": "Nilai 4. Sikap baik dan ada tindak lanjut, tetapi penyebab belum dicek.",
+    "D": "Nilai 1. Pelayanan ditahan sampai pemohon mengubah sikap.",
+    "E": "Nilai 3. Saluran pengaduan sah, tetapi pemohon masih harus berjuang sendiri."
+   },
+   "sumber": "Kisi-kisi Kepmen PANRB 674/2026; UU 25/2009 Pasal 18 dan 36"},
+  {"id": "21-08", "tes": "TKP", "modul": "21", "kompetensi": "pelayanan publik", "tingkat": "aplikasi",
+   "soal": "Atasan meminta Anda mendahulukan berkas kenalannya, padahal banyak pemohon lain mengantre lebih dulu. Tindakan Anda ...",
+   "opsi": {
+    "A": "Mengerjakan berkas itu setelah jam layanan agar antrean pemohon lain tidak terganggu.",
+    "B": "Menuruti permintaan itu sambil mempercepat layanan pemohon lain agar tidak ada yang dirugikan.",
+    "C": "Meminta atasan menunjuk petugas lain karena Anda tidak ingin terlibat dalam urusan tersebut.",
+    "D": "Menuruti permintaan tersebut karena atasan bertanggung jawab atas kelancaran unit layanan.",
+    "E": "Menjelaskan dengan hormat bahwa urutan mengikuti standar, lalu membantu kenalannya sesuai giliran."
+   },
+   "nilai": {"A": 4, "B": 2, "C": 3, "D": 1, "E": 5},
+   "alasan": {
+    "A": "Nilai 4. Antrean terjaga, tetapi perlakuan istimewa masih diberikan di luar jam layanan.",
+    "B": "Nilai 2. Urutan tetap dilanggar walau dampaknya diupayakan kecil.",
+    "C": "Nilai 3. Anda tidak ikut, tetapi pelanggaran dibiarkan berpindah ke orang lain.",
+    "D": "Nilai 1. Perintah tidak wajar diikuti dan persamaan perlakuan diabaikan.",
+    "E": "Nilai 5. Adil, santun, dan kenalan tetap terlayani sesuai standar."
+   },
+   "sumber": "UU 25/2009 Pasal 4 dan 34"},
+  {"id": "21-09", "tes": "TKP", "modul": "21", "kompetensi": "pelayanan publik", "tingkat": "aplikasi",
+   "soal": "Sistem pendaftaran daring di kantor Anda mati saat ruang tunggu penuh. Perbaikan diperkirakan beberapa jam. Tindakan Anda ...",
+   "opsi": {
+    "A": "Mengumumkan gangguan dan meminta warga menunggu sampai sistem dapat digunakan kembali.",
+    "B": "Mengumumkan gangguan, menerima berkas menurut prosedur cadangan yang disetujui, dan memberi tanda terima.",
+    "C": "Menyarankan warga pulang dan memantau pengumuman di media resmi kantor untuk kunjungan berikutnya.",
+    "D": "Mengumumkan gangguan, mencatat nama dan keperluan warga, lalu menjanjikan kabar setelah sistem pulih.",
+    "E": "Menunggu pemberitahuan resmi dari bagian teknis sebelum menyampaikan apa pun kepada warga."
+   },
+   "nilai": {"A": 3, "B": 5, "C": 2, "D": 4, "E": 1},
+   "alasan": {
+    "A": "Nilai 3. Warga diberi tahu, tetapi tidak ada alternatif pelayanan.",
+    "B": "Nilai 5. Cekatan, tetap sesuai prosedur, dan urusan warga bergerak dengan bukti.",
+    "C": "Nilai 2. Beban sepenuhnya dipindahkan kepada warga.",
+    "D": "Nilai 4. Informatif dan ada tindak lanjut, tetapi berkas belum diproses.",
+    "E": "Nilai 1. Warga dibiarkan tanpa informasi."
+   },
+   "sumber": "Kisi-kisi Kepmen PANRB 674/2026; UU 25/2009 Pasal 34"},
+  {"id": "21-10", "tes": "TKP", "modul": "21", "kompetensi": "pelayanan publik", "tingkat": "aplikasi",
+   "soal": "Anda melihat banyak pemohon bolak-balik karena salah memahami persyaratan yang tertulis di papan informasi. Tindakan Anda ...",
+   "opsi": {
+    "A": "Menjelaskan persyaratan itu dengan sabar kepada setiap pemohon yang datang ke loket Anda.",
+    "B": "Membuat catatan kecil berisi penjelasan persyaratan dan menempelkannya sendiri di loket Anda.",
+    "C": "Menyampaikan hal itu kepada rekan sambil berharap bagian informasi segera menyadarinya.",
+    "D": "Mendata bagian yang sering disalahpahami dan mengusulkan perbaikan rumusannya kepada atasan.",
+    "E": "Meminta pemohon membaca papan informasi dengan lebih teliti sebelum mengambil nomor antrean."
+   },
+   "nilai": {"A": 4, "B": 3, "C": 2, "D": 5, "E": 1},
+   "alasan": {
+    "A": "Nilai 4. Melayani dengan baik, tetapi sumber salah paham tetap ada.",
+    "B": "Nilai 3. Ada inisiatif, namun terbatas di satu loket dan belum disahkan.",
+    "C": "Nilai 2. Masalah disadari tetapi tidak disalurkan ke pihak yang berwenang.",
+    "D": "Nilai 5. Perbaikan berkesinambungan, berbasis data, dan lewat jalur berwenang.",
+    "E": "Nilai 1. Kesalahan dibebankan kepada pemohon."
+   },
+   "sumber": "Kisi-kisi Kepmen PANRB 674/2026 (perbaikan berkesinambungan)"},
+  {"id": "21-11", "tes": "TKP", "modul": "21", "kompetensi": "pelayanan publik", "tingkat": "aplikasi",
+   "soal": "Seorang warga meminta data pribadi pemohon lain dengan alasan masih kerabat dan ingin membantu mengurusnya. Tindakan Anda ...",
+   "opsi": {
+    "A": "Menolak dengan santun, menjelaskan alasan kerahasiaan, dan memberi tahu cara pengurusan yang sah.",
+    "B": "Menolak permintaan itu dan menyampaikan bahwa data tersebut tidak boleh diberikan kepada siapa pun.",
+    "C": "Memberikan sebagian data umum saja setelah ia menunjukkan kartu identitas yang dimilikinya.",
+    "D": "Menyarankan agar ia menanyakan langsung kepada atasan Anda yang berwenang memutuskan hal itu.",
+    "E": "Menolak dengan santun dan memintanya datang bersama pemohon yang bersangkutan pada lain waktu."
+   },
+   "nilai": {"A": 5, "B": 3, "C": 1, "D": 2, "E": 4},
+   "alasan": {
+    "A": "Nilai 5. Menjaga rahasia, tetap ramah, dan memberi jalan sah.",
+    "B": "Nilai 3. Rahasia terjaga, tetapi tidak ada bantuan arah dan kurang ramah.",
+    "C": "Nilai 1. Data pihak lain dibuka tanpa dasar yang sah.",
+    "D": "Nilai 2. Penolakan yang jelas dapat diberikan sendiri, tetapi dialihkan.",
+    "E": "Nilai 4. Santun dan ada satu jalan, tetapi alasan dan pilihan lain tidak dijelaskan."
+   },
+   "sumber": "UU 25/2009 Pasal 34"},
+  {"id": "21-12", "tes": "TKP", "modul": "21", "kompetensi": "pelayanan publik", "tingkat": "aplikasi",
+   "soal": "Jam istirahat Anda tiba, tetapi seorang warga di loket Anda urusannya hampir selesai dan tidak ada petugas pengganti. Tindakan Anda ...",
+   "opsi": {
+    "A": "Menyerahkan berkasnya kepada petugas sesudah istirahat dengan catatan tentang tahap yang tersisa.",
+    "B": "Meminta warga menunggu di ruang tunggu sampai jam istirahat Anda berakhir nanti.",
+    "C": "Menuntaskan urusannya lebih dulu, lalu beristirahat dan mengusulkan pengaturan jadwal pengganti.",
+    "D": "Menuntaskan urusan warga tersebut lebih dulu, baru kemudian mengambil waktu istirahat Anda seperti biasa.",
+    "E": "Menutup loket tepat waktu sesuai jadwal dan memintanya kembali setelah istirahat selesai."
+   },
+   "nilai": {"A": 3, "B": 2, "C": 5, "D": 4, "E": 1},
+   "alasan": {
+    "A": "Nilai 3. Ada serah terima, tetapi urusan yang hampir selesai jadi tertunda.",
+    "B": "Nilai 2. Warga menunggu lama tanpa kebutuhan yang mendesak bagi layanan.",
+    "C": "Nilai 5. Tuntas untuk warga dan mencegah masalah serupa.",
+    "D": "Nilai 4. Tuntas dan tanpa pamrih, tetapi celah jadwal tidak diperbaiki.",
+    "E": "Nilai 1. Jadwal didahulukan atas urusan yang tinggal sedikit."
+   },
+   "sumber": "Kisi-kisi Kepmen PANRB 674/2026"},
+  {"id": "21-13", "tes": "TKP", "modul": "21", "kompetensi": "pelayanan publik", "tingkat": "hots",
+   "soal": "Unit Anda menerima banyak keluhan bahwa waktu penyelesaian layanan sering melebihi standar. Anda bertugas di salah satu tahap prosesnya. Tindakan Anda ...",
+   "opsi": {
+    "A": "Mempercepat tahap yang Anda kerjakan semaksimal mungkin agar tidak menjadi penyebab keterlambatan.",
+    "B": "Menunggu hasil evaluasi kinerja tahunan karena alur layanan ditetapkan oleh pimpinan.",
+    "C": "Meminta petugas loket menyampaikan perkiraan waktu yang lebih panjang kepada setiap pemohon.",
+    "D": "Mempercepat tahap Anda dan menyampaikan keluhan tersebut kepada atasan dalam rapat unit.",
+    "E": "Menelusuri tahap yang tersendat bersama rekan, lalu mengusulkan perbaikan alur disertai data."
+   },
+   "nilai": {"A": 3, "B": 1, "C": 2, "D": 4, "E": 5},
+   "alasan": {
+    "A": "Nilai 3. Tanggung jawab sendiri dibenahi, tetapi akar di alur belum dicari.",
+    "B": "Nilai 1. Pasif sehingga keluhan terus berulang.",
+    "C": "Nilai 2. Keluhan diredam dengan menurunkan janji, padahal standar sudah ditetapkan.",
+    "D": "Nilai 4. Masalah disampaikan, tetapi belum disertai analisis dan usulan.",
+    "E": "Nilai 5. Mencari akar, kolaboratif, dan mengusulkan perbaikan berkelanjutan."
+   },
+   "sumber": "Kisi-kisi Kepmen PANRB 674/2026; UU 25/2009 Pasal 4 dan 21"},
+  {"id": "21-14", "tes": "TKP", "modul": "21", "kompetensi": "pelayanan publik", "tingkat": "hots",
+   "soal": "Seorang warga tidak mampu membaca dan tidak dapat mengisi formulir. Antrean sedang panjang. Tindakan Anda ...",
+   "opsi": {
+    "A": "Memintanya mencari anggota keluarga untuk membantu mengisi formulir lalu kembali ke loket.",
+    "B": "Meminta petugas lain mendampinginya mengisi, membacakan isian, dan mengusulkan bantuan tetap bagi kasus serupa.",
+    "C": "Mengisikan formulirnya di loket sambil membiarkan pemohon lain menunggu sampai selesai.",
+    "D": "Meminta petugas lain mendampinginya mengisi formulir serta membacakan isian sebelum ditandatangani.",
+    "E": "Meminta pemohon lain di antrean yang bersedia untuk membantunya mengisi formulir tersebut."
+   },
+   "nilai": {"A": 1, "B": 5, "C": 3, "D": 4, "E": 2},
+   "alasan": {
+    "A": "Nilai 1. Warga dipulangkan tanpa bantuan.",
+    "B": "Nilai 5. Kelompok rentan dibantu, antrean jalan, dan ada perbaikan ke depan.",
+    "C": "Nilai 3. Warga terbantu, tetapi pemohon lain menanggung keterlambatan.",
+    "D": "Nilai 4. Tepat dan cermat, tetapi belum mengusulkan perbaikan.",
+    "E": "Nilai 2. Data pribadi dan tanggung jawab layanan dialihkan kepada orang lain."
+   },
+   "sumber": "UU 25/2009 Pasal 4 dan 34"},
+  {"id": "21-15", "tes": "TKP", "modul": "21", "kompetensi": "pelayanan publik", "tingkat": "hots",
+   "soal": "Seorang rekan loket meminta uang tambahan kepada pemohon agar berkasnya cepat selesai. Anda menyaksikannya. Tindakan Anda ...",
+   "opsi": {
+    "A": "Menegur rekan itu secara pribadi setelah pemohon pergi dan memintanya tidak mengulang.",
+    "B": "Mengingatkan rekan itu saat itu juga bahwa layanan hanya memungut biaya resmi.",
+    "C": "Tetap fokus melayani pemohon di loket Anda dengan jujur sebagai contoh bagi rekan.",
+    "D": "Meluruskan biaya resmi kepada pemohon, mengingatkan rekan, lalu melaporkannya kepada atasan.",
+    "E": "Membicarakannya dengan beberapa rekan lain untuk memastikan apakah hal itu sering terjadi."
+   },
+   "nilai": {"A": 3, "B": 4, "C": 1, "D": 5, "E": 2},
+   "alasan": {
+    "A": "Nilai 3. Ada teguran, tetapi pemohon tetap dirugikan dan atasan tidak tahu.",
+    "B": "Nilai 4. Pemohon terlindungi saat itu, tetapi tidak ditindaklanjuti.",
+    "C": "Nilai 1. Penyimpangan di depan mata dibiarkan.",
+    "D": "Nilai 5. Melindungi pemohon, menghentikan pelanggaran, dan memakai jalur berwenang.",
+    "E": "Nilai 2. Hanya menjadi pembicaraan tanpa tindakan."
+   },
+   "sumber": "Kisi-kisi Kepmen PANRB 674/2026; UU 25/2009 Pasal 34 dan 35"},
+  {"id": "21-16", "tes": "TKP", "modul": "21", "kompetensi": "pelayanan publik", "tingkat": "hots",
+   "soal": "Sekelompok warga menyampaikan bahwa jam layanan kantor bentrok dengan jam kerja mereka sehingga sulit mengurus dokumen. Anda petugas layanan. Tindakan Anda ...",
+   "opsi": {
+    "A": "Mencatat aspirasi, menghimpun data pemohon terdampak, dan mengusulkan opsi jam atau kanal layanan.",
+    "B": "Menjelaskan bahwa jam layanan sudah ditetapkan dan mempersilakan mereka mengatur waktu.",
+    "C": "Menawarkan bantuan pribadi menerima berkas mereka di rumah Anda pada malam hari.",
+    "D": "Mencatat keluhan tersebut dan meneruskannya kepada atasan melalui laporan harian unit.",
+    "E": "Menyarankan mereka mengisi kotak saran agar usulan itu dapat dibaca oleh pimpinan."
+   },
+   "nilai": {"A": 5, "B": 2, "C": 1, "D": 4, "E": 3},
+   "alasan": {
+    "A": "Nilai 5. Partisipatif, berbasis data, dan mengarah pada perbaikan layanan.",
+    "B": "Nilai 2. Aspirasi ditutup dengan jawaban normatif.",
+    "C": "Nilai 1. Berkas diterima di luar kedinasan sehingga menyimpang dari prosedur.",
+    "D": "Nilai 4. Diteruskan ke yang berwenang, tetapi tanpa data dan usulan.",
+    "E": "Nilai 3. Saluran tersedia, tetapi tindak lanjut bergantung pada warga."
+   },
+   "sumber": "UU 25/2009 Pasal 4, 20, dan 34"},
+  {"id": "21-17", "tes": "TKP", "modul": "21", "kompetensi": "pelayanan publik", "tingkat": "hots",
+   "soal": "Anda menemukan bahwa informasi biaya di situs kantor berbeda dengan tarif resmi yang berlaku. Situs itu dikelola bagian lain. Tindakan Anda ...",
+   "opsi": {
+    "A": "Menjelaskan tarif yang benar kepada setiap pemohon yang bertanya di loket Anda.",
+    "B": "Menghubungi pengelola situs untuk memberi tahu adanya perbedaan informasi tersebut.",
+    "C": "Menghubungi pengelola dengan bukti, memastikan diperbaiki, dan sementara memberi penjelasan di loket.",
+    "D": "Menyampaikannya dalam rapat bulanan agar pimpinan dapat menentukan bagian yang bertanggung jawab.",
+    "E": "Membiarkannya karena pengelolaan situs bukan wewenang atau uraian tugas Anda."
+   },
+   "nilai": {"A": 3, "B": 4, "C": 5, "D": 2, "E": 1},
+   "alasan": {
+    "A": "Nilai 3. Pemohon di loket terlindungi, tetapi informasi salah tetap tayang.",
+    "B": "Nilai 4. Tepat sasaran, tetapi perbaikan belum dipastikan.",
+    "C": "Nilai 5. Akurat, cekatan, dikawal sampai beres, tanpa melampaui wewenang.",
+    "D": "Nilai 2. Terlalu lambat untuk informasi yang dapat menyesatkan.",
+    "E": "Nilai 1. Informasi menyesatkan dibiarkan."
+   },
+   "sumber": "UU 25/2009 Pasal 4 dan 34"},
+  {"id": "21-18", "tes": "TKP", "modul": "21", "kompetensi": "pelayanan publik", "tingkat": "hots",
+   "soal": "Sebuah komunitas menawarkan bantuan relawan untuk mendampingi pemohon difabel di kantor Anda. Anda yang pertama menerima tawaran itu. Tindakan Anda ...",
+   "opsi": {
+    "A": "Langsung menerima relawan itu karena pemohon difabel sangat membutuhkan pendampingan segera.",
+    "B": "Menyampaikan terima kasih dan menjelaskan bahwa layanan sudah ditangani oleh petugas kantor.",
+    "C": "Meminta mereka mengirim surat resmi kepada pimpinan dan menunggu jawaban dari kantor.",
+    "D": "Menerima relawan secara percobaan pada hari sibuk sambil menyampaikan hal itu kepada atasan.",
+    "E": "Menyambut, menggali bentuk bantuannya, lalu mengajukannya kepada pimpinan untuk disetujui resmi."
+   },
+   "nilai": {"A": 2, "B": 1, "C": 3, "D": 4, "E": 5},
+   "alasan": {
+    "A": "Nilai 2. Kebutuhan diperhatikan, tetapi kerja sama dibuat tanpa persetujuan penyelenggara.",
+    "B": "Nilai 1. Peluang meningkatkan layanan ditutup.",
+    "C": "Nilai 3. Sesuai jalur, tetapi tidak proaktif mengawal.",
+    "D": "Nilai 4. Cekatan dan atasan diberi tahu, namun pelaksanaan mendahului persetujuan.",
+    "E": "Nilai 5. Partisipatif, proaktif, dan tetap dalam wewenang."
+   },
+   "sumber": "UU 25/2009 Pasal 4 dan 17"},
+  {"id": "21-19", "tes": "TKP", "modul": "21", "kompetensi": "pelayanan publik", "tingkat": "hots",
+   "soal": "Berkas seorang pemohon ternyata terselip karena kelalaian Anda, padahal besok ia sangat memerlukannya. Tindakan Anda ...",
+   "opsi": {
+    "A": "Memprosesnya diam-diam dengan cepat sehingga pemohon tidak perlu mengetahui kejadian itu.",
+    "B": "Mengakui kelalaian, memproses segera sesuai prosedur, mengabari pemohon, dan membenahi pencatatan.",
+    "C": "Memberi tahu pemohon bahwa berkasnya masih diproses dan akan diupayakan selesai besok.",
+    "D": "Melaporkan kelalaian kepada atasan dan menunggu arahan mengenai cara menyelesaikan berkas tersebut.",
+    "E": "Menghubungi pemohon untuk meminta maaf dan memprosesnya segera sesuai prosedur yang berlaku."
+   },
+   "nilai": {"A": 2, "B": 5, "C": 1, "D": 3, "E": 4},
+   "alasan": {
+    "A": "Nilai 2. Urusan mungkin selesai, tetapi tidak terbuka dan tidak akuntabel.",
+    "B": "Nilai 5. Jujur, cekatan, dan mencegah terulang.",
+    "C": "Nilai 1. Informasi yang diberikan menyesatkan tentang keadaan berkas.",
+    "D": "Nilai 3. Akuntabel, tetapi penanganan tertunda dan pemohon belum dikabari.",
+    "E": "Nilai 4. Terbuka dan cekatan, tetapi sistem pencatatan belum dibenahi."
+   },
+   "sumber": "Kisi-kisi Kepmen PANRB 674/2026; UU 25/2009 Pasal 34"},
+  {"id": "21-20", "tes": "TKP", "modul": "21", "kompetensi": "pelayanan publik", "tingkat": "hots",
+   "soal": "Anda diminta menyusun cara baru untuk menilai kepuasan layanan karena formulir lama jarang diisi. Tindakan Anda ...",
+   "opsi": {
+    "A": "Menyederhanakan formulir lama agar lebih singkat dan lebih cepat diisi oleh pemohon.",
+    "B": "Meminta petugas mengingatkan setiap pemohon untuk mengisi formulir sebelum meninggalkan loket.",
+    "C": "Meniru cara penilaian kantor lain yang tampak ramai diisi, lalu langsung menerapkannya.",
+    "D": "Bertanya kepada pemohon dan petugas tentang hambatannya, menguji cara baru, lalu menindaklanjuti hasil.",
+    "E": "Menyederhanakan formulir setelah meminta pendapat petugas loket tentang bagian yang sulit."
+   },
+   "nilai": {"A": 3, "B": 2, "C": 1, "D": 5, "E": 4},
+   "alasan": {
+    "A": "Nilai 3. Ada perbaikan, tetapi berdasarkan dugaan sendiri.",
+    "B": "Nilai 2. Menambah desakan tanpa memperbaiki cara penilaian.",
+    "C": "Nilai 1. Diterapkan tanpa memahami kebutuhan pengguna sendiri.",
+    "D": "Nilai 5. Partisipatif, diuji, dan menjadi perbaikan berkesinambungan.",
+    "E": "Nilai 4. Berbasis masukan, tetapi pemohon sebagai pengguna belum didengar."
+   },
+   "sumber": "Kisi-kisi Kepmen PANRB 674/2026; UU 25/2009 Pasal 4"}
+ ]
+}

@@ -1,0 +1,280 @@
+{
+ "modul": "10",
+ "judul": "Bahasa Indonesia",
+ "kompetensi": "Bahasa Indonesia",
+ "status": "terverifikasi",
+ "tujuan": [
+  "Menentukan ide pokok dan kalimat topik dalam bacaan.",
+  "Menarik simpulan yang didukung bacaan dan mengenali hubungan antarkalimat.",
+  "Mengevaluasi keefektifan kalimat serta kesatuan dan kepaduan paragraf.",
+  "Menerapkan ejaan, tanda baca, dan bentuk baku yang sering muncul.",
+  "Membedakan bahasa Indonesia sebagai bahasa persatuan dan bahasa resmi negara."
+ ],
+ "peta": [
+  "Paragraf, ide pokok, dan simpulan",
+  "Hubungan antarkalimat dan antarparagraf",
+  "Kalimat efektif",
+  "Ejaan, tanda baca, dan kata baku",
+  "Kedudukan dan fungsi bahasa Indonesia",
+  "Fakta dan opini"
+ ],
+ "bagian": [
+  {"judul": "Cakupan menurut kisi-kisi", "label": "Resmi", "paragraf": ["Menurut Kepmen PANRB 674/2026, materi Bahasa Indonesia pada TWK bertujuan \"untuk menilai pengetahuan tentang bahasa (kebahasaan) dan kemampuan menggunakan bahasa (berbahasa) Indonesia sebagai bahasa nasional dan bahasa negara, dengan baik dan/atau benar untuk memahami, menggunakan, mengevaluasi, dan merefleksi informasi dalam berbagai bidang kehidupan bermasyarakat, berbangsa, dan bernegara.\""], "rujukan": [26]},
+  {
+   "judul": "Ide pokok dan kalimat topik",
+   "label": "Resmi",
+   "paragraf": [
+    "Ide pokok, gagasan pokok, dan gagasan utama berarti sama. Gagasan itu dikemas dalam kalimat topik atau kalimat utama. Kalimat lain dalam paragraf mengembangkannya, baik secara langsung (menjelaskan kalimat topik) maupun tidak langsung."
+   ],
+   "tabel": {
+    "kolom": ["Pola paragraf", "Letak ide pokok"],
+    "baris": [
+     ["Deduktif", "Di awal paragraf."],
+     ["Induktif", "Kalimat topik di akhir; bergerak dari peristiwa khusus ke simpulan."],
+     ["Campuran", "Di awal dan di akhir; gagasan utamanya tetap satu."],
+     ["Ineratif", "Di tengah paragraf."],
+     ["Menyebar", "Tersebar di dalam paragraf."]
+    ]
+   },
+   "rujukan": [1]
+  },
+  {
+   "judul": "Syarat paragraf yang baik",
+   "label": "Resmi",
+   "paragraf": [
+    "Paragraf yang baik memenuhi kesatuan, kepaduan, kelengkapan atau ketuntasan, keruntutan, dan konsistensi sudut pandang."
+   ],
+   "butir": [
+    "Kesatuan: satu paragraf memuat satu gagasan utama.",
+    "Kalimat yang menyimpang dari gagasan utama dikeluarkan.",
+    "Dua gagasan utama dipisahkan ke dalam paragraf yang berbeda.",
+    "Kepaduan: antarkalimat berhubungan secara serasi."
+   ],
+   "rujukan": [1]
+  },
+  {
+   "judul": "Simpulan dan penandanya",
+   "label": "Resmi",
+   "butir": [
+    "Penanda kalimat simpulan: jadi, akhirnya, akibatnya, oleh karena itu, maka dari itu, berdasarkan uraian di atas, dengan demikian.",
+    "Penanda itu diletakkan di awal kalimat, diawali huruf kapital, dan diikuti koma."
+   ],
+   "rujukan": [1]
+  },
+  {
+   "judul": "Hubungan antarkalimat: konjungsi",
+   "label": "Resmi",
+   "paragraf": [
+    "Konjungsi intrakalimat menghubungkan klausa dalam satu kalimat. Konjungsi antarkalimat menghubungkan kalimat dengan kalimat."
+   ],
+   "tabel": {
+    "kolom": ["Hubungan", "Konjungsi antarkalimat"],
+    "baris": [
+     ["Pertentangan", "namun; walaupun demikian; meskipun begitu; sekalipun demikian; biarpun begitu"],
+     ["Kelanjutan", "kemudian; sesudah itu; setelah itu; selanjutnya; berikutnya"],
+     ["Tambahan", "selain itu; lebih lagi; tambahan pula; lagi pula"],
+     ["Kebalikan", "sebaliknya"],
+     ["Keadaan sebenarnya", "sesungguhnya; bahwasanya"]
+    ]
+   },
+   "rujukan": [1]
+  },
+  {
+   "judul": "Hubungan antarparagraf",
+   "label": "Resmi",
+   "butir": [
+    "Paragraf pembuka mengantar pembaca.",
+    "Paragraf isi memuat inti pembahasan.",
+    "Paragraf penutup memuat simpulan pokok pikiran paragraf isi.",
+    "Paragraf peralihan adalah paragraf pendek yang menghubungkan dua paragraf utama sehingga pembaca mudah beralih gagasan."
+   ],
+   "rujukan": [1]
+  },
+  {
+   "judul": "Ciri kalimat efektif",
+   "label": "Resmi",
+   "paragraf": [
+    "Kalimat efektif mengungkapkan gagasan sesuai dengan maksud penulis atau pembicara sehingga dipahami sama oleh pembaca atau pendengar. Kalimat efektif tidak harus pendek."
+   ],
+   "tabel": {
+    "kolom": ["Ciri", "Arti"],
+    "baris": [
+     ["Kelugasan", "Memuat yang pokok saja dan sederhana."],
+     ["Ketepatan", "Tidak menimbulkan banyak tafsir."],
+     ["Kejelasan", "Struktur jelas dan unsurnya lengkap."],
+     ["Kehematan", "Menghindari bentuk yang bersinonim atau berlebihan."],
+     ["Kesejajaran", "Imbuhan dan strukturnya paralel."]
+    ]
+   },
+   "butir": [
+    "Contoh tidak hemat: \"beberapa temuan-temuan\".",
+    "Contoh tidak sejajar: \"Buku itu dibuat oleh Badan Bahasa dan Gramedia yang menerbitkannya.\"",
+    "Konjungsi pertentangan tidak dipakai ganda dalam satu kalimat, misalnya walaupun ..., tetapi ....",
+    "Kata \"walaupun\" dan \"meskipun\" bersifat subordinatif; kata \"tetapi\" bersifat koordinatif; kata \"namun\" dipakai antarkalimat."
+   ],
+   "rujukan": [2]
+  },
+  {
+   "judul": "Contoh perbaikan kalimat",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Contoh berikut disusun untuk latihan."
+   ],
+   "tabel": {
+    "kolom": ["Kurang efektif", "Perbaikan"],
+    "baris": [
+     ["Meskipun hujan, tetapi ia berangkat.", "Meskipun hujan, ia berangkat."],
+     ["Beberapa usulan-usulan sudah dicatat.", "Beberapa usulan sudah dicatat."],
+     ["Tugasnya mencatat tamu dan pembagian kursi.", "Tugasnya mencatat tamu dan membagi kursi."]
+    ]
+   },
+   "rujukan": [2]
+  },
+  {
+   "judul": "Huruf kapital dan huruf miring",
+   "label": "Resmi",
+   "paragraf": [
+    "Kaidah berikut mengikuti EYD edisi V, yang ditetapkan pada 16 Agustus 2022 dan berlaku bagi instansi pemerintah, swasta, dan masyarakat."
+   ],
+   "butir": [
+    "Kapital: awal kalimat; nama orang; agama, kitab suci, Tuhan dan kata gantinya; nama tahun, bulan, hari, dan hari besar atau hari raya; nama peristiwa sejarah; nama geografi; nama bangsa, suku, dan bahasa.",
+    "Kapital: jabatan atau pangkat yang diikuti nama atau pengganti nama, instansi, atau tempat, misalnya Gubernur Papua Barat.",
+    "Kapital: setiap kata pada nama negara, lembaga, dokumen, dan judul, kecuali kata tugas; kata kekerabatan sebagai sapaan atau pengacuan (Kapan Bapak berangkat?; Bu, saya sudah melaporkan hal ini kepada Bapak.); kata Anda.",
+    "Nonkapital: peristiwa yang bukan nama (proklamasi kemerdekaan); unsur geografi tanpa nama diri (mandi di sungai); nama jenis (jeruk bali); kekerabatan berpemilik (bapak dan ibu kita).",
+    "Miring: judul buku, film, album, acara televisi, siniar, lakon, nama media massa; penegasan huruf atau kata; ungkapan daerah atau asing.",
+    "Nama diri berbahasa asing atau daerah, seperti nama orang, lembaga, organisasi, atau merek, tidak dimiringkan."
+   ],
+   "rujukan": [3, 4, 5]
+  },
+  {
+   "judul": "Penulisan kata",
+   "label": "Resmi",
+   "tabel": {
+    "kolom": ["Unsur", "Cara menulis", "Contoh"],
+    "baris": [
+     ["Kata depan di, ke, dari", "Terpisah", "di mana, ke kantor, ke luar kota"],
+     ["Imbuhan", "Serangkai", "dijual, berjalan, terbatas"],
+     ["Bentuk terikat", "Serangkai; bertanda hubung sebelum huruf kapital atau kata berhuruf miring", "antarkota, pascasarjana, non-Indonesia"],
+     ["Maha + kata yang mengacu pada sifat Tuhan", "Terpisah", "Yang Maha Esa, Maha Pengasih"],
+     ["Gabungan kata", "Terpisah; serangkai jika mendapat awalan dan akhiran sekaligus", "orang tua, bertepuk tangan, pertanggungjawaban"],
+     ["Gabungan kata yang sudah padu", "Serangkai", "olahraga, apalagi, daripada, padahal"],
+     ["Bentuk ulang", "Bertanda hubung; pada gabungan kata, unsur pertama yang diulang", "surat-surat kabar"],
+     ["Partikel -lah, -kah, -tah", "Serangkai", "-"],
+     ["Partikel pun", "Terpisah, kecuali sebagai bagian kata penghubung", "apa pun, sekali pun; meskipun, walaupun, adapun"],
+     ["Per berarti tiap, demi, atau mulai", "Terpisah", "-"],
+     ["ku-, kau-, -ku, -mu, -nya", "Serangkai; kau yang bukan bentuk terikat ditulis terpisah", "kujual, bukumu, kau masih muda"]
+    ]
+   },
+   "rujukan": [6, 7, 8, 9]
+  },
+  {
+   "judul": "Tanda baca",
+   "label": "Resmi",
+   "butir": [
+    "Koma dipakai antarunsur perincian dan sebelum tetapi, melainkan, dan sedangkan dalam kalimat majemuk pertentangan.",
+    "Koma dipakai setelah anak kalimat yang mendahului induk kalimat, tetapi tidak dipakai jika induk kalimat mendahului anak kalimat.",
+    "Koma dipakai setelah penghubung antarkalimat, mengapit keterangan tambahan atau aposisi, dan di antara nama dan gelar.",
+    "Titik memisahkan ribuan yang menyatakan jumlah (13.000 pulau), tidak untuk tahun (1998), tidak di akhir judul, dan memisahkan jam, menit, detik (pukul 01.35.20).",
+    "Titik dua dipakai setelah pernyataan lengkap yang diikuti perincian, tetapi tidak jika perincian merupakan bagian kalimat (Kita memerlukan kursi, meja, dan lemari.).",
+    "Titik koma menggantikan penghubung antarklausa setara dan memisahkan perincian yang sudah berkoma.",
+    "Tanda hubung: se-Indonesia, ke-2, di-slepet. Tanda itu tidak dipakai jika angka menyatakan jumlah huruf (P4TK).",
+    "Tanda pisah mengapit keterangan dan dapat berarti sampai dengan (2019—2022)."
+   ],
+   "rujukan": [10, 11, 12, 13, 14, 15]
+  },
+  {
+   "judul": "Kata baku",
+   "label": "Resmi",
+   "tabel": {
+    "kolom": ["Baku", "Tidak baku"],
+    "baris": [
+     ["apotek", "apotik"],
+     ["analisis", "analisa"],
+     ["praktik", "praktek"],
+     ["risiko", "resiko"],
+     ["nasihat", "nasehat"],
+     ["izin", "ijin, idzin"]
+    ]
+   },
+   "rujukan": [16, 17, 18, 19, 20, 21]
+  },
+  {
+   "judul": "Kedudukan dan fungsi bahasa Indonesia",
+   "label": "Resmi",
+   "paragraf": [
+    "Pasal 36 UUD 1945 menyatakan: Bahasa Negara ialah Bahasa Indonesia. Menurut Pasal 25 ayat (1) UU 24/2009, bahasa resmi negara itu bersumber dari bahasa yang diikrarkan dalam Sumpah Pemuda 28 Oktober 1928 sebagai bahasa persatuan."
+   ],
+   "tabel": {
+    "kolom": ["Sebagai", "Fungsi"],
+    "baris": [
+     ["Bahasa persatuan (Pasal 25 ayat (2))", "Jati diri bangsa, kebanggaan nasional, pemersatu suku bangsa, komunikasi antardaerah dan antarbudaya daerah."],
+     ["Bahasa resmi negara (Pasal 25 ayat (3))", "Bahasa resmi kenegaraan, pengantar pendidikan, komunikasi tingkat nasional, pengembangan kebudayaan nasional, transaksi dan dokumentasi niaga, pengembangan iptek dan seni, bahasa media massa."]
+    ]
+   },
+   "rujukan": [22, 23]
+  },
+  {
+   "judul": "Kewajiban penggunaan bahasa Indonesia",
+   "label": "Resmi",
+   "butir": [
+    "Wajib digunakan dalam peraturan perundang-undangan, dokumen resmi negara, pidato resmi Presiden, Wakil Presiden, dan pejabat negara di dalam atau luar negeri, pengantar pendidikan nasional, pelayanan administrasi publik, serta nota kesepahaman atau perjanjian (Pasal 26–31).",
+    "Juga diatur untuk forum nasional atau internasional di Indonesia, komunikasi resmi di lingkungan kerja, laporan, karya ilmiah, nama geografi, bangunan, jalan, merek, dan lembaga, informasi produk, rambu dan fasilitas umum, serta media massa (Pasal 32–39).",
+    "Nama boleh berbahasa daerah atau asing jika bernilai sejarah, budaya, adat, atau keagamaan (Pasal 36 ayat (4)).",
+    "Dalam forum internasional di luar negeri, bahasa Indonesia dapat digunakan (Pasal 32 ayat (2)).",
+    "Pemerintah meningkatkan fungsi bahasa Indonesia menjadi bahasa internasional secara bertahap, sistematis, dan berkelanjutan (Pasal 44)."
+   ],
+   "rujukan": [23]
+  },
+  {
+   "judul": "Fakta dan opini",
+   "label": "Pendalaman",
+   "paragraf": [
+    "BELUM TERVERIFIKASI: fakta disebut sebagai kenyataan yang dapat dibuktikan, sedangkan opini sebagai pendapat yang subjektif, sering ditandai kata mungkin, sepertinya, bisa jadi, seharusnya, atau sebaiknya. Teks modul rujukannya belum dibaca."
+   ],
+   "rujukan": [24, 25]
+  }
+ ],
+ "jebakan": [
+  "Pada \"di rumah\", di adalah kata depan sehingga ditulis terpisah; pada \"dirumahkan\", di- adalah imbuhan sehingga ditulis serangkai.",
+  "Bentuk \"apa pun\" ditulis terpisah, sedangkan \"meskipun\" ditulis serangkai.",
+  "Bapak sebagai sapaan berhuruf kapital, sedangkan bapak saya tidak.",
+  "Meskipun ..., tetapi ... memakai penghubung ganda sehingga tidak efektif.",
+  "Bahasa persatuan terkait Sumpah Pemuda, sedangkan bahasa negara disebut dalam Pasal 36 UUD 1945.",
+  "Ide pokok tidak selalu berada di kalimat pertama."
+ ],
+ "ringkasan": [
+  "Cari kalimat topik: di awal (deduktif), di akhir (induktif), atau di keduanya (campuran).",
+  "Satu paragraf memuat satu gagasan utama dan kalimatnya saling berpaut.",
+  "Lima ciri kalimat efektif pada catatan ini: lugas, tepat, jelas, hemat, sejajar.",
+  "Pilih konjungsi sesuai hubungan: pertentangan, kelanjutan, tambahan, atau kebalikan.",
+  "Kata depan ditulis terpisah, imbuhan ditulis serangkai."
+ ],
+ "sumber": [
+  { "id": 1, "judul": "Badan Bahasa, Seri Penyuluhan: Paragraf (2019)", "url": "https://rumahpusbin.kemendikdasmen.go.id/buku/458_Buku_Seri_Penyuluhan_2019_Paragraf.pdf", "diakses": "2026-12-29" },
+  { "id": 2, "judul": "Badan Bahasa, Seri Penyuluhan Bahasa Indonesia: Kalimat", "url": "https://badanbahasa.kemendikdasmen.go.id/resource/doc/files/Seri_Penyuluhan_Bahasa_Indonesia_Kalimat2.pdf", "diakses": "2026-12-29" },
+  { "id": 3, "judul": "EYD V: Surat Keputusan", "url": "https://ejaan.kemendikdasmen.go.id/eyd/surat-keputusan/", "diakses": "2026-12-29" },
+  { "id": 4, "judul": "EYD V: Huruf Kapital", "url": "https://ejaan.kemendikdasmen.go.id/eyd/penggunaan-huruf/huruf-kapital/", "diakses": "2026-12-29" },
+  { "id": 5, "judul": "EYD V: Huruf Miring", "url": "https://ejaan.kemendikdasmen.go.id/eyd/penggunaan-huruf/huruf-miring/", "diakses": "2026-12-29" },
+  { "id": 6, "judul": "EYD V: Kata Depan", "url": "https://ejaan.kemendikdasmen.go.id/eyd/penulisan-kata/kata-depan/", "diakses": "2026-12-29" },
+  { "id": 7, "judul": "EYD V: Kata Turunan", "url": "https://ejaan.kemendikdasmen.go.id/eyd/penulisan-kata/kata-turunan/", "diakses": "2026-12-29" },
+  { "id": 8, "judul": "EYD V: Partikel", "url": "https://ejaan.kemendikdasmen.go.id/eyd/penulisan-kata/partikel/", "diakses": "2026-12-29" },
+  { "id": 9, "judul": "EYD V: Kata Ganti", "url": "https://ejaan.kemendikdasmen.go.id/eyd/penulisan-kata/kata-ganti/", "diakses": "2026-12-29" },
+  { "id": 10, "judul": "EYD V: Tanda Koma", "url": "https://ejaan.kemendikdasmen.go.id/eyd/penggunaan-tanda-baca/tanda-koma/", "diakses": "2026-12-29" },
+  { "id": 11, "judul": "EYD V: Tanda Titik", "url": "https://ejaan.kemendikdasmen.go.id/eyd/penggunaan-tanda-baca/tanda-titik/", "diakses": "2026-12-29" },
+  { "id": 12, "judul": "EYD V: Tanda Titik Dua", "url": "https://ejaan.kemendikdasmen.go.id/eyd/penggunaan-tanda-baca/tanda-titik-dua/", "diakses": "2026-12-29" },
+  { "id": 13, "judul": "EYD V: Tanda Titik Koma", "url": "https://ejaan.kemendikdasmen.go.id/eyd/penggunaan-tanda-baca/tanda-titik-koma/", "diakses": "2026-12-29" },
+  { "id": 14, "judul": "EYD V: Tanda Hubung", "url": "https://ejaan.kemendikdasmen.go.id/eyd/penggunaan-tanda-baca/tanda-hubung/", "diakses": "2026-12-29" },
+  { "id": 15, "judul": "EYD V: Tanda Pisah", "url": "https://ejaan.kemendikdasmen.go.id/eyd/penggunaan-tanda-baca/tanda-pisah/", "diakses": "2026-12-29" },
+  { "id": 16, "judul": "KBBI: apotek", "url": "https://kbbi.kemendikdasmen.go.id/entri/apotek", "diakses": "2026-12-29" },
+  { "id": 17, "judul": "KBBI: analisis", "url": "https://kbbi.kemendikdasmen.go.id/entri/analisis", "diakses": "2026-12-29" },
+  { "id": 18, "judul": "KBBI: praktik", "url": "https://kbbi.kemendikdasmen.go.id/entri/praktik", "diakses": "2026-12-29" },
+  { "id": 19, "judul": "KBBI: risiko", "url": "https://kbbi.kemendikdasmen.go.id/entri/risiko", "diakses": "2026-12-29" },
+  { "id": 20, "judul": "KBBI: nasihat", "url": "https://kbbi.kemendikdasmen.go.id/entri/nasihat", "diakses": "2026-12-29" },
+  { "id": 21, "judul": "KBBI: izin", "url": "https://kbbi.kemendikdasmen.go.id/entri/izin", "diakses": "2026-12-29" },
+  { "id": 22, "judul": "UUD 1945 (Satu Naskah)", "url": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf", "diakses": "2026-12-29" },
+  { "id": 23, "judul": "UU 24/2009 tentang Bendera, Bahasa, dan Lambang Negara, serta Lagu Kebangsaan", "url": "https://peraturan.go.id/files/UU%2024%20Tahun%202009.pdf", "diakses": "2026-12-29" },
+  { "id": 24, "judul": "Modul Bahasa Indonesia Kelas XII KD 3.10 (teks belum dibaca)", "url": "https://repositori.kemendikdasmen.go.id/19774/1/Kelas%20XII_Bahasa%20Indonesia_KD%203.10.pdf", "diakses": "2026-12-29" },
+  { "id": 25, "judul": "Modul Bahasa Indonesia XII KD 3.10 Final (teks belum dibaca)", "url": "https://repositori.kemendikdasmen.go.id/21934/1/XII_Bahasa-Indonesia_KD-3.10_Final.pdf", "diakses": "2026-12-29" },
+  {"id": 26, "judul": "Kepmen PANRB 674/2026 (salinan pihak ketiga, belum dicocokkan dengan JDIH PANRB)", "url": "https://media.pejuangpns.com/dokumen/formasi-cpns-2026/kepmenpanrb-674-2026-fd9ae6ee6a8f.pdf", "diakses": "2026-12-29"}
+ ]
+}

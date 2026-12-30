@@ -1,0 +1,498 @@
+{
+ "modul": "05",
+ "judul": "Lembaga Negara",
+ "kompetensi": "empat konsensus kebangsaan",
+ "status": "terverifikasi",
+ "tujuan": [
+  "Menyebut susunan dan wewenang MPR, Presiden, DPR, DPD, BPK, MA, MK, dan KY menurut UUD 1945.",
+  "Membedakan pertimbangan MA dan DPR atas hak prerogatif Presiden.",
+  "Mengurutkan alur pemberhentian Presiden atau Wakil Presiden beserta syarat kuorumnya.",
+  "Menentukan lembaga yang berwenang dalam studi kasus, termasuk dampak putusan Mahkamah Konstitusi."
+ ],
+ "peta": [
+  "MPR",
+  "Presiden dan Wakil Presiden",
+  "Pemberhentian Presiden atau Wakil Presiden",
+  "DPR, DPD, dan pembentukan undang-undang",
+  "Keuangan negara, BPK, dan bank sentral",
+  "Kekuasaan kehakiman: MA, MK, KY",
+  "Pemerintahan daerah",
+  "Pemilu dan penyelenggaranya",
+  "Hubungan antarlembaga"
+ ],
+ "bagian": [
+  {
+   "judul": "Majelis Permusyawaratan Rakyat",
+   "label": "Resmi",
+   "butir": [
+    "Terdiri atas anggota DPR dan anggota DPD yang dipilih lewat pemilu (Pasal 2 ayat (1)).",
+    "Bersidang sedikitnya sekali dalam lima tahun di ibu kota negara. Putusannya ditetapkan dengan suara terbanyak (Pasal 2 ayat (2) dan (3)).",
+    "Berwenang mengubah dan menetapkan UUD, melantik Presiden dan Wakil Presiden, serta memberhentikan Presiden dan/atau Wakil Presiden hanya menurut UUD (Pasal 3).",
+    "Jika jabatan Wakil Presiden lowong, MPR memilih Wakil Presiden paling lama dalam 60 hari dari dua calon yang diusulkan Presiden (Pasal 8 ayat (2)).",
+    "Jika Presiden dan Wakil Presiden sama-sama lowong, paling lambat 30 hari setelah itu MPR bersidang memilih Presiden dan Wakil Presiden dari dua pasangan calon yang diusulkan partai politik yang pasangan calonnya meraih suara terbanyak pertama dan kedua dalam pemilu sebelumnya, untuk sampai akhir masa jabatan (Pasal 8 ayat (3))."
+   ],
+   "tabel": {
+    "kolom": [
+     "Tahap perubahan UUD (Pasal 37)",
+     "Syarat"
+    ],
+    "baris": [
+     [
+      "Pengajuan usul",
+      "Paling sedikit 1/3 dari jumlah anggota MPR; diajukan tertulis, menunjukkan jelas bagian yang diubah beserta alasannya"
+     ],
+     [
+      "Kehadiran sidang",
+      "Paling sedikit 2/3 dari jumlah anggota MPR"
+     ],
+     [
+      "Persetujuan",
+      "Paling sedikit 50 persen ditambah satu dari seluruh anggota MPR"
+     ],
+     [
+      "Batas perubahan",
+      "Bentuk Negara Kesatuan Republik Indonesia tidak dapat diubah"
+     ]
+    ]
+   },
+   "rujukan": [
+    1
+   ]
+  },
+  {
+   "judul": "Catatan susunan pimpinan MPR",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Teks asli UU 17/2014 (Pasal 15) mengatur pimpinan MPR terdiri atas satu ketua dan empat wakil ketua. Undang-undang ini sudah beberapa kali diubah.",
+    "BELUM TERVERIFIKASI: komposisi pimpinan MPR yang berlaku sekarang."
+   ],
+   "rujukan": [
+    2
+   ]
+  },
+  {
+   "judul": "Presiden dan Wakil Presiden: kedudukan dan pemilihan",
+   "label": "Resmi",
+   "butir": [
+    "Presiden memegang kekuasaan pemerintahan dan dibantu satu Wakil Presiden (Pasal 4). Presiden berhak mengajukan RUU ke DPR dan menetapkan peraturan pemerintah untuk menjalankan undang-undang (Pasal 5).",
+    "Presiden dan Wakil Presiden dipilih sebagai satu pasangan langsung oleh rakyat, diusulkan partai politik atau gabungan partai politik peserta pemilu (Pasal 6A ayat (1) dan (2)).",
+    "Pasangan terpilih bila memperoleh suara lebih dari 50 persen dengan sedikitnya 20 persen di setiap provinsi yang tersebar di lebih dari setengah jumlah provinsi. Jika tidak ada, dua pasangan teratas dipilih ulang (Pasal 6A ayat (3) dan (4)).",
+    "Masa jabatan lima tahun dan dapat dipilih kembali dalam jabatan yang sama hanya untuk satu kali masa jabatan (Pasal 7). Presiden tidak dapat membekukan atau membubarkan DPR (Pasal 7C).",
+    "Jika Presiden mangkat, berhenti, diberhentikan, atau tidak dapat melakukan kewajibannya, Wakil Presiden menggantikannya sampai habis masa jabatan (Pasal 8 ayat (1)).",
+    "Jika Presiden dan Wakil Presiden mangkat, berhenti, diberhentikan, atau tidak dapat melakukan kewajibannya secara bersamaan, pelaksana tugas kepresidenan adalah Menteri Luar Negeri, Menteri Dalam Negeri, dan Menteri Pertahanan secara bersama-sama sampai MPR memilih pengganti (Pasal 8 ayat (3)).",
+    "Sumpah diucapkan di hadapan MPR atau DPR. Jika MPR atau DPR tidak dapat mengadakan sidang, di hadapan pimpinan MPR dengan disaksikan pimpinan Mahkamah Agung (Pasal 9)."
+   ],
+   "rujukan": [
+    1
+   ]
+  },
+  {
+   "judul": "Kekuasaan Presiden dan lembaga yang dimintai persetujuan atau pertimbangan",
+   "label": "Resmi",
+   "tabel": {
+    "kolom": [
+     "Kekuasaan",
+     "Keterlibatan lembaga lain"
+    ],
+    "baris": [
+     [
+      "Menyatakan perang, membuat perdamaian dan perjanjian dengan negara lain (Pasal 11)",
+      "Persetujuan DPR"
+     ],
+     [
+      "Membuat perjanjian internasional lainnya yang menimbulkan akibat luas dan mendasar bagi kehidupan rakyat terkait beban keuangan negara, dan/atau mengharuskan perubahan atau pembentukan undang-undang (Pasal 11 ayat (2))",
+      "Persetujuan DPR"
+     ],
+     [
+      "Mengangkat duta dan menerima duta negara lain (Pasal 13)",
+      "Pertimbangan DPR"
+     ],
+     [
+      "Memberi grasi dan rehabilitasi (Pasal 14)",
+      "Pertimbangan Mahkamah Agung"
+     ],
+     [
+      "Memberi amnesti dan abolisi (Pasal 14)",
+      "Pertimbangan DPR"
+     ]
+    ]
+   },
+   "butir": [
+    "Presiden memegang kekuasaan tertinggi atas Angkatan Darat, Laut, dan Udara (Pasal 10).",
+    "Presiden menyatakan keadaan bahaya (Pasal 12), memberi gelar dan tanda jasa (Pasal 15), serta membentuk dewan pertimbangan (Pasal 16). Dewan Pertimbangan Agung sudah dihapus.",
+    "Menteri diangkat dan diberhentikan Presiden. Pembentukan, pengubahan, dan pembubaran kementerian negara diatur dalam undang-undang (Pasal 17).",
+    "Ketentuan lebih lanjut tentang perjanjian internasional diatur dengan undang-undang (Pasal 11 ayat (3))."
+   ],
+   "rujukan": [
+    1
+   ]
+  },
+  {
+   "judul": "Pemberhentian Presiden atau Wakil Presiden",
+   "label": "Resmi",
+   "paragraf": [
+    "Alasannya: terbukti melakukan pengkhianatan terhadap negara, korupsi, penyuapan, tindak pidana berat lain, atau perbuatan tercela, maupun terbukti tidak lagi memenuhi syarat sebagai Presiden atau Wakil Presiden (Pasal 7A)."
+   ],
+   "tabel": {
+    "kolom": [
+     "Tahap",
+     "Ketentuan"
+    ],
+    "baris": [
+     [
+      "1. DPR",
+      "Dalam rangka fungsi pengawasan, meminta MK memutus. Perlu dukungan sedikitnya 2/3 anggota yang hadir dalam sidang paripurna yang dihadiri sedikitnya 2/3 anggota (Pasal 7B ayat (2) dan (3))."
+     ],
+     [
+      "2. MK",
+      "Memeriksa, mengadili, dan memutus paling lama 90 hari setelah permintaan DPR diterima MK (Pasal 7B ayat (4))."
+     ],
+     [
+      "3. DPR",
+      "Jika terbukti, DPR dalam sidang paripurna meneruskan usul pemberhentian kepada MPR (Pasal 7B ayat (5))."
+     ],
+     [
+      "4. MPR",
+      "Bersidang paling lambat 30 hari sejak menerima usul. Keputusan diambil dalam rapat paripurna yang dihadiri sedikitnya 3/4 anggota, disetujui sedikitnya 2/3 yang hadir, setelah Presiden dan/atau Wakil Presiden diberi kesempatan menyampaikan penjelasan (Pasal 7B ayat (6) dan (7))."
+     ]
+    ]
+   },
+   "rujukan": [
+    1
+   ]
+  },
+  {
+   "judul": "Dewan Perwakilan Rakyat",
+   "label": "Resmi",
+   "butir": [
+    "Dipilih lewat pemilu dan bersidang sedikitnya sekali setahun (Pasal 19).",
+    "Fungsi: legislasi, anggaran, dan pengawasan (Pasal 20A ayat (1)).",
+    "Hak lembaga: interpelasi, angket, dan menyatakan pendapat (Pasal 20A ayat (2)).",
+    "Hak anggota: mengajukan pertanyaan, menyampaikan usul dan pendapat, imunitas (Pasal 20A ayat (3)), serta mengajukan usul RUU (Pasal 21).",
+    "Anggota dapat diberhentikan menurut undang-undang (Pasal 22B)."
+   ],
+   "rujukan": [
+    1
+   ]
+  },
+  {
+   "judul": "Jumlah kursi DPR",
+   "label": "Pendalaman",
+   "butir": [
+    "Jumlah kursi DPR adalah 580 (UU 7/2023, perubahan Pasal 186)."
+   ],
+   "rujukan": [
+    3
+   ]
+  },
+  {
+   "judul": "Dewan Perwakilan Daerah",
+   "label": "Resmi",
+   "paragraf": [
+    "Anggota DPD dipilih dari setiap provinsi lewat pemilu. Jumlahnya sama di setiap provinsi dan seluruhnya tidak lebih dari sepertiga jumlah anggota DPR (Pasal 22C). Peserta pemilu DPD adalah perseorangan, sedangkan peserta pemilu DPR dan DPRD adalah partai politik (Pasal 22E ayat (3) dan (4))."
+   ],
+   "tabel": {
+    "kolom": [
+     "Peran",
+     "Bidang RUU atau UU"
+    ],
+    "baris": [
+     [
+      "Dapat mengajukan RUU ke DPR (Pasal 22D ayat (1))",
+      "Otonomi daerah; hubungan pusat dan daerah; pembentukan, pemekaran, dan penggabungan daerah; sumber daya alam dan sumber daya ekonomi lainnya; perimbangan keuangan pusat dan daerah"
+     ],
+     [
+      "Ikut membahas (Pasal 22D ayat (2))",
+      "Bidang yang sama dengan bidang usul di atas"
+     ],
+     [
+      "Memberi pertimbangan (Pasal 22D ayat (2))",
+      "RUU APBN, pajak, pendidikan, dan agama"
+     ],
+     [
+      "Mengawasi pelaksanaan (Pasal 22D ayat (3))",
+      "Undang-undang bidang pada ayat (1), serta pelaksanaan APBN, pajak, pendidikan, dan agama; hasilnya menjadi bahan pertimbangan DPR untuk ditindaklanjuti"
+     ]
+    ]
+   },
+   "rujukan": [
+    1
+   ]
+  },
+  {
+   "judul": "Putusan MK tentang DPD",
+   "label": "Pendalaman",
+   "butir": [
+    "BELUM TERVERIFIKASI: Putusan MK 92/PUU-X/2012 disebut memperkuat peran DPD dalam usul dan pembahasan RUU serta Prolegnas. Amarnya belum dibaca."
+   ],
+   "rujukan": [
+    1
+   ]
+  },
+  {
+   "judul": "Pembentukan undang-undang dan Perppu",
+   "label": "Resmi",
+   "butir": [
+    "DPR memegang kekuasaan membentuk undang-undang (Pasal 20 ayat (1)).",
+    "RUU dibahas DPR dan Presiden untuk mendapat persetujuan bersama. Jika tidak disetujui bersama, RUU itu tidak boleh diajukan lagi pada masa persidangan itu (Pasal 20 ayat (2) dan (3)).",
+    "Presiden mengesahkan RUU yang disetujui bersama. Jika tidak disahkan dalam 30 hari sejak disetujui, RUU tetap sah menjadi undang-undang dan wajib diundangkan (Pasal 20 ayat (4) dan (5)).",
+    "Perppu ditetapkan Presiden dalam hal kegentingan yang memaksa. Perppu harus mendapat persetujuan DPR pada persidangan berikut. Jika tidak disetujui, harus dicabut (Pasal 22)."
+   ],
+   "rujukan": [
+    1
+   ]
+  },
+  {
+   "judul": "Pengujian Perppu oleh Mahkamah Konstitusi",
+   "label": "Pendalaman",
+   "butir": [
+    "Mahkamah Konstitusi menyatakan berwenang menguji Perppu dalam Putusan 138/PUU-VII/2009, walaupun amar perkara itu menyatakan permohonan tidak dapat diterima."
+   ],
+   "rujukan": [
+    8
+   ]
+  },
+  {
+   "judul": "Keuangan negara, BPK, dan bank sentral",
+   "label": "Resmi",
+   "butir": [
+    "APBN ditetapkan tiap tahun dengan undang-undang. RUU APBN diajukan Presiden, dibahas bersama DPR dengan memperhatikan pertimbangan DPD. Jika DPR menolak, pemerintah menjalankan APBN tahun lalu (Pasal 23).",
+    "Pajak dan pungutan lain yang bersifat memaksa untuk keperluan negara diatur dengan undang-undang (Pasal 23A). Macam dan harga mata uang ditetapkan dengan undang-undang (Pasal 23B).",
+    "Negara memiliki bank sentral yang susunan, kedudukan, kewenangan, tanggung jawab, dan independensinya diatur undang-undang (Pasal 23D). UUD tidak menyebut namanya.",
+    "BPK bebas dan mandiri, memeriksa pengelolaan dan tanggung jawab keuangan negara, lalu menyerahkan hasilnya kepada DPR, DPD, dan DPRD sesuai dengan kewenangannya (Pasal 23E).",
+    "Anggota BPK dipilih DPR dengan pertimbangan DPD dan diresmikan Presiden. Pimpinan dipilih dari dan oleh anggota (Pasal 23F).",
+    "BPK berkedudukan di ibu kota dan memiliki perwakilan di setiap provinsi (Pasal 23G)."
+   ],
+   "rujukan": [
+    1
+   ]
+  },
+  {
+   "judul": "Jumlah dan masa jabatan anggota BPK",
+   "label": "Pendalaman",
+   "butir": [
+    "BPK beranggotakan 9 orang dengan masa jabatan 5 tahun dan dapat dipilih sekali lagi (UU 15/2006 Pasal 4 dan 5)."
+   ],
+   "rujukan": [
+    4
+   ]
+  },
+  {
+   "judul": "Kekuasaan kehakiman dan Mahkamah Agung",
+   "label": "Resmi",
+   "butir": [
+    "Kekuasaan kehakiman merdeka, dilakukan oleh Mahkamah Agung beserta peradilan umum, agama, militer, dan tata usaha negara, serta oleh Mahkamah Konstitusi (Pasal 24).",
+    "MA mengadili pada tingkat kasasi, menguji peraturan di bawah undang-undang terhadap undang-undang, dan mempunyai wewenang lain dari undang-undang (Pasal 24A ayat (1)).",
+    "Calon hakim agung diusulkan Komisi Yudisial, disetujui DPR, dan ditetapkan Presiden (Pasal 24A ayat (3)).",
+    "Ketua dan wakil ketua MA dipilih dari dan oleh hakim agung (Pasal 24A ayat (4))."
+   ],
+   "rujukan": [
+    1
+   ]
+  },
+  {
+   "judul": "Mahkamah Konstitusi",
+   "label": "Resmi",
+   "butir": [
+    "Mengadili pada tingkat pertama dan terakhir dengan putusan final: menguji undang-undang terhadap UUD, memutus sengketa kewenangan lembaga negara yang kewenangannya diberikan UUD, memutus pembubaran partai politik, dan memutus perselisihan hasil pemilu (Pasal 24C ayat (1)).",
+    "Wajib memberi putusan atas pendapat DPR tentang dugaan pelanggaran Presiden dan/atau Wakil Presiden (Pasal 24C ayat (2)).",
+    "Sembilan hakim ditetapkan Presiden, diajukan masing-masing tiga oleh MA, DPR, dan Presiden (Pasal 24C ayat (3)).",
+    "Ketua dan wakil ketua dipilih dari dan oleh hakim konstitusi. Syarat hakim antara lain negarawan dan tidak merangkap pejabat negara (Pasal 24C ayat (4) dan (5)).",
+    "MK harus dibentuk selambatnya 17 Agustus 2003; sebelum dibentuk, kewenangannya dijalankan MA (Aturan Peralihan Pasal III)."
+   ],
+   "rujukan": [
+    1
+   ]
+  },
+  {
+   "judul": "Mahkamah Konstitusi: Perppu dan UU 7/2020",
+   "label": "Pendalaman",
+   "butir": [
+    "Berdasarkan Putusan 138/PUU-VII/2009, MK juga menyatakan berwenang menguji Perppu.",
+    "UU 7/2020: usia calon paling rendah 55 tahun, diberhentikan antara lain saat berusia 70 tahun, ketentuan masa jabatan 5 tahun hakim dihapus, masa tugas dalam ketentuan peralihan dibatasi total 15 tahun, dan ketua serta wakil menjabat 5 tahun. Uji materi atas ketentuan ini belum ditelusuri."
+   ],
+   "rujukan": [
+    6,
+    8
+   ]
+  },
+  {
+   "judul": "Komisi Yudisial",
+   "label": "Resmi",
+   "butir": [
+    "Bersifat mandiri, berwenang mengusulkan pengangkatan hakim agung dan mempunyai wewenang lain dalam rangka menjaga dan menegakkan kehormatan, keluhuran martabat, serta perilaku hakim (Pasal 24B ayat (1)).",
+    "Anggota diangkat dan diberhentikan Presiden dengan persetujuan DPR (Pasal 24B ayat (3))."
+   ],
+   "rujukan": [
+    1
+   ]
+  },
+  {
+   "judul": "Komisi Yudisial menurut UU dan putusan MK",
+   "label": "Pendalaman",
+   "butir": [
+    "Beranggotakan 7 orang: 2 mantan hakim, 2 praktisi, 2 akademisi, dan 1 anggota masyarakat. Masa jabatan 5 tahun dan dapat dipilih sekali lagi (UU 18/2011).",
+    "UU 18/2011 Pasal 13 juga memberi wewenang mengusulkan hakim ad hoc di MA. BELUM TERVERIFIKASI: status wewenang ini setelah uji materi.",
+    "BELUM TERVERIFIKASI: Putusan MK 005/PUU-IV/2006 disebut mengeluarkan hakim konstitusi dari pengawasan KY. Amarnya belum dibaca."
+   ],
+   "rujukan": [
+    5
+   ]
+  },
+  {
+   "judul": "Pemerintahan daerah",
+   "label": "Resmi",
+   "butir": [
+    "NKRI dibagi atas provinsi, dan provinsi dibagi atas kabupaten dan kota (Pasal 18 ayat (1)).",
+    "Pemerintahan daerah berjalan menurut asas otonomi dan tugas pembantuan (Pasal 18 ayat (2)).",
+    "DPRD dipilih lewat pemilu. Gubernur, bupati, dan wali kota dipilih secara demokratis (Pasal 18 ayat (3) dan (4)).",
+    "Daerah menjalankan otonomi seluas-luasnya, kecuali urusan yang oleh undang-undang ditentukan sebagai urusan pusat, dan berhak membuat peraturan daerah (Pasal 18 ayat (5) dan (6)).",
+    "Hubungan pusat dan daerah diatur undang-undang (Pasal 18A). Negara mengakui daerah khusus atau istimewa, serta kesatuan masyarakat hukum adat beserta hak tradisionalnya sepanjang masih hidup dan sesuai dengan perkembangan masyarakat dan prinsip NKRI (Pasal 18B)."
+   ],
+   "rujukan": [
+    1
+   ]
+  },
+  {
+   "judul": "Pemilu, penyelenggara, dan putusan MK terkait",
+   "label": "Resmi",
+   "butir": [
+    "Pemilu dilaksanakan secara langsung, umum, bebas, rahasia, jujur, dan adil setiap lima tahun untuk memilih DPR, DPD, Presiden dan Wakil Presiden, serta DPRD (Pasal 22E ayat (1) dan (2)).",
+    "Penyelenggaranya adalah suatu komisi pemilihan umum yang nasional, tetap, dan mandiri (Pasal 22E ayat (5)). UUD menulisnya dengan huruf kecil dan tidak menyebut jumlah anggota."
+   ],
+   "rujukan": [
+    1
+   ]
+  },
+  {
+   "judul": "Putusan MK tentang pemilu",
+   "label": "Pendalaman",
+   "butir": [
+    "Putusan 62/PUU-XXII/2024 (2 Januari 2025) menyatakan Pasal 222 UU 7/2017 tentang ambang batas pencalonan presiden bertentangan dengan UUD dan tidak mengikat. Dua hakim berbeda pendapat.",
+    "Putusan 135/PUU-XXII/2024 (26 Juni 2025): ke depan pemilu nasional (DPR, DPD, Presiden dan Wakil Presiden) dipisah dari pemilu daerah, yang digelar 2 sampai 2,5 tahun setelah pelantikan. Bunyi Pasal 22E ayat (1) dan (2) tidak berubah.",
+    "BELUM TERVERIFIKASI: tindak lanjut Putusan 135 dalam undang-undang."
+   ],
+   "rujukan": [
+    7,
+    9
+   ]
+  },
+  {
+   "judul": "Ringkasan hubungan antarlembaga",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Tabel ini disusun untuk latihan dari pasal-pasal di atas."
+   ],
+   "tabel": {
+    "kolom": [
+     "Urusan",
+     "Alur"
+    ],
+    "baris": [
+     [
+      "Hakim agung",
+      "KY mengusulkan, DPR menyetujui, Presiden menetapkan"
+     ],
+     [
+      "Anggota KY",
+      "Presiden mengangkat dengan persetujuan DPR"
+     ],
+     [
+      "Hakim konstitusi",
+      "Tiga diajukan MA, tiga DPR, tiga Presiden; ditetapkan Presiden"
+     ],
+     [
+      "Anggota BPK",
+      "DPR memilih dengan pertimbangan DPD, Presiden meresmikan"
+     ],
+     [
+      "Pemberhentian Presiden",
+      "DPR, MK, DPR, MPR"
+     ],
+     [
+      "Undang-undang",
+      "DPR dan Presiden, DPD pada bidang tertentu; diuji MK"
+     ],
+     [
+      "Perda dan peraturan lain di bawah undang-undang",
+      "Diuji MA"
+     ]
+    ]
+   },
+   "rujukan": [
+    1
+   ]
+  }
+ ],
+ "jebakan": [
+  "Grasi dan rehabilitasi memakai pertimbangan MA, sedangkan amnesti dan abolisi memakai pertimbangan DPR.",
+  "Perubahan UUD disetujui 50 persen ditambah satu dari seluruh anggota MPR, bukan dari yang hadir.",
+  "Dalam pemberhentian Presiden, DPR lebih dulu ke MK. MK tidak memberhentikan; keputusan pemberhentian ada pada MPR.",
+  "KY tidak mengadili perkara. MK tidak menguji peraturan di bawah undang-undang, dan MA tidak menguji undang-undang terhadap UUD.",
+  "DPD ikut membahas RUU bidang tertentu, tetapi untuk RUU APBN, pajak, pendidikan, dan agama rumusannya memberi pertimbangan.",
+  "Dewan Pertimbangan Agung sudah dihapus, sedangkan Presiden tetap dapat membentuk dewan pertimbangan (Pasal 16)."
+ ],
+ "ringkasan": [
+  "MPR terdiri atas anggota DPR dan DPD; berwenang mengubah UUD, melantik, dan memberhentikan Presiden menurut UUD.",
+  "DPR berfungsi legislasi, anggaran, dan pengawasan; haknya interpelasi, angket, dan menyatakan pendapat.",
+  "RUU yang disetujui bersama tetap sah setelah 30 hari walaupun tidak disahkan Presiden.",
+  "MA menguji peraturan di bawah undang-undang; MK menguji undang-undang terhadap UUD dan juga Perppu.",
+  "Putusan 62/PUU-XXII/2024 menghapus daya ikat ambang batas pencalonan presiden; Putusan 135/PUU-XXII/2024 memisahkan pemilu nasional dan daerah ke depan."
+ ],
+ "sumber": [
+  {
+   "id": 1,
+   "judul": "UUD 1945 (Satu Naskah)",
+   "url": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf",
+   "diakses": "2026-12-29"
+  },
+  {
+   "id": 2,
+   "judul": "UU 17/2014 (teks asli) tentang MPR, DPR, DPD, dan DPRD",
+   "url": "https://peraturan.bpk.go.id/Download/27924/UU%20Nomor%2017%20Tahun%202014.pdf",
+   "diakses": "2026-12-29"
+  },
+  {
+   "id": 3,
+   "judul": "UU 7/2023 (perubahan UU Pemilu)",
+   "url": "https://peraturan.bpk.go.id/Download/305706/UU%20Nomor%207%20Tahun%202023.pdf",
+   "diakses": "2026-12-29"
+  },
+  {
+   "id": 4,
+   "judul": "UU 15/2006 tentang Badan Pemeriksa Keuangan",
+   "url": "https://peraturan.bpk.go.id/Download/29819/UU%20Nomor%2015%20Tahun%202006.pdf",
+   "diakses": "2026-12-29"
+  },
+  {
+   "id": 5,
+   "judul": "UU 18/2011 (perubahan UU Komisi Yudisial)",
+   "url": "https://peraturan.bpk.go.id/Download/28664/UU%2018%20Tahun%202011.pdf",
+   "diakses": "2026-12-29"
+  },
+  {
+   "id": 6,
+   "judul": "UU 7/2020 (perubahan UU Mahkamah Konstitusi)",
+   "url": "https://peraturan.bpk.go.id/Download/139223/UU%20Nomor%207%20Tahun%202020.pdf",
+   "diakses": "2026-12-29"
+  },
+  {
+   "id": 7,
+   "judul": "Putusan MK Nomor 135/PUU-XXII/2024",
+   "url": "https://www.mkri.id/public/content/persidangan/putusan/putusan_mkri_12830_1750924073.pdf",
+   "diakses": "2026-12-29"
+  },
+  {
+   "id": 8,
+   "judul": "Putusan MK Nomor 138/PUU-VII/2009",
+   "url": "https://www.mkri.id/public/content/persidangan/putusan/putusan_sidang_Perkara%20Nomor%20138-PUU-VII-2009.pdf",
+   "diakses": "2026-12-29"
+  },
+  {
+   "id": 9,
+   "judul": "Putusan MK Nomor 62/PUU-XXII/2024",
+   "url": "https://www.mkri.id/public/content/persidangan/putusan/putusan_mkri_11344_1735807848.pdf",
+   "diakses": "2026-12-29"
+  }
+ ]
+}

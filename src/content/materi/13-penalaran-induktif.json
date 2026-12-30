@@ -1,0 +1,222 @@
+{
+ "modul": "13",
+ "judul": "Penalaran Induktif",
+ "kompetensi": "penalaran induktif",
+ "status": "terverifikasi",
+ "tujuan": [
+  "Menemukan pola, tren, atau prinsip umum dari beberapa informasi terpisah.",
+  "Memilih simpulan, penjelasan, atau perkiraan yang paling mungkin benar sesuai kekuatan data.",
+  "Menguji generalisasi dan analogi dengan melihat jumlah, variasi, dan kesamaan yang relevan.",
+  "Membedakan sebab perlu dari sebab cukup.",
+  "Menjawab satu soal dalam sekitar 54 detik."
+ ],
+ "peta": [
+  "Cakupan menurut kisi-kisi",
+  "Induktif dan deduktif",
+  "Cara cepat mengerjakan",
+  "Generalisasi",
+  "Analogi",
+  "Sebab perlu dan sebab cukup",
+  "Pola angka dan data",
+  "Contoh dibahas"
+ ],
+ "bagian": [
+  {
+   "judul": "Cakupan menurut kisi-kisi",
+   "label": "Resmi",
+   "paragraf": [
+    "Kisi-kisi TIU meminta peserta mengidentifikasi pola hubungan, tren, atau prinsip umum dari informasi terpisah untuk merumuskan generalisasi, penjelasan, atau perkiraan yang paling berpeluang benar.",
+    "Tabel berikut adalah penjabaran modul ini, bukan bagian kisi-kisi."
+   ],
+   "tabel": {
+    "kolom": ["Yang dicari", "Bentuk pertanyaan latihan", "Arti jawabannya"],
+    "baris": [
+     ["Generalisasi", "Simpulan umum yang paling mungkin benar adalah ...", "Pernyataan umum yang ditarik dari beberapa kejadian"],
+     ["Penjelasan", "Penjelasan yang paling mungkin adalah ...", "Dugaan alasan yang cocok dengan seluruh fakta"],
+     ["Perkiraan", "Jika pola berlanjut, hasil berikutnya adalah ...", "Kelanjutan dari pola yang terlihat"]
+    ]
+   },
+   "rujukan": [1]
+  },
+  {
+   "judul": "Induktif dan deduktif",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Penalaran induktif menarik generalisasi berdasarkan bukti dari banyak contoh. Simpulannya tidak pasti secara deduktif, tetapi bisa wajar dan sering dapat diandalkan.",
+    "Contoh: setiap kali guru berkata simpan buku, selalu ada kuis. Wajar menduga kuis akan diadakan lagi saat kalimat itu terdengar. Namun guru itu bisa saja berubah, sehingga dugaan tersebut bukan kepastian.",
+    "Penalaran deduktif memakai ukuran yang lebih ketat: hanya argumen valid dengan premis benar yang menjamin simpulan benar. Argumen yang tidak valid pun masih mungkin bersimpulan benar.",
+    "Ilmuwan memakai induksi untuk menyusun hipotesis dari data pengamatan. Galileo, misalnya, melihat pola bilangan pada jarak dan waktu benda jatuh. Dugaan dari pola (konjektur) harus dibuktikan secara deduktif sebelum menjadi teorema."
+   ],
+   "tabel": {
+    "kolom": ["Hal", "Induktif", "Deduktif"],
+    "baris": [
+     ["Arah", "Dari banyak contoh ke pernyataan umum", "Dari premis ke simpulan yang mengikutinya"],
+     ["Kepastian", "Mungkin benar, bisa gugur oleh data baru", "Terjamin bila argumen valid dan premis benar"],
+     ["Kata yang cocok", "kemungkinan, cenderung, diperkirakan", "pasti, harus"]
+    ]
+   },
+   "rujukan": [2]
+  },
+  {
+   "judul": "Cara cepat mengerjakan dalam 54 detik",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Langkah berikut adalah strategi latihan yang disusun untuk modul ini, bukan ketentuan resmi ujian."
+   ],
+   "butir": [
+    "10 detik: baca pertanyaannya dulu. Tentukan apakah yang diminta generalisasi, penjelasan, atau perkiraan.",
+    "20 detik: tandai apa yang sama pada setiap kejadian, apa yang berbeda, dan hasil mana yang ikut berubah.",
+    "15 detik: buang opsi yang melampaui data. Curigai kata pasti, semua, selalu, dan satu-satunya.",
+    "Buang juga opsi yang bertentangan dengan salah satu data, sekalipun cocok dengan data lainnya.",
+    "9 detik: di antara opsi tersisa, pilih yang menjelaskan paling banyak fakta tanpa menambah fakta yang tidak disebut.",
+    "Jangan memilih opsi hanya karena paling hati-hati. Simpulan yang terlalu lemah, seperti tidak ada yang bisa disimpulkan, keliru bila polanya jelas.",
+    "TIU tidak mengurangi nilai untuk jawaban salah, jadi jangan tinggalkan soal kosong."
+   ],
+   "rujukan": [1, 2]
+  },
+  {
+   "judul": "Generalisasi",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Generalisasi adalah penalaran dari sejumlah fenomena individual ke inferensi umum. Ada generalisasi sempurna dan tidak sempurna. Untuk mengujinya, lihat jumlah sampel dan variasi sampel.",
+    "Generalisasi yang salah bertumpu pada asumsi, tanpa data atau bukti. Ada pula generalisasi terlalu dini: sifat yang benar untuk sebagian anggota langsung disimpulkan benar untuk semua."
+   ],
+   "tabel": {
+    "kolom": ["Pertanyaan uji", "Lebih lemah", "Lebih kuat"],
+    "baris": [
+     ["Berapa banyak contohnya?", "Dua kejadian", "Puluhan kejadian dengan hasil serupa"],
+     ["Seberapa beragam contohnya?", "Semua dari satu kelompok dan satu waktu", "Dari beberapa kelompok dan waktu"],
+     ["Seberapa luas simpulannya?", "Semua orang di mana pun", "Kelompok yang datanya memang diamati"]
+    ]
+   },
+   "butir": [
+    "Contoh batas pola: f(x) = x pangkat 3 dikurangi 6 kali x kuadrat, ditambah 12x, dikurangi 6. Untuk x = 1, 2, 3 hasilnya sama dengan x. Untuk x = 4 hasilnya 10, bukan 4.",
+    "Satu contoh yang berlawanan sudah cukup untuk menggugurkan pernyataan yang memakai kata semua.",
+    "Simpulan perlu seluas datanya: bila yang diamati pegawai satu kantor, jangan langsung menyimpulkan tentang pegawai seluruh negeri."
+   ],
+   "rujukan": [2, 3, 4]
+  },
+  {
+   "judul": "Analogi",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Analogi membandingkan dua hal berlainan berdasarkan kesamaannya, lalu menarik simpulan dari kesamaan itu.",
+    "Analogi makin tepercaya bila makin banyak peristiwa sejenis dan makin banyak aspek kesamaan yang menjadi dasarnya. Analogi pincang adalah analogi yang dipaksakan atau tanpa kesamaan yang berarti, sehingga simpulannya bisa salah."
+   ],
+   "butir": [
+    "Tanyakan: apakah kesamaannya berhubungan dengan hal yang disimpulkan? Sama warna map tidak berkaitan dengan lama proses berkas.",
+    "Contoh: dua loket sama dalam jenis layanan, jumlah pemohon, dan alur kerja. Pengalaman loket pertama lebih layak dipakai untuk loket kedua daripada bila hanya warna catnya yang sama.",
+    "Simpulan analogi tetap bersifat mungkin, bukan pasti."
+   ],
+   "rujukan": [3, 4]
+  },
+  {
+   "judul": "Sebab perlu dan sebab cukup",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Sebab perlu adalah hal yang tanpanya akibat tidak terjadi, tetapi adanya belum tentu menjamin akibat itu. Contohnya oksigen bagi kebakaran. Sebab cukup berbeda: kehadirannya sudah memadai untuk menimbulkan akibat."
+   ],
+   "tabel": {
+    "kolom": ["Data pengamatan", "Yang boleh diduga", "Yang belum boleh diduga"],
+    "baris": [
+     ["Akibat tidak pernah muncul tanpa faktor X", "X mungkin sebab perlu", "X pasti menimbulkan akibat"],
+     ["Setiap ada faktor Y, akibat muncul", "Y mungkin sebab cukup", "Tanpa Y akibat mustahil muncul"]
+    ]
+   },
+   "rujukan": [4]
+  },
+  {
+   "judul": "Pola angka dan data",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Hipotesis dapat disusun dari pola pada data pengamatan. Pada soal latihan, cek pola dengan urutan berikut. Urutan ini strategi latihan."
+   ],
+   "tabel": {
+    "kolom": ["Cek", "Contoh data", "Perkiraan berikutnya"],
+    "baris": [
+     ["Selisih tetap", "12, 17, 22, 27", "32, karena bertambah 5"],
+     ["Kelipatan tetap", "3, 6, 12, 24", "48, karena dikali 2"],
+     ["Selisih berubah teratur", "2, 3, 5, 8, 12", "17, karena selisihnya 1, 2, 3, 4, lalu 5"],
+     ["Berulang", "40, 55, 70, 40, 55, 70, 40", "55, karena siklusnya tiga"]
+    ]
+   },
+   "butir": [
+    "Periksa pola pada semua data, bukan hanya dua data terakhir.",
+    "Bila angkanya naik turun, lihat arah umumnya dan cari keterangan yang menyertai titik yang menyimpang.",
+    "Perkiraan hanya berlaku dengan anggapan pola berlanjut. Makin jauh dari data, makin hati-hati."
+   ],
+   "rujukan": [2]
+  },
+  {
+   "judul": "Contoh dibahas",
+   "label": "Pendalaman",
+   "tabel": {
+    "kolom": ["Kasus", "Jalan pikir", "Jawaban"],
+    "baris": [
+     [
+      "Di tiga pasar, harga cabai naik pada minggu ketika pasokan turun. Pada minggu pasokan normal, harga tetap.",
+      "Pasokan turun dan harga naik selalu muncul bersama di data. Opsi yang menyebut semua barang atau satu-satunya penyebab melampaui data.",
+      "Turunnya pasokan kemungkinan berkaitan dengan naiknya harga cabai."
+     ],
+     [
+      "Peserta pelatihan: bulan pertama 50, kedua 60, ketiga 72. Perkirakan bulan keempat.",
+      "Selisihnya 10 lalu 12, jadi cek kelipatan: 60 : 50 = 1,2 dan 72 : 60 = 1,2. Lalu 72 x 1,2 = 86,4.",
+      "Sekitar 86 peserta, bila pola berlanjut."
+     ],
+     [
+      "Lima berkas ditolak yang pertama diperiksa semuanya tanpa tanda tangan. Pemeriksaan berikutnya menemukan beberapa berkas bertanda tangan juga ditolak.",
+      "Data pertama tidak berarti setiap penolakan disebabkan tanda tangan, karena ada penolakan lain.",
+      "Ketiadaan tanda tangan bukan satu-satunya alasan penolakan."
+     ],
+     [
+      "Bengkel A dan B sama dalam jenis kendaraan, jumlah montir, dan alur servis. Pendaftaran lewat telepon mengurangi penumpukan di A.",
+      "Kesamaannya berkaitan dengan penumpukan, sehingga analogi layak dipakai, tetapi hasilnya tetap dugaan.",
+      "Pendaftaran lewat telepon kemungkinan juga mengurangi penumpukan di B."
+     ]
+    ]
+   },
+   "rujukan": [2, 3, 4]
+  }
+ ],
+ "jebakan": [
+  "Memilih simpulan yang memakai semua, pasti, atau selalu padahal datanya hanya beberapa kejadian.",
+  "Memilih pernyataan yang masuk akal menurut pengalaman pribadi tetapi tidak didukung data soal.",
+  "Melihat beberapa data awal saja. Pola bisa berbeda pada data berikutnya, seperti contoh fungsi yang gugur pada x = 4.",
+  "Menerima analogi karena ada kesamaan yang tidak berkaitan dengan hal yang disimpulkan.",
+  "Menganggap sebab perlu sebagai sebab cukup.",
+  "Memilih tidak dapat disimpulkan apa pun, padahal data mendukung dugaan yang terbatas."
+ ],
+ "ringkasan": [
+  "Induksi bergerak dari contoh ke pernyataan umum, dan hasilnya mungkin benar, bukan pasti.",
+  "Uji generalisasi dengan jumlah dan variasi sampel, lalu samakan luas simpulan dengan luas data.",
+  "Analogi kuat bila kesamaannya banyak, berkaitan, dan didukung peristiwa sejenis.",
+  "Sebab perlu belum tentu menjamin akibat.",
+  "Cara cepat: kenali yang diminta, cari pola, buang opsi yang melampaui atau melawan data, pilih yang paling lengkap menjelaskan."
+ ],
+ "sumber": [
+  {
+   "id": 1,
+   "judul": "Kepmen PANRB 674/2026 (dibaca dari salinan pihak ketiga; tautan ke portal JDIH Kementerian PANRB)",
+   "url": "https://jdih.menpan.go.id/",
+   "diakses": "2026-12-29"
+  },
+  {
+   "id": 2,
+   "judul": "Universitas Terbuka, MPMT5103 Modul 1 Logika Matematika (Wahyudin), hlm. 1.55-1.57",
+   "url": "https://pustaka.ut.ac.id/lib/wp-content/uploads/pdfmk/MPMT5103-M1.pdf",
+   "diakses": "2026-12-29"
+  },
+  {
+   "id": 3,
+   "judul": "Universitas Bhayangkara, Logika dan Penalaran Hukum, Pertemuan 3",
+   "url": "http://repository.ubharajaya.ac.id/15602/4/Pertemuan%203_%20Penalaran%202.pdf",
+   "diakses": "2026-12-29"
+  },
+  {
+   "id": 4,
+   "judul": "IIQ Jakarta, buku ajar Ilmu Logika (Mantiq)",
+   "url": "https://repository.iiq.ac.id/bitstream/123456789/4289/1/BUKU%20MANTIQ%20FIX.pdf",
+   "diakses": "2026-12-29"
+  }
+ ]
+}

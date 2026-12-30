@@ -1,0 +1,166 @@
+{
+  "judul": "Modul 02 · Pancasila: Nilai & Implementasi",
+  "menit": 18,
+  "soal": [
+    {
+      "id": "02-01", "tes": "TWK", "modul": "02", "kompetensi": "empat konsensus kebangsaan", "tingkat": "dasar",
+      "soal": "Menurut Pasal 2 UU 12/2011, kedudukan Pancasila adalah sebagai ...",
+      "opsi": { "A": "Hukum dasar dalam peraturan perundang-undangan", "B": "Peraturan tertinggi dalam hierarki perundang-undangan", "C": "Sumber segala sumber hukum negara Indonesia", "D": "Penjabaran hukum dasar ke dalam norma negara", "E": "Ketetapan majelis yang masih berlaku bagi negara" },
+      "kunci": "C",
+      "alasan": { "A": "Itu kedudukan UUD 1945 menurut Pasal 3 ayat (1).", "B": "Pancasila tidak tercantum dalam hierarki Pasal 7 ayat (1).", "C": "Benar. Bunyi Pasal 2.", "D": "Bukan rumusan Pasal 2.", "E": "Pancasila bukan Ketetapan MPR." },
+      "sumber": "UU 12/2011 Pasal 2"
+    },
+    {
+      "id": "02-02", "tes": "TWK", "modul": "02", "kompetensi": "empat konsensus kebangsaan", "tingkat": "dasar",
+      "soal": "Lambang sila keempat dan posisinya pada perisai Garuda Pancasila adalah ...",
+      "opsi": { "A": "Kepala banteng di bagian kanan atas perisai", "B": "Pohon beringin di bagian kiri atas perisai", "C": "Kepala banteng di bagian kiri bawah perisai", "D": "Tali rantai di bagian kiri bawah perisai", "E": "Kapas dan padi di bagian kanan bawah perisai" },
+      "kunci": "A",
+      "alasan": { "A": "Benar. Sila keempat dilambangkan kepala banteng di kanan atas.", "B": "Itu lambang sila ketiga.", "C": "Posisi kiri bawah ditempati tali rantai.", "D": "Itu lambang sila kedua.", "E": "Itu lambang sila kelima." },
+      "sumber": "UU 24/2009 Pasal 48 ayat (2)"
+    },
+    {
+      "id": "02-03", "tes": "TWK", "modul": "02", "kompetensi": "empat konsensus kebangsaan", "tingkat": "dasar",
+      "soal": "Dalam hierarki Pasal 7 ayat (1) UU 12/2011, jenis peraturan tepat di bawah UUD 1945 adalah ...",
+      "opsi": { "A": "Undang-Undang atau Perpu", "B": "Peraturan Pemerintah", "C": "Peraturan Presiden", "D": "Peraturan Daerah Provinsi", "E": "Ketetapan MPR" },
+      "kunci": "E",
+      "alasan": { "A": "Berada di urutan ketiga.", "B": "Berada di urutan keempat.", "C": "Berada di urutan kelima.", "D": "Berada di urutan keenam.", "E": "Benar. Ketetapan MPR berada di urutan kedua." },
+      "sumber": "UU 12/2011 Pasal 7 ayat (1)"
+    },
+    {
+      "id": "02-04", "tes": "TWK", "modul": "02", "kompetensi": "empat konsensus kebangsaan", "tingkat": "dasar",
+      "soal": "Dalam pembagian nilai pada ideologi terbuka, penjabaran nilai dasar ke dalam norma hukum disebut nilai ...",
+      "opsi": { "A": "Dasar", "B": "Instrumental", "C": "Praksis", "D": "Ideal", "E": "Universal" },
+      "kunci": "B",
+      "alasan": { "A": "Nilai dasar adalah nilai yang dijabarkan.", "B": "Benar. Nilai instrumental menjabarkan nilai dasar ke norma hukum.", "C": "Nilai praksis adalah pelaksanaan dalam kehidupan nyata.", "D": "Ideal merujuk pada nilai dasar.", "E": "Universal adalah ciri nilai dasar." },
+      "sumber": "Keputusan Kepala BPIP 55/2024"
+    },
+    {
+      "id": "02-05", "tes": "TWK", "modul": "02", "kompetensi": "empat konsensus kebangsaan", "tingkat": "dasar",
+      "soal": "Pernyataan yang tepat tentang Tap MPR Nomor II/MPR/1978 mengenai P4 adalah ...",
+      "opsi": { "A": "Masih berlaku sebagai tafsir resmi Pancasila", "B": "Masih berlaku terbatas bagi aparatur negara", "C": "Telah diubah bentuknya menjadi undang-undang", "D": "Telah dicabut oleh Tap MPR Nomor XVIII/MPR/1998", "E": "Telah dicabut oleh Keputusan Presiden 27/1999" },
+      "kunci": "D",
+      "alasan": { "A": "Sudah dicabut, dan P4 bukan tafsir Pancasila sebagai dasar negara.", "B": "Tidak ada pemberlakuan terbatas.", "C": "Tidak diubah menjadi undang-undang.", "D": "Benar. Tap XVIII/MPR/1998 mencabutnya.", "E": "Keppres 27/1999 mencabut Keppres tentang BP7, bukan Tap MPR." },
+      "sumber": "Tap MPR XVIII/MPR/1998 Pasal 2; Tap I/MPR/2003 Pasal 6 angka 91"
+    },
+    {
+      "id": "02-06", "tes": "TWK", "modul": "02", "kompetensi": "empat konsensus kebangsaan", "tingkat": "aplikasi",
+      "soal": "Petugas melayani peserta jaminan sosial, dan peserta membayar iuran secara tertib. Dalam tiga tingkat nilai, tindakan ini mencerminkan ...",
+      "opsi": { "A": "Nilai dasar", "B": "Nilai praksis", "C": "Nilai instrumental", "D": "Dimensi idealitas", "E": "Dimensi fleksibilitas" },
+      "kunci": "B",
+      "alasan": { "A": "Nilai dasarnya adalah keadilan sosial, bukan tindakannya.", "B": "Benar. Tindakan nyata adalah nilai praksis.", "C": "Nilai instrumental adalah aturan jaminan sosialnya.", "D": "Dimensi ideologi, bukan tingkat nilai.", "E": "Dimensi ideologi, bukan tingkat nilai." },
+      "sumber": "Keputusan Kepala BPIP 55/2024; contoh latihan"
+    },
+    {
+      "id": "02-07", "tes": "TWK", "modul": "02", "kompetensi": "empat konsensus kebangsaan", "tingkat": "aplikasi",
+      "soal": "Seorang ASN melayani warga dengan ikhlas tanpa membedakan agama mereka. Dalam standar materi BPIP bagi ASN, perilaku ini menjadi contoh penerapan ...",
+      "opsi": { "A": "Sila kedua", "B": "Sila ketiga", "C": "Sila keempat", "D": "Sila pertama", "E": "Sila kelima" },
+      "kunci": "D",
+      "alasan": { "A": "Contoh sila kedua: menghormati hak, disiplin, bekerja optimal.", "B": "Contoh sila ketiga: keragaman, kerja sama, kepentingan bangsa.", "C": "Contoh sila keempat: pendekatan humanis dan dialogis.", "D": "Benar. Disebut sebagai contoh sila pertama.", "E": "Contoh sila kelima: hidup sederhana dan pola hidup sehat." },
+      "sumber": "Keputusan Kepala BPIP 55/2024, contoh sila pertama"
+    },
+    {
+      "id": "02-08", "tes": "TWK", "modul": "02", "kompetensi": "empat konsensus kebangsaan", "tingkat": "aplikasi",
+      "soal": "Menghadapi warga yang menolak penataan antrean, seorang ASN mengajak mereka berdialog secara humanis. Menurut standar materi BPIP bagi ASN, ini contoh penerapan ...",
+      "opsi": { "A": "Sila keempat", "B": "Sila ketiga", "C": "Sila kedua", "D": "Sila kelima", "E": "Sila pertama" },
+      "kunci": "A",
+      "alasan": { "A": "Benar. Pendekatan humanis dan dialogis adalah contoh sila keempat.", "B": "Contoh sila ketiga menekankan keragaman dan kerja sama.", "C": "Contoh sila kedua menekankan hak, kewajiban, dan disiplin.", "D": "Contoh sila kelima menekankan hidup sederhana dan sehat.", "E": "Contoh sila pertama menyangkut ibadah dan toleransi agama." },
+      "sumber": "Keputusan Kepala BPIP 55/2024, contoh sila keempat"
+    },
+    {
+      "id": "02-09", "tes": "TWK", "modul": "02", "kompetensi": "empat konsensus kebangsaan", "tingkat": "aplikasi",
+      "soal": "Pemerintah daerah menyusun aturan untuk melindungi hasil cipta, karya, dan karsa warganya. Menurut Indikator Nilai Pancasila BPIP, hal ini terkait ...",
+      "opsi": { "A": "Sila pertama", "B": "Sila kedua", "C": "Sila ketiga", "D": "Sila keempat", "E": "Sila kelima" },
+      "kunci": "E",
+      "alasan": { "A": "Indikatornya menyangkut ketuhanan dan ibadah.", "B": "Indikatornya menyangkut kemanusiaan dan antarbangsa.", "C": "Memuat pengembangan kebudayaan, tetapi bukan perlindungan cipta, karya, karsa.", "D": "Indikatornya menyangkut kerakyatan dan musyawarah.", "E": "Benar. Perlindungan cipta, karya, dan karsa tercantum pada sila kelima." },
+      "sumber": "Peraturan BPIP 4/2022, lampiran"
+    },
+    {
+      "id": "02-10", "tes": "TWK", "modul": "02", "kompetensi": "empat konsensus kebangsaan", "tingkat": "aplikasi",
+      "soal": "Seorang ASN mengalami konflik kepentingan antara keuntungan kelompoknya dan kepentingan bangsa, lalu memilih yang kedua. Menurut standar materi BPIP, ini contoh ...",
+      "opsi": { "A": "Sila kedua", "B": "Sila keempat", "C": "Sila ketiga", "D": "Sila kelima", "E": "Sila pertama" },
+      "kunci": "C",
+      "alasan": { "A": "Bukan contoh yang dirumuskan untuk sila kedua.", "B": "Contoh sila keempat menekankan dialog dan partisipasi.", "C": "Benar. Mendahulukan kepentingan bangsa adalah contoh sila ketiga.", "D": "Bukan contoh yang dirumuskan untuk sila kelima.", "E": "Bukan contoh yang dirumuskan untuk sila pertama." },
+      "sumber": "Keputusan Kepala BPIP 55/2024, contoh sila ketiga"
+    },
+    {
+      "id": "02-11", "tes": "TWK", "modul": "02", "kompetensi": "empat konsensus kebangsaan", "tingkat": "aplikasi",
+      "soal": "Sebuah poster mengangkat kesederajatan martabat manusia. Agar sesuai dengan sila yang memuat indikator tersebut, lambang yang dipakai adalah ...",
+      "opsi": { "A": "Bintang bersudut lima", "B": "Tali rantai bermata", "C": "Pohon beringin", "D": "Kepala banteng", "E": "Kapas dan padi" },
+      "kunci": "B",
+      "alasan": { "A": "Lambang sila pertama.", "B": "Benar. Kesederajatan martabat manusia adalah indikator sila kedua.", "C": "Lambang sila ketiga.", "D": "Lambang sila keempat.", "E": "Lambang sila kelima." },
+      "sumber": "Peraturan BPIP 4/2022, lampiran; UU 24/2009 Pasal 48 ayat (2)"
+    },
+    {
+      "id": "02-12", "tes": "TWK", "modul": "02", "kompetensi": "empat konsensus kebangsaan", "tingkat": "aplikasi",
+      "soal": "Sebuah rancangan peraturan memuat ketentuan yang bertentangan dengan nilai Pancasila. Alasan hukum paling tepat untuk menolaknya adalah Pancasila merupakan ...",
+      "opsi": { "A": "Peraturan urutan pertama dalam hierarki", "B": "Hukum dasar dalam peraturan perundangan", "C": "Ketetapan majelis yang masih berlaku", "D": "Sumber segala sumber hukum negara", "E": "Nilai praksis yang mengikat lembaga" },
+      "kunci": "D",
+      "alasan": { "A": "Urutan pertama hierarki adalah UUD 1945.", "B": "Hukum dasar adalah UUD 1945.", "C": "Pancasila bukan Ketetapan MPR.", "D": "Benar. Karena itu materi muatan peraturan tidak boleh bertentangan dengan nilainya.", "E": "Pancasila sebagai nilai tidak digolongkan sebagai nilai praksis." },
+      "sumber": "UU 12/2011 Pasal 2 dan Penjelasannya"
+    },
+    {
+      "id": "02-13", "tes": "TWK", "modul": "02", "kompetensi": "empat konsensus kebangsaan", "tingkat": "hots",
+      "soal": "Dalam diskusi, Toni berkata: \"Karena sumber segala sumber hukum, Pancasila pasti berada di urutan teratas hierarki, di atas UUD 1945.\" Tanggapan paling tepat adalah ...",
+      "opsi": { "A": "Keliru, sebab Pancasila tidak tercantum dalam daftar hierarki peraturan", "B": "Keliru, sebab sumber segala sumber hukum negara adalah UUD 1945", "C": "Keliru, sebab Pancasila tercantum di bawah Ketetapan MPR dalam daftar", "D": "Benar, sebab hierarki disusun menurut tinggi rendahnya nilai dasar", "E": "Benar, sebab Pembukaan UUD 1945 memuat rumusan sila-sila Pancasila" },
+      "kunci": "A",
+      "alasan": { "A": "Benar. Daftar Pasal 7 ayat (1) dimulai dari UUD 1945 tanpa Pancasila.", "B": "Sumber segala sumber hukum negara adalah Pancasila.", "C": "Pancasila sama sekali tidak ada dalam daftar.", "D": "Hierarki adalah daftar jenis peraturan, bukan peringkat nilai.", "E": "Hal itu tidak menjadikan Pancasila jenis peraturan dalam hierarki." },
+      "sumber": "UU 12/2011 Pasal 2 dan Pasal 7 ayat (1)"
+    },
+    {
+      "id": "02-14", "tes": "TWK", "modul": "02", "kompetensi": "empat konsensus kebangsaan", "tingkat": "hots",
+      "soal": "Tim penyusun kebijakan menilai posisi kepentingan nasional dalam perundingan antarbangsa. Menurut Indikator Nilai Pancasila BPIP, penilaian yang tepat adalah ...",
+      "opsi": { "A": "Sila ketiga, sebab menyangkut keutuhan dan semangat kebangsaan", "B": "Sila keempat, sebab posisi perundingan dibahas lewat musyawarah", "C": "Sila kelima, sebab hasil perundingan menyangkut kesejahteraan", "D": "Sila pertama, sebab perundingan menuntut sikap saling menghormati", "E": "Sila kedua, sebab menyangkut kepentingan dalam hubungan antarbangsa" },
+      "kunci": "E",
+      "alasan": { "A": "Tampak sesuai, tetapi indikator ini tidak ditempatkan pada sila ketiga.", "B": "Cara membahasnya bukan inti indikator yang ditanyakan.", "C": "Dampaknya bisa terkait, tetapi bukan indikator ini.", "D": "Indikator sila pertama menyangkut ketuhanan dan ibadah.", "E": "Benar. Kepentingan nasional dalam hubungan antarbangsa adalah indikator sila kedua." },
+      "sumber": "Peraturan BPIP 4/2022, lampiran"
+    },
+    {
+      "id": "02-15", "tes": "TWK", "modul": "02", "kompetensi": "empat konsensus kebangsaan", "tingkat": "hots",
+      "soal": "Kelompok mayoritas dalam musyawarah desa memutuskan seluruh anggaran hanya untuk golongannya, dan semua prosedur diikuti. Indikator sila keempat yang paling langsung dilanggar adalah ...",
+      "opsi": { "A": "Menghormati dan melaksanakan setiap hasil musyawarah", "B": "Menjalankan demokrasi politik dengan cara berkeadaban", "C": "Menempatkan negara untuk semua, bukan satu golongan", "D": "Melaksanakan demokrasi melalui jalan permusyawaratan", "E": "Memberi ruang bagi suara terbanyak untuk menentukan" },
+      "kunci": "C",
+      "alasan": { "A": "Justru menguatkan pelaksanaan keputusan, bukan yang dilanggar.", "B": "Kasus tidak menyebut cara yang tidak beradab.", "C": "Benar. Keputusan hanya menguntungkan satu golongan.", "D": "Musyawarah sudah dilakukan.", "E": "Bukan salah satu indikator sila keempat." },
+      "sumber": "Peraturan BPIP 4/2022, lampiran"
+    },
+    {
+      "id": "02-16", "tes": "TWK", "modul": "02", "kompetensi": "empat konsensus kebangsaan", "tingkat": "hots",
+      "soal": "Rudi berpendapat: \"Sejak P4 dicabut, Pancasila tidak lagi ditegaskan sebagai dasar negara.\" Koreksi yang paling tepat adalah ...",
+      "opsi": { "A": "Keliru, sebab P4 masih berlaku sebagai pedoman hidup berbangsa", "B": "Keliru, sebab Tap yang mencabutnya menegaskan Pancasila dasar negara", "C": "Keliru, sebab P4 sejak awal merupakan tafsir resmi dasar negara", "D": "Benar, sebab P4 adalah satu-satunya landasan kedudukan Pancasila", "E": "Benar, sebab Tap I/MPR/2003 menghapus kedudukan dasar negara itu" },
+      "kunci": "B",
+      "alasan": { "A": "P4 sudah dicabut.", "B": "Benar. Tap XVIII/MPR/1998 mencabut P4 dan menegaskan Pancasila sebagai dasar negara.", "C": "Menurut Pasal 1 Tap II/MPR/1978, P4 bukan tafsir Pancasila sebagai dasar negara.", "D": "Kedudukan Pancasila tidak bergantung pada P4.", "E": "Tap I/MPR/2003 meninjau status Tap, bukan menghapus dasar negara." },
+      "sumber": "Tap MPR XVIII/MPR/1998 Pasal 1-2; Tap I/MPR/2003 Pasal 6 angka 91"
+    },
+    {
+      "id": "02-17", "tes": "TWK", "modul": "02", "kompetensi": "empat konsensus kebangsaan", "tingkat": "hots",
+      "soal": "Atasan hendak memakai Peraturan BPIP 4/2022 sebagai daftar butir perilaku pribadi untuk menghukum pegawai. Penilaian yang paling tepat adalah ...",
+      "opsi": { "A": "Tepat, sebab indikator itu merinci perilaku wajib setiap warga", "B": "Tepat, sebab indikator itu menggantikan seluruh ketentuan P4", "C": "Kurang tepat, sebab indikator itu belum berlaku sebagai aturan", "D": "Kurang tepat, sebab itu pedoman pembentukan kebijakan dan peraturan", "E": "Kurang tepat, sebab itu hanya ditujukan bagi lembaga pendidikan" },
+      "kunci": "D",
+      "alasan": { "A": "Indikator bukan butir perilaku pribadi.", "B": "Tidak diposisikan sebagai pengganti P4.", "C": "Berlaku sejak 26 Agustus 2022.", "D": "Benar. Sasarannya kebijakan dan peraturan.", "E": "Penggunanya lembaga negara, K/L, pemda, dan pemerintahan desa." },
+      "sumber": "Peraturan BPIP 4/2022 Pasal 2"
+    },
+    {
+      "id": "02-18", "tes": "TWK", "modul": "02", "kompetensi": "empat konsensus kebangsaan", "tingkat": "hots",
+      "soal": "Aturan jaminan sosial direvisi mengikuti kebutuhan masyarakat. Seorang pegawai menyimpulkan bahwa sila kelima ikut berubah. Penjelasan yang paling tepat adalah ...",
+      "opsi": { "A": "Yang berubah nilai instrumental, sedangkan nilai dasarnya tetap", "B": "Yang berubah nilai praksis, sedangkan nilai instrumentalnya tetap", "C": "Yang berubah nilai dasar, karena ideologi terbuka bersifat luwes", "D": "Yang berubah nilai dasar, karena aturan bagian dari sila kelima", "E": "Tidak ada yang berubah, karena seluruh tingkat nilai bersifat statis" },
+      "kunci": "A",
+      "alasan": { "A": "Benar. Norma penjabaran bersifat dinamis; nilai dasar statis.", "B": "Aturan adalah nilai instrumental, bukan praksis.", "C": "Keluwesan tidak mengubah nilai dasar.", "D": "Aturan adalah penjabaran, bukan nilai dasar.", "E": "Nilai instrumental bersifat dinamis." },
+      "sumber": "Keputusan Kepala BPIP 55/2024"
+    },
+    {
+      "id": "02-19", "tes": "TWK", "modul": "02", "kompetensi": "empat konsensus kebangsaan", "tingkat": "hots",
+      "soal": "Rina sudah berupaya menjadi pegawai yang baik dan ingin memperkuat penerapan sila kelima. Menurut contoh bagi ASN dari BPIP, tindakan yang paling sesuai adalah ...",
+      "opsi": { "A": "Beribadah dengan taat sesuai kepercayaannya", "B": "Ikut serta dalam kegiatan kemanusiaan", "C": "Menghormati keragaman suku dan budaya rekan", "D": "Menempuh dialog saat terjadi perbedaan", "E": "Membiasakan diri menjalani hidup sederhana" },
+      "kunci": "E",
+      "alasan": { "A": "Contoh sila pertama.", "B": "Contoh sila kedua.", "C": "Contoh sila ketiga.", "D": "Contoh sila keempat.", "E": "Benar. Hidup sederhana adalah contoh sila kelima." },
+      "sumber": "Keputusan Kepala BPIP 55/2024, contoh sila kelima"
+    },
+    {
+      "id": "02-20", "tes": "TWK", "modul": "02", "kompetensi": "empat konsensus kebangsaan", "tingkat": "hots",
+      "soal": "Pemerintah desa menyusun aturan setelah muncul keluhan tentang pengeras suara pada kegiatan ibadah. Rumusan yang paling sesuai dengan indikator sila pertama adalah ...",
+      "opsi": { "A": "Mendahulukan cara ibadah kelompok terbanyak demi ketertiban", "B": "Membebaskan kegiatan ibadah tanpa menimbang warga sekitar", "C": "Menjamin kebebasan beribadah selaras dengan hidup bermasyarakat", "D": "Menentukan boleh tidaknya beribadah lewat suara terbanyak warga", "E": "Membatasi kegiatan ibadah di ruang pribadi agar tidak berselisih" },
+      "kunci": "C",
+      "alasan": { "A": "Tidak menjamin kebebasan beribadah bagi semua.", "B": "Mengabaikan keselarasan dengan hidup bermasyarakat.", "C": "Benar. Memadukan dua unsur indikator sila pertama.", "D": "Kebebasan beribadah dijamin, bukan diputuskan lewat suara.", "E": "Membatasi kebebasan beribadah secara berlebihan." },
+      "sumber": "Peraturan BPIP 4/2022, lampiran"
+    }
+  ]
+}

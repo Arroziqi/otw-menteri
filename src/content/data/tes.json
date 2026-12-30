@@ -1,0 +1,5 @@
+{
+  "TWK": { "nama": "Tes Wawasan Kebangsaan", "kosong": "Materi dan latihan TWK belum ada." },
+  "TIU": { "nama": "Tes Intelegensia Umum", "kosong": "Materi dan latihan TIU belum ada." },
+  "TKP": { "nama": "Tes Karakteristik Pribadi", "catatan": "TKP tidak punya kunci resmi: nilai 1–5 tiap pilihan adalah rancangan situs ini.", "kosong": "Materi dan latihan TKP belum disusun. Bagian ini terisi setelah sumbernya diperiksa." }
+}

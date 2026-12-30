@@ -1,0 +1,166 @@
+{
+  "judul": "Modul 09 · Bela Negara",
+  "menit": 18,
+  "soal": [
+    {
+      "id": "09-01", "tes": "TWK", "modul": "09", "kompetensi": "bela negara", "tingkat": "dasar",
+      "soal": "Rumusan \"setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara\" terdapat dalam UUD 1945 ...",
+      "opsi": { "A": "Pasal 27 ayat (1)", "B": "Pasal 27 ayat (3)", "C": "Pasal 30 ayat (1)", "D": "Pasal 30 ayat (2)", "E": "Pasal 30 ayat (5)" },
+      "kunci": "B",
+      "alasan": { "A": "Bukan ayat yang memuat rumusan pembelaan negara.", "B": "Benar. Pasal 27 ayat (3) memakai frasa upaya pembelaan negara.", "C": "Pasal ini memakai frasa usaha pertahanan dan keamanan negara.", "D": "Mengatur sistem pertahanan dan keamanan rakyat semesta.", "E": "Mengatur pendelegasian pengaturan dengan undang-undang." },
+      "sumber": "UUD 1945 Pasal 27 ayat (3)"
+    },
+    {
+      "id": "09-02", "tes": "TWK", "modul": "09", "kompetensi": "bela negara", "tingkat": "dasar",
+      "soal": "Hari Bela Negara diperingati setiap 19 Desember. Peristiwa yang menjadi dasarnya adalah ...",
+      "opsi": { "A": "Penetapan UUD 1945 sebagai konstitusi negara", "B": "Pengesahan undang-undang tentang pertahanan negara", "C": "Pembentukan Tentara Nasional Indonesia sebagai alat negara", "D": "Terbentuknya Pemerintahan Darurat Republik Indonesia", "E": "Penetapan sistem pertahanan dan keamanan rakyat semesta" },
+      "kunci": "D",
+      "alasan": { "A": "Bukan dasar yang disebut Keppres 28/2006.", "B": "UU pertahanan negara bukan dasar peringatan ini.", "C": "Bukan peristiwa yang dirujuk Keppres.", "D": "Benar. PDRI terbentuk 19 Desember 1948.", "E": "Merupakan rumusan konstitusi, bukan peristiwa 19 Desember 1948." },
+      "sumber": "Keputusan Presiden Nomor 28 Tahun 2006"
+    },
+    {
+      "id": "09-03", "tes": "TWK", "modul": "09", "kompetensi": "bela negara", "tingkat": "dasar",
+      "soal": "Manakah yang termasuk lima nilai dasar Bela Negara menurut UU 23/2019?",
+      "opsi": { "A": "Setia pada Pancasila sebagai ideologi negara", "B": "Taat pada pemerintah sebagai pemegang kekuasaan", "C": "Menjunjung tinggi hukum dan hak asasi manusia", "D": "Mengutamakan musyawarah dalam mengambil keputusan", "E": "Menghargai keberagaman suku, agama, dan budaya" },
+      "kunci": "A",
+      "alasan": { "A": "Benar. Termasuk lima nilai dasar.", "B": "Tidak termasuk; kesetiaan yang disebut adalah pada Pancasila.", "C": "Sikap baik, tetapi bukan salah satu lima nilai dasar.", "D": "Tidak disebut dalam lima nilai dasar.", "E": "Tidak disebut dalam lima nilai dasar." },
+      "sumber": "UU 23/2019 Pasal 7 ayat (3)"
+    },
+    {
+      "id": "09-04", "tes": "TWK", "modul": "09", "kompetensi": "bela negara", "tingkat": "dasar",
+      "soal": "Komponen Utama dalam pertahanan negara menurut UU 23/2019 adalah ...",
+      "opsi": { "A": "TNI dan Polri yang siap melaksanakan tugas keamanan", "B": "TNI dan warga negara yang sudah mengikuti pelatihan", "C": "Sumber daya nasional yang disiapkan untuk mobilisasi", "D": "Kementerian dan lembaga yang membidangi pertahanan", "E": "TNI yang siap digunakan untuk tugas pertahanan" },
+      "kunci": "E",
+      "alasan": { "A": "TNI dan Polri disebut kekuatan utama di Pasal 30 ayat (2) UUD, bukan definisi Komponen Utama.", "B": "Warga terlatih bukan bagian definisi Komponen Utama.", "C": "Ini definisi Komponen Cadangan.", "D": "Bukan definisi Komponen Utama.", "E": "Benar. Komponen Utama adalah TNI yang siap digunakan untuk tugas pertahanan." },
+      "sumber": "UU 23/2019 Pasal 1"
+    },
+    {
+      "id": "09-05", "tes": "TWK", "modul": "09", "kompetensi": "bela negara", "tingkat": "dasar",
+      "soal": "Mobilisasi menurut UU 23/2019 dinyatakan oleh ...",
+      "opsi": { "A": "Menteri Pertahanan dengan persetujuan Presiden", "B": "Panglima TNI dengan persetujuan Menteri Pertahanan", "C": "Presiden dengan persetujuan Dewan Perwakilan Rakyat", "D": "Presiden dengan persetujuan Majelis Permusyawaratan Rakyat", "E": "Dewan Perwakilan Rakyat atas usul Menteri Pertahanan" },
+      "kunci": "C",
+      "alasan": { "A": "Menteri bukan pihak yang menyatakan mobilisasi.", "B": "Panglima TNI tidak menyatakan mobilisasi.", "C": "Benar. Pada saat darurat militer atau perang.", "D": "Persetujuan diberikan DPR, bukan MPR.", "E": "DPR menyetujui, bukan menyatakan." },
+      "sumber": "UU 23/2019 Pasal 63"
+    },
+    {
+      "id": "09-06", "tes": "TWK", "modul": "09", "kompetensi": "bela negara", "tingkat": "aplikasi",
+      "soal": "Seorang guru ingin menjalankan bela negara tanpa menjadi prajurit. Ia mengajar sungguh-sungguh dan membimbing siswa mengenali berita bohong. Menurut UU 3/2002, perannya paling tepat digolongkan sebagai ...",
+      "opsi": { "A": "Pengabdian sesuai dengan profesi", "B": "Pendidikan kewarganegaraan bagi dirinya", "C": "Pelatihan dasar kemiliteran secara wajib", "D": "Pengabdian sebagai prajurit secara sukarela", "E": "Pengerahan komponen cadangan melalui mobilisasi" },
+      "kunci": "A",
+      "alasan": { "A": "Benar. Ia berkontribusi melalui pekerjaannya sebagai guru.", "B": "Pendidikan kewarganegaraan adalah bentuk tersendiri; yang ditanyakan peran profesinya.", "C": "Tidak ada unsur kemiliteran.", "D": "Ia tidak menjadi prajurit TNI.", "E": "Mobilisasi hanya saat darurat militer atau perang." },
+      "sumber": "UU 3/2002 Pasal 9 ayat (2)"
+    },
+    {
+      "id": "09-07", "tes": "TWK", "modul": "09", "kompetensi": "bela negara", "tingkat": "aplikasi",
+      "soal": "Dina, 22 tahun, sehat dan tidak punya catatan kriminal, ditanya temannya apakah ia harus masuk Komponen Cadangan. Jawaban yang paling tepat adalah ...",
+      "opsi": { "A": "Harus, karena usianya berada pada rentang yang disyaratkan", "B": "Harus, karena setiap warga negara wajib membela negara", "C": "Tidak harus, tetapi ia berhak mendaftar secara sukarela", "D": "Tidak boleh, karena Komponen Cadangan hanya untuk prajurit", "E": "Tidak boleh, sebelum Presiden menyatakan mobilisasi" },
+      "kunci": "C",
+      "alasan": { "A": "Memenuhi syarat usia tidak menimbulkan keharusan mendaftar.", "B": "Kewajiban pembelaan negara tidak berarti wajib masuk Komcad.", "C": "Benar. Keikutsertaan warga negara sukarela dan mendaftar adalah hak.", "D": "Warga negara dapat menjadi Komcad.", "E": "Pendaftaran tidak menunggu mobilisasi." },
+      "sumber": "UU 23/2019 Pasal 6 ayat (3), Pasal 28, Pasal 33"
+    },
+    {
+      "id": "09-08", "tes": "TWK", "modul": "09", "kompetensi": "bela negara", "tingkat": "aplikasi",
+      "soal": "Pemerintah menetapkan suatu wabah sebagai ancaman nonmiliter. Menurut UU 3/2002, unsur utama untuk menghadapinya adalah ...",
+      "opsi": { "A": "TNI, didukung komponen cadangan dan pendukung", "B": "TNI dan Polri, didukung rakyat sebagai pendukung", "C": "Komponen cadangan yang dikerahkan lewat mobilisasi", "D": "Kementerian yang membidangi pertahanan negara", "E": "Lembaga pemerintah di luar bidang pertahanan" },
+      "kunci": "E",
+      "alasan": { "A": "Susunan ini untuk ancaman militer.", "B": "Rumusan Pasal 30 ayat (2) UUD, bukan unsur utama menurut Pasal 7 ayat (3).", "C": "Mobilisasi terkait darurat militer atau perang.", "D": "Unsur utama justru dari luar bidang pertahanan.", "E": "Benar. Sesuai bentuk dan sifat ancaman." },
+      "sumber": "UU 3/2002 Pasal 7 ayat (3)"
+    },
+    {
+      "id": "09-09", "tes": "TWK", "modul": "09", "kompetensi": "bela negara", "tingkat": "aplikasi",
+      "soal": "Raka menjadi relawan di lokasi banjir selama dua minggu. Ia memakai waktu cutinya, menanggung ongkos sendiri, dan tidak meminta imbalan. Nilai dasar bela negara yang paling menonjol adalah ...",
+      "opsi": { "A": "Cinta tanah air", "B": "Rela berkorban untuk bangsa dan negara", "C": "Sadar berbangsa dan bernegara", "D": "Kemampuan awal Bela Negara", "E": "Setia pada Pancasila sebagai ideologi negara" },
+      "kunci": "B",
+      "alasan": { "A": "Ada unsur cinta tanah air, tetapi yang ditekankan adalah pengorbanan.", "B": "Benar. Waktu dan biaya dikorbankan tanpa imbalan.", "C": "Lebih terkait pelaksanaan hak dan kewajiban sebagai warga negara.", "D": "Lebih terkait bekal diri seperti disiplin dan kebugaran.", "E": "Kasus tidak menyangkut ancaman terhadap ideologi." },
+      "sumber": "UU 23/2019 Pasal 7 ayat (3); penerapan contoh untuk latihan"
+    },
+    {
+      "id": "09-10", "tes": "TWK", "modul": "09", "kompetensi": "bela negara", "tingkat": "aplikasi",
+      "soal": "Sebuah instansi ingin menyelenggarakan Pembinaan Kesadaran Bela Negara bagi pegawainya. Berdasarkan UU 23/2019, pernyataan yang tepat adalah ...",
+      "opsi": { "A": "Tidak dapat, karena pembinaan hanya untuk lingkup pendidikan", "B": "Tidak dapat, karena pembinaan hanya untuk calon prajurit TNI", "C": "Dapat, tetapi hanya pada saat negara dalam keadaan darurat", "D": "Dapat, karena lingkup pekerjaan termasuk sasaran pembinaan", "E": "Dapat, asalkan semua pegawai mendaftar Komponen Cadangan" },
+      "kunci": "D",
+      "alasan": { "A": "Lingkupnya juga masyarakat dan pekerjaan.", "B": "Pembinaan bukan khusus calon prajurit.", "C": "Tidak disyaratkan keadaan darurat.", "D": "Benar. Lingkupnya pendidikan, masyarakat, dan pekerjaan.", "E": "Pendaftaran Komcad sukarela dan bukan syarat pembinaan." },
+      "sumber": "UU 23/2019 Pasal 7 ayat (2)"
+    },
+    {
+      "id": "09-11", "tes": "TWK", "modul": "09", "kompetensi": "bela negara", "tingkat": "aplikasi",
+      "soal": "Dalam keadaan perang dan setelah mobilisasi dinyatakan, pemerintah hendak memobilisasi suatu unsur Komponen Pendukung. Langkah yang sesuai UU 23/2019 adalah ...",
+      "opsi": { "A": "Langsung memobilisasinya sebagai Komponen Pendukung", "B": "Menggabungkannya menjadi bagian dari Komponen Utama", "C": "Meminta unsur tersebut mendaftar sebagai prajurit TNI", "D": "Menyerahkannya kepada Polri sebagai kekuatan utama", "E": "Menaikkan dulu statusnya menjadi Komponen Cadangan" },
+      "kunci": "E",
+      "alasan": { "A": "Mobilisasi dikenakan pada Komcad.", "B": "Komponen Utama adalah TNI.", "C": "Bukan mekanisme yang diatur untuk mobilisasi.", "D": "Tidak diatur demikian.", "E": "Benar. Komponen Pendukung yang dimobilisasi harus dinaikkan statusnya menjadi Komcad." },
+      "sumber": "UU 23/2019 Pasal 64"
+    },
+    {
+      "id": "09-12", "tes": "TWK", "modul": "09", "kompetensi": "bela negara", "tingkat": "aplikasi",
+      "soal": "Sekelompok orang mengajak Sari mendukung gerakan mengganti ideologi negara dengan imbalan uang. Sari menolak dan menjelaskan alasannya kepada teman-temannya. Nilai dasar yang paling tepat adalah ...",
+      "opsi": { "A": "Rela berkorban untuk bangsa dan negara", "B": "Setia pada Pancasila sebagai ideologi negara", "C": "Sadar berbangsa dan bernegara", "D": "Kemampuan awal Bela Negara", "E": "Cinta tanah air" },
+      "kunci": "B",
+      "alasan": { "A": "Menolak uang tampak sebagai pengorbanan, tetapi inti kasusnya ideologi.", "B": "Benar. Yang dipertahankan adalah Pancasila sebagai ideologi negara.", "C": "Relevan secara umum, tetapi kurang spesifik.", "D": "Tidak berkaitan dengan bekal kemampuan diri.", "E": "Relevan secara umum, tetapi kurang spesifik." },
+      "sumber": "UU 23/2019 Pasal 7 ayat (3); penerapan contoh untuk latihan"
+    },
+    {
+      "id": "09-13", "tes": "TWK", "modul": "09", "kompetensi": "bela negara", "tingkat": "hots",
+      "soal": "Dalam diskusi, Andi berkata: \"Menurut UU 23/2019, Polri termasuk Komponen Utama, sebab UUD 1945 menyebutnya kekuatan utama.\" Tanggapan yang paling tepat adalah ...",
+      "opsi": { "A": "Benar, sebab istilah dalam UUD dan UU tersebut pasti sama artinya", "B": "Benar, sebab Polri menjaga keamanan dan menegakkan hukum", "C": "Salah, sebab UUD 1945 hanya menyebut TNI sebagai kekuatan utama", "D": "Salah, sebab Komponen Utama dalam UU tersebut hanya TNI", "E": "Salah, sebab Polri digolongkan sebagai kekuatan pendukung" },
+      "kunci": "D",
+      "alasan": { "A": "Dua rumusan itu berbeda konteks.", "B": "Tugas Polri tidak membuatnya menjadi Komponen Utama.", "C": "Pasal 30 ayat (2) menyebut TNI dan Polri.", "D": "Benar. Komponen Utama adalah TNI, walaupun UUD menyebut TNI dan Polri kekuatan utama sistem pertahanan dan keamanan.", "E": "Kekuatan pendukung menurut UUD adalah rakyat." },
+      "sumber": "UU 23/2019 Pasal 1; UUD 1945 Pasal 30 ayat (2)"
+    },
+    {
+      "id": "09-14", "tes": "TWK", "modul": "09", "kompetensi": "bela negara", "tingkat": "hots",
+      "soal": "Bayu anggota Komponen Cadangan. Saat perang, mobilisasi dinyatakan secara sah dan ia termasuk yang dipanggil. Ia menolak dengan alasan dulu mendaftar secara sukarela. Penilaian yang paling tepat adalah ...",
+      "opsi": { "A": "Dapat dibenarkan, sebab sifat sukarela berlaku pada setiap tahap", "B": "Dapat dibenarkan, sebab bela negara bisa diganti pengabdian profesi", "C": "Tidak dapat dibenarkan, sebab anggota yang dimobilisasi berkewajiban", "D": "Tidak dapat dibenarkan, sebab pendaftarannya dulu bersifat wajib", "E": "Tidak dapat dibenarkan, sebab ia otomatis menjadi Komponen Utama" },
+      "kunci": "C",
+      "alasan": { "A": "Sukarela menyangkut keikutsertaan; saat dimobilisasi timbul kewajiban.", "B": "Pengabdian profesi tidak menghapus kewajiban anggota Komcad yang dimobilisasi.", "C": "Benar. Pasal 6 ayat (4) memuat kewajiban anggota Komcad yang dimobilisasi.", "D": "Pendaftaran Komcad sukarela.", "E": "Komponen Utama adalah TNI; anggota Komcad memperkuatnya." },
+      "sumber": "UU 23/2019 Pasal 6 ayat (4), Pasal 28, Pasal 64"
+    },
+    {
+      "id": "09-15", "tes": "TWK", "modul": "09", "kompetensi": "bela negara", "tingkat": "hots",
+      "soal": "Pada masa damai, seorang pejabat mengusulkan mobilisasi Komponen Cadangan untuk menambah tenaga pada acara kenegaraan, dengan persetujuan DPR. Usul ini tidak tepat terutama karena ...",
+      "opsi": { "A": "Mobilisasi dinyatakan saat darurat militer atau perang", "B": "Mobilisasi cukup dinyatakan Presiden tanpa persetujuan DPR", "C": "Mobilisasi hanya dikenakan pada Komponen Pendukung", "D": "Komponen Cadangan hanya terdiri atas sumber daya alam", "E": "Komponen Cadangan hanya dipakai untuk ancaman nonmiliter" },
+      "kunci": "A",
+      "alasan": { "A": "Benar. Syarat keadaannya tidak terpenuhi.", "B": "Persetujuan DPR justru diperlukan.", "C": "Mobilisasi dikenakan pada Komcad.", "D": "Komcad juga mencakup warga negara, sumber daya buatan, serta sarana prasarana.", "E": "Kewajiban Komcad yang dimobilisasi menyangkut ancaman militer dan hibrida." },
+      "sumber": "UU 23/2019 Pasal 63"
+    },
+    {
+      "id": "09-16", "tes": "TWK", "modul": "09", "kompetensi": "bela negara", "tingkat": "hots",
+      "soal": "Penyuluh narkoba di sebuah lembaga pemerintah nonpertahanan berkata bahwa pekerjaannya bukan bela negara karena ia tidak memanggul senjata. Sanggahan yang paling kuat adalah ...",
+      "opsi": { "A": "Semua pegawai pemerintah otomatis anggota Komponen Cadangan", "B": "Narkoba harus ditangani TNI sehingga ia membantu tugas prajurit", "C": "Bela negara hanya soal tekad sehingga tindakan tidak diperlukan", "D": "Narkoba termasuk wujud ancaman dan profesi adalah jalur bela negara", "E": "Ia sudah menjalankan pelatihan dasar kemiliteran melalui pekerjaannya" },
+      "kunci": "D",
+      "alasan": { "A": "Komcad bersifat sukarela, tidak otomatis.", "B": "Tidak ada ketentuan bahwa narkoba harus ditangani TNI.", "C": "Definisi bela negara mencakup tindakan.", "D": "Benar. Narkoba disebut sebagai wujud ancaman, dan pengabdian sesuai profesi termasuk penyelenggaraan bela negara.", "E": "Pekerjaan penyuluhan bukan pelatihan kemiliteran." },
+      "sumber": "UU 23/2019 Pasal 4; UU 3/2002 Pasal 9 ayat (2)"
+    },
+    {
+      "id": "09-17", "tes": "TWK", "modul": "09", "kompetensi": "bela negara", "tingkat": "hots",
+      "soal": "Kepala daerah meminta bantuan TNI menanggulangi bencana. Warga bertanya apakah itu di luar tugas TNI karena tidak ada perang. Penjelasan yang paling tepat adalah ...",
+      "opsi": { "A": "Tugas itu termasuk operasi militer selain perang", "B": "Tugas itu termasuk operasi militer untuk perang", "C": "Tugas itu baru sah setelah mobilisasi dinyatakan", "D": "Tugas itu hanya boleh dilakukan Komponen Cadangan", "E": "Tugas itu hanya menjadi urusan Polri sebagai penjaga ketertiban" },
+      "kunci": "A",
+      "alasan": { "A": "Benar. Menanggulangi bencana dan membantu pemerintah daerah termasuk OMSP.", "B": "Tidak ada keadaan perang dalam kasus.", "C": "OMSP ini tidak bergantung pada mobilisasi.", "D": "TNI berwenang menjalankannya.", "E": "Tugas bencana juga termasuk tugas TNI." },
+      "sumber": "UU 34/2004 sebagaimana diubah UU 3/2025 Pasal 7 ayat (2) huruf b"
+    },
+    {
+      "id": "09-18", "tes": "TWK", "modul": "09", "kompetensi": "bela negara", "tingkat": "hots",
+      "soal": "Seorang perwira TNI aktif ditawari jabatan sipil pada lembaga yang tidak termasuk daftar kementerian/lembaga dalam Pasal 47 UU TNI. Agar dapat menerimanya, ia harus ...",
+      "opsi": { "A": "Memperoleh izin dari atasan langsungnya terlebih dahulu", "B": "Dipindahkan dahulu ke dalam Komponen Cadangan", "C": "Menunggu negara dinyatakan dalam keadaan darurat militer", "D": "Merangkap jabatan tersebut tanpa meninggalkan dinas aktif", "E": "Mengundurkan diri atau pensiun dari dinas keprajuritan" },
+      "kunci": "E",
+      "alasan": { "A": "Izin atasan tidak cukup.", "B": "Bukan mekanisme yang diatur.", "C": "Tidak berkaitan dengan jabatan sipil.", "D": "Rangkap hanya mungkin pada lembaga tertentu dalam daftar.", "E": "Benar. Jabatan sipil lain hanya setelah mundur atau pensiun." },
+      "sumber": "UU 34/2004 sebagaimana diubah UU 3/2025 Pasal 47"
+    },
+    {
+      "id": "09-19", "tes": "TWK", "modul": "09", "kompetensi": "bela negara", "tingkat": "hots",
+      "soal": "Sebuah kantor memperingati Hari Bela Negara. Panitia menulis: \"19 Desember adalah hari libur untuk mengenang PDRI yang mengisi kekosongan kepemimpinan pemerintahan.\" Koreksi yang tepat adalah ...",
+      "opsi": { "A": "Tanggal peringatannya seharusnya 18 Desember", "B": "Peristiwanya adalah pengesahan undang-undang pertahanan", "C": "Hari tersebut diperingati tetapi bukan hari libur", "D": "PDRI dibentuk untuk mengisi kekosongan anggaran negara", "E": "Peringatannya hanya ditetapkan untuk lingkungan TNI" },
+      "kunci": "C",
+      "alasan": { "A": "18 Desember 2006 adalah tanggal penetapan Keppres, bukan hari peringatan.", "B": "Dasarnya terbentuknya PDRI.", "C": "Benar. Keppres menyatakan hari itu bukan hari libur.", "D": "Yang diisi adalah kekosongan kepemimpinan pemerintahan.", "E": "Bukan pembatasan yang ada dalam ketentuan." },
+      "sumber": "Keputusan Presiden Nomor 28 Tahun 2006"
+    },
+    {
+      "id": "09-20", "tes": "TWK", "modul": "09", "kompetensi": "bela negara", "tingkat": "hots",
+      "soal": "Seorang pemuda berkata: \"Hak saya dalam bela negara hanya mendaftar menjadi tentara.\" Berdasarkan UU 23/2019, koreksi yang paling lengkap adalah ...",
+      "opsi": { "A": "Haknya juga mencakup menyatakan mobilisasi saat negara dalam perang", "B": "Haknya juga mencakup pendidikan kewarganegaraan dan mendaftar Komcad", "C": "Haknya hanya pendidikan kewarganegaraan, sedangkan lainnya kewajiban", "D": "Haknya hanya mendaftar Komcad karena menjadi tentara adalah wajib", "E": "Haknya juga mencakup menjadi Komponen Utama tanpa menjadi tentara" },
+      "kunci": "B",
+      "alasan": { "A": "Mobilisasi dinyatakan Presiden dengan persetujuan DPR.", "B": "Benar. Tiga hak: pendidikan kewarganegaraan, mendaftar calon anggota TNI, dan mendaftar calon Komcad.", "C": "Mendaftar TNI dan Komcad juga hak.", "D": "Mendaftar calon anggota TNI adalah hak.", "E": "Komponen Utama adalah TNI." },
+      "sumber": "UU 23/2019 Pasal 6 ayat (3)"
+    }
+  ]
+}

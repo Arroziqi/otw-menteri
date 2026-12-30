@@ -1,0 +1,366 @@
+{
+ "judul": "Latihan TKP Jejaring Kerja (nilai 1-5 rancangan penyusun)",
+ "menit": 16,
+ "soal": [
+  {"id": "23-01", "tes": "TKP", "modul": "23", "kompetensi": "jejaring kerja", "tingkat": "dasar",
+   "soal": "Pekerjaan Anda sudah selesai, sedangkan rekan satu tim tampak kewalahan menjelang tenggat. Tindakan Anda ...",
+   "opsi": {
+    "A": "Menunggu sampai rekan itu meminta bantuan agar tidak dianggap mencampuri tugasnya.",
+    "B": "Mengambil alih sebagian pekerjaannya tanpa banyak bicara supaya cepat selesai.",
+    "C": "Menawarkan bantuan, menyepakati bagian yang Anda kerjakan, dan menyelesaikannya bersama.",
+    "D": "Menyampaikan kepada ketua tim bahwa rekan tersebut kelihatannya tidak akan selesai tepat waktu.",
+    "E": "Memberi beberapa saran cara kerja yang menurut Anda lebih cepat, lalu kembali ke meja."
+   },
+   "nilai": {"A": 1, "B": 4, "C": 5, "D": 2, "E": 3},
+   "alasan": {
+    "A": "Nilai 1. Pasif, padahal tujuan tim sedang terancam.",
+    "B": "Nilai 4. Membantu, tetapi tanpa kesepakatan peran.",
+    "C": "Nilai 5. Kolaboratif dengan peran yang jelas.",
+    "D": "Nilai 2. Melaporkan tanpa mencoba membantu.",
+    "E": "Nilai 3. Berbagi pengetahuan, tetapi bantuan nyatanya terbatas."
+   },
+   "sumber": "PermenPANRB 38/2017 (Kerjasama level 2)"},
+  {"id": "23-02", "tes": "TKP", "modul": "23", "kompetensi": "jejaring kerja", "tingkat": "dasar",
+   "soal": "Dalam rapat, tim memutuskan cara kerja yang berbeda dari usulan Anda. Tindakan Anda ...",
+   "opsi": {
+    "A": "Menjalankan keputusan itu sebatas bagian yang secara langsung ditugaskan kepada Anda.",
+    "B": "Terus mengangkat usulan Anda pada setiap pertemuan sampai tim mempertimbangkannya kembali.",
+    "C": "Menjalankan keputusan sambil diam-diam memakai cara Anda pada bagian yang Anda pegang.",
+    "D": "Menjalankan keputusan itu dengan sungguh-sungguh dan membantu rekan yang membutuhkan.",
+    "E": "Mendukung keputusan, menyumbang pada pelaksanaannya, dan memberi masukan saat evaluasi."
+   },
+   "nilai": {"A": 3, "B": 2, "C": 1, "D": 4, "E": 5},
+   "alasan": {
+    "A": "Nilai 3. Patuh, tetapi peran aktif minimal.",
+    "B": "Nilai 2. Menghambat keputusan yang sudah diambil.",
+    "C": "Nilai 1. Merusak kesepakatan dan kepercayaan tim.",
+    "D": "Nilai 4. Dukungan nyata, tetapi masukan tidak disalurkan.",
+    "E": "Nilai 5. Mendukung tim dan tetap berkontribusi memperbaiki."
+   },
+   "sumber": "PermenPANRB 38/2017 (Kerjasama level 1)"},
+  {"id": "23-03", "tes": "TKP", "modul": "23", "kompetensi": "jejaring kerja", "tingkat": "dasar",
+   "soal": "Anda baru bergabung di sebuah unit yang sering bekerja sama dengan bagian lain. Tindakan Anda ...",
+   "opsi": {
+    "A": "Mempelajari prosedur unit dahulu dan menghubungi bagian lain kalau ada kebutuhan.",
+    "B": "Berkenalan dengan rekan dan bagian terkait, mempelajari peran mereka, dan mencatat kontaknya.",
+    "C": "Berkenalan dengan rekan satu unit dan mengikuti cara mereka berhubungan dengan bagian lain.",
+    "D": "Meminta rekan senior tetap menjadi penghubung Anda setiap kali urusan melibatkan bagian lain.",
+    "E": "Fokus pada tugas pribadi sampai dipercaya menangani urusan lintas bagian."
+   },
+   "nilai": {"A": 3, "B": 5, "C": 4, "D": 2, "E": 1},
+   "alasan": {
+    "A": "Nilai 3. Fungsional, tetapi hubungan belum dibangun.",
+    "B": "Nilai 5. Proaktif membangun jejaring dan memahami peran.",
+    "C": "Nilai 4. Membangun hubungan, tetapi baru di dalam unit.",
+    "D": "Nilai 2. Bergantung pada orang lain.",
+    "E": "Nilai 1. Menutup diri dari kolaborasi."
+   },
+   "sumber": "Kisi-kisi Kepmen PANRB 674/2026; PermenPANRB 38/2017"},
+  {"id": "23-04", "tes": "TKP", "modul": "23", "kompetensi": "jejaring kerja", "tingkat": "dasar",
+   "soal": "Anda menemukan informasi yang akan sangat membantu pekerjaan unit lain. Tindakan Anda ...",
+   "opsi": {
+    "A": "Memastikan boleh dibagikan, meneruskannya ke pihak yang tepat, dan menawarkan diskusi.",
+    "B": "Menyimpannya sampai unit itu bertanya agar tidak dianggap mencampuri urusan mereka.",
+    "C": "Membagikannya di grup besar pegawai agar siapa pun yang berkepentingan dapat memakainya.",
+    "D": "Meneruskannya kepada rekan di unit tersebut melalui pesan pribadi tanpa penjelasan.",
+    "E": "Menyampaikannya kepada atasan Anda agar diteruskan bila dianggap perlu."
+   },
+   "nilai": {"A": 5, "B": 1, "C": 2, "D": 3, "E": 4},
+   "alasan": {
+    "A": "Nilai 5. Berbagi informasi relevan secara tepat dan aman.",
+    "B": "Nilai 1. Informasi ditahan.",
+    "C": "Nilai 2. Penyebaran luas tanpa memeriksa kelayakan.",
+    "D": "Nilai 3. Sampai ke pihaknya, tetapi tanpa konteks.",
+    "E": "Nilai 4. Lewat jalur yang wajar, tetapi tidak proaktif mengawal."
+   },
+   "sumber": "PermenPANRB 38/2017 (Kerjasama level 2); SE PANRB 20/2021"},
+  {"id": "23-05", "tes": "TKP", "modul": "23", "kompetensi": "jejaring kerja", "tingkat": "dasar",
+   "soal": "Seorang anggota tim yang pendiam hampir tidak pernah menyampaikan pendapat dalam diskusi. Anda memimpin diskusi itu. Tindakan Anda ...",
+   "opsi": {
+    "A": "Membiarkannya karena setiap orang bebas memilih ingin berbicara atau tidak.",
+    "B": "Menunjuknya secara langsung di tengah rapat agar ia segera mengemukakan pendapat.",
+    "C": "Mengajak semua anggota berpendapat secara terbuka sebelum keputusan diambil.",
+    "D": "Memberinya ruang aman, meminta pandangannya sesuai keahlian, dan memakai masukannya.",
+    "E": "Meminta masukannya secara tertulis setelah rapat bila ia merasa ada yang perlu disampaikan."
+   },
+   "nilai": {"A": 1, "B": 2, "C": 4, "D": 5, "E": 3},
+   "alasan": {
+    "A": "Nilai 1. Potensi kontribusi diabaikan.",
+    "B": "Nilai 2. Memaksa dan dapat membuatnya makin tertutup.",
+    "C": "Nilai 4. Membuka ruang, tetapi belum menyesuaikan dengan kebutuhannya.",
+    "D": "Nilai 5. Mendorong peran aktif dan menghargai keahlian.",
+    "E": "Nilai 3. Ada saluran, tetapi setelah diskusi dan bersifat opsional."
+   },
+   "sumber": "PermenPANRB 38/2017; SE PANRB 20/2021 (Kolaboratif)"},
+  {"id": "23-06", "tes": "TKP", "modul": "23", "kompetensi": "jejaring kerja", "tingkat": "aplikasi",
+   "soal": "Unit lain berulang kali terlambat mengirim data yang Anda perlukan untuk laporan bersama. Tindakan Anda ...",
+   "opsi": {
+    "A": "Melaporkan keterlambatan itu kepada atasan agar unit tersebut mendapat teguran resmi.",
+    "B": "Mengirim surat pengingat resmi setiap kali tenggat pengiriman data hampir tiba.",
+    "C": "Mengumpulkan sendiri data tersebut dari sumber lain supaya tidak bergantung pada mereka.",
+    "D": "Menghubungi penanggung jawabnya, menanyakan kendala, dan meminta tanggal pengiriman yang pasti.",
+    "E": "Menemui mereka, memahami kendala, menyepakati jadwal dan format, lalu memantau bersama."
+   },
+   "nilai": {"A": 2, "B": 3, "C": 1, "D": 4, "E": 5},
+   "alasan": {
+    "A": "Nilai 2. Eskalasi sebelum mencoba menyelesaikan bersama.",
+    "B": "Nilai 3. Mengingatkan secara formal, tetapi penyebab tidak digali.",
+    "C": "Nilai 1. Meninggalkan kerja sama dan berisiko memakai data yang tidak sah.",
+    "D": "Nilai 4. Komunikatif, tetapi belum membuat kesepakatan yang mencegah terulang.",
+    "E": "Nilai 5. Menyelesaikan akar dan memelihara kerja sama."
+   },
+   "sumber": "Kisi-kisi Kepmen PANRB 674/2026; PermenPANRB 38/2017"},
+  {"id": "23-07", "tes": "TKP", "modul": "23", "kompetensi": "jejaring kerja", "tingkat": "aplikasi",
+   "soal": "Komunitas setempat menawarkan bantuan untuk menyosialisasikan program kantor Anda. Tindakan Anda ...",
+   "opsi": {
+    "A": "Menyambut tawaran, membahas peran masing-masing, dan mengajukannya untuk persetujuan resmi.",
+    "B": "Menyetujui tawaran itu saat itu juga agar semangat komunitas tidak keburu surut.",
+    "C": "Meminta mereka menyerahkan proposal tertulis ke bagian persuratan untuk diproses.",
+    "D": "Menyambut baik tawaran itu dan meneruskannya kepada atasan untuk dipertimbangkan.",
+    "E": "Menyampaikan bahwa sosialisasi sudah menjadi tugas internal yang dikerjakan kantor."
+   },
+   "nilai": {"A": 5, "B": 2, "C": 3, "D": 4, "E": 1},
+   "alasan": {
+    "A": "Nilai 5. Membangun kolaborasi eksternal dalam batas wewenang.",
+    "B": "Nilai 2. Mengikat kerja sama tanpa persetujuan.",
+    "C": "Nilai 3. Tertib, tetapi pasif terhadap mitra.",
+    "D": "Nilai 4. Benar jalurnya, tetapi peran belum digali.",
+    "E": "Nilai 1. Menutup peluang peran aktif pihak luar."
+   },
+   "sumber": "UU 25/2009 Pasal 17; kisi-kisi Kepmen PANRB 674/2026"},
+  {"id": "23-08", "tes": "TKP", "modul": "23", "kompetensi": "jejaring kerja", "tingkat": "aplikasi",
+   "soal": "Dua rekan dalam tim Anda berselisih soal pembagian tugas sehingga pekerjaan bersama tertunda. Tindakan Anda ...",
+   "opsi": {
+    "A": "Mengerjakan bagian yang diperdebatkan sendiri agar perselisihan tidak menghambat hasil.",
+    "B": "Menyarankan mereka menyelesaikannya berdua di luar jam kerja agar tim tidak terganggu.",
+    "C": "Meneruskan persoalan itu kepada atasan supaya pembagian tugas diputuskan olehnya.",
+    "D": "Mengajak keduanya bicara, menggali kepentingan masing-masing, dan menyepakati peran.",
+    "E": "Mengusulkan pembagian tugas yang menurut Anda adil dan meminta keduanya menerimanya."
+   },
+   "nilai": {"A": 2, "B": 1, "C": 3, "D": 5, "E": 4},
+   "alasan": {
+    "A": "Nilai 2. Menutupi konflik dan menambah beban sendiri.",
+    "B": "Nilai 1. Masalah tim dianggap urusan pribadi.",
+    "C": "Nilai 3. Selesai secara formal tanpa upaya tim.",
+    "D": "Nilai 5. Memfasilitasi kepentingan berbeda sampai ada kesepakatan.",
+    "E": "Nilai 4. Ada solusi, tetapi kurang melibatkan mereka."
+   },
+   "sumber": "PermenPANRB 38/2017 (Kerjasama)"},
+  {"id": "23-09", "tes": "TKP", "modul": "23", "kompetensi": "jejaring kerja", "tingkat": "aplikasi",
+   "soal": "Anda diminta mengoordinasikan kegiatan yang melibatkan tiga unit dengan kesibukan berbeda. Tindakan Anda ...",
+   "opsi": {
+    "A": "Mengadakan rapat bersama untuk menjelaskan kegiatan dan meminta setiap unit membantu.",
+    "B": "Menyusun rencana lengkap sendiri lalu mengirimkannya kepada ketiga unit untuk dijalankan.",
+    "C": "Menyepakati tujuan, peran, jadwal, dan cara pemantauan bersama wakil ketiga unit.",
+    "D": "Mengumpulkan jadwal setiap unit, menyusun rencana, lalu meminta tanggapan sebelum ditetapkan.",
+    "E": "Meminta pimpinan menerbitkan surat tugas agar setiap unit wajib ikut serta."
+   },
+   "nilai": {"A": 3, "B": 1, "C": 5, "D": 4, "E": 2},
+   "alasan": {
+    "A": "Nilai 3. Pelibatan ada, tetapi peran belum jelas.",
+    "B": "Nilai 1. Tidak ada ruang kontribusi.",
+    "C": "Nilai 5. Semua unit berperan aktif dengan pemantauan.",
+    "D": "Nilai 4. Mempertimbangkan masukan, tetapi rencana tidak disusun bersama.",
+    "E": "Nilai 2. Mengandalkan paksaan formal, bukan membangun komitmen."
+   },
+   "sumber": "PermenPANRB 38/2017; SE PANRB 20/2021 (Kolaboratif)"},
+  {"id": "23-10", "tes": "TKP", "modul": "23", "kompetensi": "jejaring kerja", "tingkat": "aplikasi",
+   "soal": "Kontak di instansi mitra yang selama ini lancar berkoordinasi dengan unit Anda akan berganti. Tindakan Anda ...",
+   "opsi": {
+    "A": "Menunggu pejabat pengganti menghubungi unit Anda saat ada urusan yang perlu dibahas.",
+    "B": "Meminta kontak lama berkenalan dengan pengganti, mencatat kesepakatan, dan menemui pengganti.",
+    "C": "Mengirim ucapan selamat bertugas kepada pengganti melalui pesan singkat resmi.",
+    "D": "Tetap menghubungi kontak lama untuk urusan penting karena ia sudah memahami pekerjaan.",
+    "E": "Meminta nama pengganti dan mengirimkan berkas kerja sama yang masih berjalan beserta penjelasan singkatnya kepada dia."
+   },
+   "nilai": {"A": 1, "B": 5, "C": 3, "D": 2, "E": 4},
+   "alasan": {
+    "A": "Nilai 1. Pemeliharaan hubungan diabaikan.",
+    "B": "Nilai 5. Memelihara jejaring dan kesinambungan.",
+    "C": "Nilai 3. Menyapa, tetapi substansi belum tersambung.",
+    "D": "Nilai 2. Melewati pejabat yang kini berwenang.",
+    "E": "Nilai 4. Substansi diteruskan, tetapi hubungan belum dibangun."
+   },
+   "sumber": "Kisi-kisi Kepmen PANRB 674/2026 (memelihara kolaborasi)"},
+  {"id": "23-11", "tes": "TKP", "modul": "23", "kompetensi": "jejaring kerja", "tingkat": "aplikasi",
+   "soal": "Anda memiliki keahlian yang dibutuhkan tim lintas unit, tetapi atasan belum menugaskan Anda. Tindakan Anda ...",
+   "opsi": {
+    "A": "Membantu tim itu diam-diam di sela pekerjaan tanpa perlu memberi tahu atasan.",
+    "B": "Menunggu penugasan resmi karena pekerjaan tim tersebut bukan bagian tugas Anda.",
+    "C": "Memberikan beberapa bahan rujukan kepada anggota tim yang Anda kenal.",
+    "D": "Menawarkan bantuan kepada atasan dengan rencana pembagian waktu, lalu bergabung setelah setuju.",
+    "E": "Menyampaikan kepada atasan bahwa Anda dapat membantu bila diperlukan."
+   },
+   "nilai": {"A": 2, "B": 1, "C": 3, "D": 5, "E": 4},
+   "alasan": {
+    "A": "Nilai 2. Membantu, tetapi di luar sepengetahuan atasan.",
+    "B": "Nilai 1. Keahlian tidak disumbangkan.",
+    "C": "Nilai 3. Kontribusi terbatas lewat hubungan pribadi.",
+    "D": "Nilai 5. Proaktif, sesuai wewenang, dan tugas sendiri terjaga.",
+    "E": "Nilai 4. Terbuka, tetapi belum menunjukkan rencana."
+   },
+   "sumber": "PermenPANRB 38/2017; SE PANRB 20/2021 (Kolaboratif)"},
+  {"id": "23-12", "tes": "TKP", "modul": "23", "kompetensi": "jejaring kerja", "tingkat": "aplikasi",
+   "soal": "Mitra dari luar instansi meminta seluruh data internal agar dapat membantu kegiatan bersama. Tindakan Anda ...",
+   "opsi": {
+    "A": "Memberikan semua data karena keterbukaan penting untuk menjaga kepercayaan mitra.",
+    "B": "Menanyakan kebutuhannya, lalu membagikan data yang diizinkan melalui persetujuan pimpinan.",
+    "C": "Menolak permintaan itu karena data internal tidak boleh keluar dari instansi.",
+    "D": "Meminta mitra mengajukan permintaan resmi kepada pimpinan instansi dan menunggu keputusan tertulisnya.",
+    "E": "Memberikan ringkasan data yang menurut Anda aman tanpa perlu meminta persetujuan."
+   },
+   "nilai": {"A": 1, "B": 5, "C": 3, "D": 4, "E": 2},
+   "alasan": {
+    "A": "Nilai 1. Data internal dibuka tanpa izin.",
+    "B": "Nilai 5. Kolaborasi berjalan dan kerahasiaan terjaga.",
+    "C": "Nilai 3. Aman, tetapi menutup kemungkinan kerja sama.",
+    "D": "Nilai 4. Jalurnya tepat, tetapi kebutuhan nyata belum digali.",
+    "E": "Nilai 2. Memutuskan sendiri di luar wewenang."
+   },
+   "sumber": "UU 25/2009 Pasal 34; SE PANRB 20/2021 (Loyal, Kolaboratif)"},
+  {"id": "23-13", "tes": "TKP", "modul": "23", "kompetensi": "jejaring kerja", "tingkat": "hots",
+   "soal": "Program bersama dengan instansi lain mandek karena masing-masing pihak merasa bagian terberat adalah tugas pihak lain. Anda penanggung jawab pelaksana dari instansi Anda. Tindakan Anda ...",
+   "opsi": {
+    "A": "Mengerjakan seluruh bagian yang tertunda dengan tim sendiri agar program tetap jalan.",
+    "B": "Menyampaikan kepada pimpinan bahwa instansi mitra tidak menjalankan perannya.",
+    "C": "Mengirim surat resmi yang merinci bagian instansi mitra sesuai pemahaman instansi Anda.",
+    "D": "Mengadakan pertemuan kedua instansi untuk mengingatkan kembali tujuan program dan pentingnya kerja sama.",
+    "E": "Memetakan tugas bersama, menyepakati ulang peran tertulis, dan meminta pimpinan mengesahkannya."
+   },
+   "nilai": {"A": 2, "B": 1, "C": 3, "D": 4, "E": 5},
+   "alasan": {
+    "A": "Nilai 2. Program jalan sesaat, tetapi kemitraan tidak berfungsi.",
+    "B": "Nilai 1. Saling menyalahkan diteruskan.",
+    "C": "Nilai 3. Memperjelas, tetapi sepihak.",
+    "D": "Nilai 4. Membangun komitmen, tetapi peran belum ditetapkan.",
+    "E": "Nilai 5. Akar masalah selesai lewat kesepakatan yang sah."
+   },
+   "sumber": "PermenPANRB 38/2017 (Kerjasama); kisi-kisi Kepmen PANRB 674/2026"},
+  {"id": "23-14", "tes": "TKP", "modul": "23", "kompetensi": "jejaring kerja", "tingkat": "hots",
+   "soal": "Sebuah perusahaan menawarkan peralatan gratis untuk kegiatan bersama, dan perusahaan itu sedang ikut pengadaan di unit Anda. Tindakan Anda ...",
+   "opsi": {
+    "A": "Menerima peralatan itu dengan catatan bahwa bantuan tidak memengaruhi proses pengadaan.",
+    "B": "Menolak tawaran itu dan memutus komunikasi dengan perusahaan tersebut seterusnya.",
+    "C": "Menolak untuk saat ini, menjelaskan benturan kepentingannya, dan melaporkannya ke atasan.",
+    "D": "Menunda jawaban sampai proses pengadaan selesai tanpa membicarakannya dengan siapa pun.",
+    "E": "Menolak tawaran itu dengan sopan karena perusahaan sedang mengikuti pengadaan."
+   },
+   "nilai": {"A": 1, "B": 3, "C": 5, "D": 2, "E": 4},
+   "alasan": {
+    "A": "Nilai 1. Benturan kepentingan diterima.",
+    "B": "Nilai 3. Aman, tetapi hubungan diputus berlebihan.",
+    "C": "Nilai 5. Menjaga integritas dan hubungan secara terbuka.",
+    "D": "Nilai 2. Menggantung dan tidak terbuka.",
+    "E": "Nilai 4. Tepat, tetapi atasan tidak diberi tahu."
+   },
+   "sumber": "PP 94/2021 Pasal 4 dan 5; UU 25/2009 Pasal 34"},
+  {"id": "23-15", "tes": "TKP", "modul": "23", "kompetensi": "jejaring kerja", "tingkat": "hots",
+   "soal": "Kebijakan baru unit Anda akan berdampak pada kelompok pengguna layanan dan beberapa unit lain. Anda diminta menyiapkan rancangannya. Tindakan Anda ...",
+   "opsi": {
+    "A": "Menghimpun masukan pengguna dan unit terkait, mengolahnya, dan menjelaskan hasil akhirnya.",
+    "B": "Menyusun rancangan berdasarkan data internal lalu menyosialisasikannya setelah disahkan.",
+    "C": "Menyusun rancangan lalu meminta tanggapan unit terkait lewat surat sebelum diajukan.",
+    "D": "Meminta pendapat beberapa rekan yang berpengalaman, kemudian menyelesaikan rancangannya.",
+    "E": "Mengundang unit terkait membahas rancangan yang sudah Anda susun dan menampung komentarnya."
+   },
+   "nilai": {"A": 5, "B": 1, "C": 3, "D": 2, "E": 4},
+   "alasan": {
+    "A": "Nilai 5. Pihak internal dan eksternal berperan aktif sejak awal.",
+    "B": "Nilai 1. Pihak terdampak tidak dilibatkan.",
+    "C": "Nilai 3. Unit dilibatkan terbatas, pengguna belum.",
+    "D": "Nilai 2. Masukan sangat sempit.",
+    "E": "Nilai 4. Pembahasan aktif, tetapi pengguna belum terlibat."
+   },
+   "sumber": "Kisi-kisi Kepmen PANRB 674/2026; UU 25/2009 Pasal 4"},
+  {"id": "23-16", "tes": "TKP", "modul": "23", "kompetensi": "jejaring kerja", "tingkat": "hots",
+   "soal": "Tim lintas unit yang Anda pimpin berhasil mencapai target, tetapi Anda melihat beberapa anggota merasa kontribusinya tidak dihargai. Tindakan Anda ...",
+   "opsi": {
+    "A": "Menyampaikan ucapan terima kasih kepada seluruh tim dalam rapat penutupan kegiatan.",
+    "B": "Menyebut kontribusi tiap anggota, mendengar keluhan, dan membuat pola pengakuan untuk berikutnya.",
+    "C": "Menjelaskan bahwa keberhasilan tim lebih penting daripada pengakuan perorangan.",
+    "D": "Menyebut kontribusi setiap anggota secara rinci dalam laporan hasil kegiatan yang disampaikan kepada pimpinan.",
+    "E": "Memberi penghargaan khusus kepada anggota yang paling banyak bekerja selama kegiatan."
+   },
+   "nilai": {"A": 3, "B": 5, "C": 1, "D": 4, "E": 2},
+   "alasan": {
+    "A": "Nilai 3. Menghargai secara umum.",
+    "B": "Nilai 5. Memelihara hubungan dan membangun sistem kerja sama.",
+    "C": "Nilai 1. Keluhan dikesampingkan.",
+    "D": "Nilai 4. Pengakuan konkret, tetapi keluhan belum didengar.",
+    "E": "Nilai 2. Dapat memperdalam rasa tidak dihargai pada anggota lain."
+   },
+   "sumber": "PermenPANRB 38/2017 (Kerjasama level 4)"},
+  {"id": "23-17", "tes": "TKP", "modul": "23", "kompetensi": "jejaring kerja", "tingkat": "hots",
+   "soal": "Dua unit memakai aplikasi berbeda untuk data yang sama sehingga hasilnya sering bertentangan. Anda bekerja di salah satunya. Tindakan Anda ...",
+   "opsi": {
+    "A": "Memakai data unit Anda saja karena lebih Anda pahami cara pengumpulannya.",
+    "B": "Mencocokkan data secara manual setiap bulan sebelum laporan dikirim ke pimpinan.",
+    "C": "Meminta unit lain beralih ke aplikasi unit Anda karena menurut Anda lebih baik.",
+    "D": "Mengajak kedua unit membahas penyebabnya, menyepakati rujukan data, dan mengusulkan integrasi.",
+    "E": "Mengajak rekan di unit lain menyepakati jadwal dan cara pencocokan data secara rutin bersama-sama."
+   },
+   "nilai": {"A": 1, "B": 3, "C": 2, "D": 5, "E": 4},
+   "alasan": {
+    "A": "Nilai 1. Pertentangan data dibiarkan.",
+    "B": "Nilai 3. Laporan terjaga, tetapi sendirian dan berulang.",
+    "C": "Nilai 2. Sepihak sehingga berisiko memicu penolakan.",
+    "D": "Nilai 5. Sinergi antarunit dan menyelesaikan akar.",
+    "E": "Nilai 4. Kolaboratif, tetapi akar perbedaan tetap ada."
+   },
+   "sumber": "PermenPANRB 38/2017 (Kerjasama level 4)"},
+  {"id": "23-18", "tes": "TKP", "modul": "23", "kompetensi": "jejaring kerja", "tingkat": "hots",
+   "soal": "Tokoh masyarakat menolak program kantor Anda dan mengajak warga tidak hadir. Anda ditugaskan di lapangan. Tindakan Anda ...",
+   "opsi": {
+    "A": "Menemui tokoh itu, mendengar keberatannya, mencari titik temu, dan melaporkan hasilnya.",
+    "B": "Menjalankan program bersama warga yang bersedia dan membiarkan yang menolak.",
+    "C": "Menyebarkan penjelasan program kepada warga melalui selebaran dan media sosial.",
+    "D": "Meminta aparat setempat mendampingi agar kegiatan dapat berjalan sesuai jadwal.",
+    "E": "Menemui tokoh tersebut dan menjelaskan kembali manfaat program bagi warganya."
+   },
+   "nilai": {"A": 5, "B": 2, "C": 3, "D": 1, "E": 4},
+   "alasan": {
+    "A": "Nilai 5. Membangun kolaborasi eksternal dan menjawab sumber keberatan.",
+    "B": "Nilai 2. Sebagian pihak ditinggalkan.",
+    "C": "Nilai 3. Informasi sampai, tetapi satu arah.",
+    "D": "Nilai 1. Mengandalkan tekanan sehingga hubungan berisiko rusak.",
+    "E": "Nilai 4. Mendatangi langsung, tetapi belum mendengar keberatan."
+   },
+   "sumber": "Kisi-kisi Kepmen PANRB 674/2026; UU 25/2009 Pasal 4"},
+  {"id": "23-19", "tes": "TKP", "modul": "23", "kompetensi": "jejaring kerja", "tingkat": "hots",
+   "soal": "Anda menghadiri forum antarinstansi dan bertemu pihak yang dapat membantu memecahkan masalah lama unit Anda. Tindakan Anda ...",
+   "opsi": {
+    "A": "Bertukar kontak dan menyimpannya untuk dipakai bila suatu saat dibutuhkan.",
+    "B": "Langsung menyepakati rencana kerja sama agar peluang itu tidak terlewat.",
+    "C": "Menceritakan pertemuan itu kepada rekan unit setelah kembali dari forum.",
+    "D": "Bertukar kontak dan melaporkan peluang tersebut kepada atasan dalam laporan kegiatan.",
+    "E": "Menjajaki kebutuhan bersama, melapor ke atasan, dan menindaklanjuti sesuai arahan resmi."
+   },
+   "nilai": {"A": 3, "B": 1, "C": 2, "D": 4, "E": 5},
+   "alasan": {
+    "A": "Nilai 3. Jejaring terbuka, tetapi belum dimanfaatkan.",
+    "B": "Nilai 1. Mengikat instansi tanpa persetujuan.",
+    "C": "Nilai 2. Informasi tidak sampai ke pengambil keputusan secara resmi.",
+    "D": "Nilai 4. Dilaporkan, tetapi belum ada penjajakan dan tindak lanjut.",
+    "E": "Nilai 5. Menggerakkan sumber daya untuk tujuan organisasi dalam wewenang."
+   },
+   "sumber": "UU 25/2009 Pasal 17; SE PANRB 20/2021 (Kolaboratif)"},
+  {"id": "23-20", "tes": "TKP", "modul": "23", "kompetensi": "jejaring kerja", "tingkat": "hots",
+   "soal": "Anda keliru menyampaikan jadwal kepada instansi mitra sehingga mereka hadir pada hari yang salah dan tampak kecewa. Tindakan Anda ...",
+   "opsi": {
+    "A": "Menjelaskan bahwa perubahan jadwal sering terjadi dan menawarkan pertemuan lain.",
+    "B": "Meminta maaf kepada mitra dan segera menjadwalkan ulang pertemuan sesuai dengan waktu yang mereka pilih.",
+    "C": "Meminta maaf, memanfaatkan kehadiran mereka, menjadwalkan ulang, dan membenahi konfirmasi.",
+    "D": "Meminta atasan menemui mereka agar kekecewaan dapat diredakan oleh pejabat.",
+    "E": "Meminta maaf dan menjelaskan bahwa informasi yang Anda terima dari rekan memang keliru."
+   },
+   "nilai": {"A": 1, "B": 4, "C": 5, "D": 3, "E": 2},
+   "alasan": {
+    "A": "Nilai 1. Kesalahan dianggap biasa.",
+    "B": "Nilai 4. Bertanggung jawab, tetapi penyebab belum dibenahi.",
+    "C": "Nilai 5. Memulihkan hubungan, tidak menyia-nyiakan kehadiran, dan mencegah terulang.",
+    "D": "Nilai 3. Dapat meredakan, tetapi tanggung jawab dialihkan.",
+    "E": "Nilai 2. Menggeser kesalahan kepada rekan."
+   },
+   "sumber": "Kisi-kisi Kepmen PANRB 674/2026 (memelihara kolaborasi)"}
+ ]
+}

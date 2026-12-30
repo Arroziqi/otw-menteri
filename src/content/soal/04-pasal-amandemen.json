@@ -1,0 +1,166 @@
+{
+  "judul": "Modul 04 · Pasal & Amandemen UUD 1945",
+  "menit": 18,
+  "soal": [
+    {
+      "id": "04-01", "tes": "TWK", "modul": "04", "kompetensi": "empat konsensus kebangsaan", "tingkat": "dasar",
+      "soal": "Manakah yang termasuk isi Dekrit Presiden 5 Juli 1959?",
+      "opsi": { "A": "Pembubaran Dewan Perwakilan Rakyat", "B": "Penetapan perubahan pertama UUD 1945", "C": "Pembubaran Badan Konstituante", "D": "Pemberlakuan Undang-Undang Dasar Sementara", "E": "Penghapusan Dewan Pertimbangan Agung" },
+      "kunci": "C",
+      "alasan": { "A": "Yang dibubarkan adalah Konstituante, bukan DPR.", "B": "Perubahan Pertama diputuskan pada 1999.", "C": "Benar. Dekrit memuat pembubaran Konstituante.", "D": "Dekrit justru menyatakan UUDS tidak berlaku.", "E": "Dekrit memerintahkan pembentukan DPAS; DPA dihapus lewat Perubahan Keempat." },
+      "sumber": "Keputusan Presiden Nomor 150 Tahun 1959"
+    },
+    {
+      "id": "04-02", "tes": "TWK", "modul": "04", "kompetensi": "empat konsensus kebangsaan", "tingkat": "dasar",
+      "soal": "Perubahan Pertama UUD 1945 diputuskan dalam ...",
+      "opsi": { "A": "Sidang Umum MPR tahun 1999", "B": "Sidang Tahunan MPR tahun 2000", "C": "Sidang Tahunan MPR tahun 2001", "D": "Sidang Tahunan MPR tahun 2002", "E": "Sidang Istimewa MPR tahun 1998" },
+      "kunci": "A",
+      "alasan": { "A": "Benar. Diputuskan 19 Oktober 1999.", "B": "Ini forum Perubahan Kedua.", "C": "Ini forum Perubahan Ketiga.", "D": "Ini forum Perubahan Keempat.", "E": "Bukan forum salah satu dari empat perubahan." },
+      "sumber": "UUD 1945 terbitan Mahkamah Konstitusi, naskah Perubahan Pertama"
+    },
+    {
+      "id": "04-03", "tes": "TWK", "modul": "04", "kompetensi": "empat konsensus kebangsaan", "tingkat": "dasar",
+      "soal": "Rumusan \"Negara Indonesia adalah negara hukum\" terdapat dalam UUD 1945 ...",
+      "opsi": { "A": "Pasal 1 ayat (1)", "B": "Pasal 1 ayat (2)", "C": "Pasal 27 ayat (1)", "D": "Pasal 28D ayat (1)", "E": "Pasal 1 ayat (3)" },
+      "kunci": "E",
+      "alasan": { "A": "Memuat bentuk negara kesatuan yang berbentuk Republik.", "B": "Memuat kedaulatan di tangan rakyat.", "C": "Memuat kedudukan yang sama dalam hukum dan pemerintahan.", "D": "Memuat hak atas kepastian hukum yang adil.", "E": "Benar. Pasal 1 ayat (3) menegaskan negara hukum." },
+      "sumber": "UUD 1945 Pasal 1 ayat (3)"
+    },
+    {
+      "id": "04-04", "tes": "TWK", "modul": "04", "kompetensi": "empat konsensus kebangsaan", "tingkat": "dasar",
+      "soal": "Lambang negara Garuda Pancasila dengan semboyan Bhinneka Tunggal Ika diatur dalam UUD 1945 ...",
+      "opsi": { "A": "Pasal 35", "B": "Pasal 36A", "C": "Pasal 36", "D": "Pasal 36B", "E": "Pasal 36C" },
+      "kunci": "B",
+      "alasan": { "A": "Mengatur bendera Sang Merah Putih.", "B": "Benar. Pasal 36A mengatur lambang negara.", "C": "Mengatur bahasa negara.", "D": "Mengatur lagu kebangsaan Indonesia Raya.", "E": "Mengatur ketentuan lebih lanjut dengan undang-undang." },
+      "sumber": "UUD 1945 Pasal 36A"
+    },
+    {
+      "id": "04-05", "tes": "TWK", "modul": "04", "kompetensi": "empat konsensus kebangsaan", "tingkat": "dasar",
+      "soal": "Menurut Pasal 37, usul perubahan pasal UUD 1945 dapat diagendakan dalam sidang MPR apabila diajukan sekurang-kurangnya oleh ...",
+      "opsi": { "A": "1/2 dari jumlah anggota MPR", "B": "2/3 dari jumlah anggota MPR", "C": "1/4 dari jumlah anggota MPR", "D": "1/3 dari jumlah anggota MPR", "E": "3/4 dari jumlah anggota MPR" },
+      "kunci": "D",
+      "alasan": { "A": "Bukan syarat pengajuan usul.", "B": "Ini syarat kehadiran dalam sidang.", "C": "Bukan angka dalam Pasal 37.", "D": "Benar. Pasal 37 ayat (1).", "E": "Bukan angka dalam Pasal 37." },
+      "sumber": "UUD 1945 Pasal 37 ayat (1)"
+    },
+    {
+      "id": "04-06", "tes": "TWK", "modul": "04", "kompetensi": "empat konsensus kebangsaan", "tingkat": "aplikasi",
+      "soal": "Seorang siswa menemukan bahwa naskah asli UUD 1945 masih dicantumkan bersama empat naskah perubahan. Penjelasan yang paling tepat adalah ...",
+      "opsi": { "A": "Naskah asli masih berlaku utuh tanpa terpengaruh perubahan", "B": "Perubahan dilakukan dengan cara adendum atas naskah asli", "C": "Perubahan belum sah sebelum disatukan dalam Satu Naskah", "D": "Naskah perubahan hanya berfungsi sebagai pengganti Penjelasan", "E": "Naskah asli dipertahankan karena Dekrit melarang perubahannya" },
+      "kunci": "B",
+      "alasan": { "A": "Sejumlah pasal telah diubah atau ditambah.", "B": "Benar. Akibat adendum, naskah resmi terdiri atas naskah asli dan Perubahan I sampai IV.", "C": "Satu Naskah bukan naskah resmi dan bukan syarat sahnya perubahan.", "D": "Perubahan mengubah dan menambah pasal, bukan sekadar mengganti Penjelasan.", "E": "Dekrit bukan dasar larangan perubahan." },
+      "sumber": "UUD 1945 terbitan Mahkamah Konstitusi, Kata Pengantar"
+    },
+    {
+      "id": "04-07", "tes": "TWK", "modul": "04", "kompetensi": "empat konsensus kebangsaan", "tingkat": "aplikasi",
+      "soal": "Pemerintah suatu provinsi menjalankan urusan pemerintahan seluas-luasnya. Batas yang ditentukan Pasal 18 UUD 1945 adalah ...",
+      "opsi": { "A": "Urusan yang belum diatur dalam peraturan daerah", "B": "Urusan yang tidak disetujui pemerintah kabupaten", "C": "Urusan yang dibiayai dari anggaran pendapatan daerah", "D": "Urusan yang ditentukan sebagai urusan Pemerintah Pusat", "E": "Urusan yang menyangkut masyarakat hukum adat setempat" },
+      "kunci": "D",
+      "alasan": { "A": "Bukan batas otonomi dalam Pasal 18.", "B": "Persetujuan kabupaten bukan batas yang disebut.", "C": "Sumber biaya bukan batas yang disebut.", "D": "Benar. Otonomi seluas-luasnya kecuali urusan Pusat.", "E": "Masyarakat hukum adat diatur dalam Pasal 18B ayat (2), bukan sebagai batas otonomi." },
+      "sumber": "UUD 1945 Pasal 18 ayat (5)"
+    },
+    {
+      "id": "04-08", "tes": "TWK", "modul": "04", "kompetensi": "empat konsensus kebangsaan", "tingkat": "aplikasi",
+      "soal": "Sebuah daerah hendak menyusun anggaran pendidikan. Ketentuan yang sesuai dengan Pasal 31 UUD 1945 adalah ...",
+      "opsi": { "A": "Sekurang-kurangnya 20% dari anggaran pendapatan dan belanja daerah", "B": "Paling banyak 20% dari anggaran pendapatan dan belanja daerah", "C": "Sekurang-kurangnya 25% dari anggaran pendapatan dan belanja daerah", "D": "Besarnya bebas karena kewajiban hanya berlaku bagi anggaran negara", "E": "Sekurang-kurangnya 20% dari pendapatan asli daerah yang diterima" },
+      "kunci": "A",
+      "alasan": { "A": "Benar. Minimal 20% berlaku bagi APBN dan APBD.", "B": "Angka 20% adalah batas minimal, bukan maksimal.", "C": "Angka minimalnya 20%.", "D": "Ketentuan juga berlaku bagi APBD.", "E": "Dasarnya APBD, bukan hanya pendapatan asli daerah." },
+      "sumber": "UUD 1945 Pasal 31 ayat (4)"
+    },
+    {
+      "id": "04-09", "tes": "TWK", "modul": "04", "kompetensi": "empat konsensus kebangsaan", "tingkat": "aplikasi",
+      "soal": "Warga sekitar sungai terganggu kesehatannya karena pencemaran. Hak konstitusional yang paling langsung berkaitan terdapat dalam ...",
+      "opsi": { "A": "Pasal 28A, tentang hak hidup dan mempertahankan kehidupan", "B": "Pasal 28F, tentang hak berkomunikasi dan memperoleh informasi", "C": "Pasal 28H, tentang hak atas lingkungan hidup yang baik dan sehat", "D": "Pasal 28C, tentang hak mengembangkan diri dan memperoleh pendidikan", "E": "Pasal 28D, tentang hak atas kepastian hukum yang adil bagi setiap orang" },
+      "kunci": "C",
+      "alasan": { "A": "Berkaitan secara umum, tetapi kurang spesifik terhadap lingkungan.", "B": "Kasusnya bukan soal komunikasi dan informasi.", "C": "Benar. Pasal 28H memuat hak atas lingkungan sehat dan kesehatan.", "D": "Kasusnya bukan soal pengembangan diri.", "E": "Baru relevan bila ada persoalan kepastian hukum." },
+      "sumber": "UUD 1945 Pasal 28H"
+    },
+    {
+      "id": "04-10", "tes": "TWK", "modul": "04", "kompetensi": "empat konsensus kebangsaan", "tingkat": "aplikasi",
+      "soal": "Dalam sidang perubahan UUD yang dihadiri anggota MPR sesuai kuorum, usul perubahan pasal dinyatakan diterima apabila disetujui sekurang-kurangnya ...",
+      "opsi": { "A": "2/3 dari anggota MPR yang hadir dalam sidang", "B": "2/3 dari seluruh anggota MPR", "C": "50% ditambah satu dari anggota yang hadir", "D": "1/3 dari seluruh anggota MPR", "E": "50% ditambah satu dari seluruh anggota MPR" },
+      "kunci": "E",
+      "alasan": { "A": "Ini rumusan naskah asli sebelum perubahan.", "B": "2/3 adalah syarat kehadiran, bukan persetujuan.", "C": "Dasar hitungannya seluruh anggota, bukan yang hadir.", "D": "1/3 adalah syarat pengajuan usul.", "E": "Benar. Pasal 37 ayat (4)." },
+      "sumber": "UUD 1945 Pasal 37 ayat (4)"
+    },
+    {
+      "id": "04-11", "tes": "TWK", "modul": "04", "kompetensi": "empat konsensus kebangsaan", "tingkat": "aplikasi",
+      "soal": "Seorang warga negara asing telah lama tinggal di Indonesia. Menurut Pasal 26 UUD 1945, kedudukannya adalah ...",
+      "opsi": { "A": "Penduduk, tetapi bukan warga negara Indonesia", "B": "Warga negara karena telah lama bertempat tinggal", "C": "Bukan penduduk karena bukan warga negara", "D": "Warga negara sekaligus penduduk Indonesia", "E": "Penduduk hanya bila sudah disahkan sebagai warga" },
+      "kunci": "A",
+      "alasan": { "A": "Benar. Penduduk mencakup WNI dan orang asing yang tinggal di Indonesia.", "B": "Lama tinggal tidak dengan sendirinya menjadikannya warga negara.", "C": "Orang asing yang tinggal di Indonesia termasuk penduduk.", "D": "Ia disebut warga negara asing dalam kasus.", "E": "Status penduduk tidak mensyaratkan pengesahan sebagai warga negara." },
+      "sumber": "UUD 1945 Pasal 26 ayat (1) dan (2)"
+    },
+    {
+      "id": "04-12", "tes": "TWK", "modul": "04", "kompetensi": "empat konsensus kebangsaan", "tingkat": "aplikasi",
+      "soal": "Seorang peneliti ingin melacak kapan pengaturan hak asasi manusia dalam Pasal 28A sampai 28J dimasukkan ke UUD 1945. Naskah yang harus ia periksa adalah ...",
+      "opsi": { "A": "Perubahan Pertama tahun 1999", "B": "Perubahan Ketiga tahun 2001", "C": "Perubahan Keempat tahun 2002", "D": "Perubahan Kedua tahun 2000", "E": "Lampiran Dekrit Presiden 1959" },
+      "kunci": "D",
+      "alasan": { "A": "Perubahan Pertama berfokus pada kekuasaan Presiden dan DPR.", "B": "Perubahan Ketiga memuat antara lain negara hukum, DPD, dan pemilu.", "C": "Perubahan Keempat memuat antara lain pendidikan dan perekonomian.", "D": "Benar. Bab XA masuk pada Perubahan Kedua.", "E": "Naskah 1959 belum memuat Bab XA." },
+      "sumber": "UUD 1945 terbitan Mahkamah Konstitusi, naskah Perubahan Kedua"
+    },
+    {
+      "id": "04-13", "tes": "TWK", "modul": "04", "kompetensi": "empat konsensus kebangsaan", "tingkat": "hots",
+      "soal": "Dalam keadaan darurat, seorang pejabat menyatakan semua hak asasi boleh dikurangi sementara, termasuk hak untuk tidak disiksa. Penilaian yang paling tepat adalah ...",
+      "opsi": { "A": "Tepat, sebab Pasal 28J membolehkan pembatasan atas semua hak", "B": "Keliru, sebab hak itu tidak dapat dikurangi dalam keadaan apa pun", "C": "Tepat, asalkan pengurangan hak tersebut diatur dengan undang-undang", "D": "Keliru, sebab seluruh hak dalam Bab XA tidak dapat dibatasi", "E": "Tepat, asalkan dilakukan demi keamanan dan ketertiban umum" },
+      "kunci": "B",
+      "alasan": { "A": "Pembatasan umum tidak menghapus jaminan Pasal 28I ayat (1).", "B": "Benar. Hak untuk tidak disiksa termasuk Pasal 28I ayat (1).", "C": "Undang-undang tidak dapat mengurangi hak dalam Pasal 28I ayat (1).", "D": "Pasal 28J ayat (2) justru mengenal pembatasan dengan undang-undang.", "E": "Alasan keamanan tidak berlaku untuk mengurangi hak tersebut." },
+      "sumber": "UUD 1945 Pasal 28I ayat (1), Pasal 28J ayat (2)"
+    },
+    {
+      "id": "04-14", "tes": "TWK", "modul": "04", "kompetensi": "empat konsensus kebangsaan", "tingkat": "hots",
+      "soal": "Sekelompok anggota MPR mengusulkan secara tertulis agar bentuk negara diubah menjadi federal. Usul itu didukung lebih dari 1/3 anggota dan disertai alasan. Penilaian yang paling tepat adalah ...",
+      "opsi": { "A": "Dapat diproses karena syarat jumlah pengusul sudah terpenuhi", "B": "Dapat diterima bila disetujui 50% ditambah satu seluruh anggota", "C": "Dapat diterima bila sidang dihadiri sedikitnya 2/3 anggota", "D": "Tidak dapat diproses karena Pembukaan tidak boleh diubah", "E": "Tidak dapat dilakukan karena bentuk NKRI tidak dapat diubah" },
+      "kunci": "E",
+      "alasan": { "A": "Terpenuhinya syarat pengusul tidak mengalahkan larangan ayat (5).", "B": "Suara terbanyak tidak dapat mengubah bentuk NKRI.", "C": "Kuorum tidak mengalahkan larangan ayat (5).", "D": "Usul menyangkut bentuk negara; dasar larangan tegasnya Pasal 37 ayat (5), bukan soal Pembukaan.", "E": "Benar. Pasal 37 ayat (5)." },
+      "sumber": "UUD 1945 Pasal 37 ayat (5)"
+    },
+    {
+      "id": "04-15", "tes": "TWK", "modul": "04", "kompetensi": "empat konsensus kebangsaan", "tingkat": "hots",
+      "soal": "Dalam debat, Rani menyebut Dekrit 5 Juli 1959 sebagai amandemen pertama UUD 1945. Koreksi yang paling tepat adalah ...",
+      "opsi": { "A": "Dekrit adalah amandemen kedua, sebab UUDS merupakan yang pertama", "B": "Dekrit adalah bagian dari Perubahan Pertama yang disahkan tahun 1999", "C": "Dekrit memberlakukan lagi UUD 1945, sedangkan amandemen I diputuskan 1999", "D": "Dekrit hanya membubarkan Konstituante tanpa menyangkut berlakunya UUD 1945", "E": "Dekrit menyusun naskah UUD baru yang kemudian dikukuhkan oleh Konstituante" },
+      "kunci": "C",
+      "alasan": { "A": "UUDS bukan amandemen UUD 1945 dalam rangkaian empat perubahan.", "B": "Keduanya peristiwa yang terpisah.", "C": "Benar. Dekrit bukan amandemen.", "D": "Dekrit juga menyatakan UUD 1945 berlaku lagi.", "E": "Konstituante dibubarkan, dan yang berlaku adalah UUD 1945." },
+      "sumber": "Keputusan Presiden Nomor 150 Tahun 1959; UUD 1945 terbitan Mahkamah Konstitusi"
+    },
+    {
+      "id": "04-16", "tes": "TWK", "modul": "04", "kompetensi": "empat konsensus kebangsaan", "tingkat": "hots",
+      "soal": "Sebuah daerah hendak menyerahkan penguasaan sumber air sepenuhnya kepada satu kelompok usaha demi keuntungan kelompok itu. Dasar konstitusional yang paling kuat untuk mengkritiknya adalah ...",
+      "opsi": { "A": "Perekonomian disusun sebagai usaha bersama berasas kekeluargaan", "B": "Cabang produksi yang penting bagi negara dikuasai oleh negara", "C": "Pemerintahan daerah dijalankan menurut asas otonomi yang luas", "D": "Setiap orang berhak mempunyai hak milik pribadi yang dilindungi", "E": "Bumi dan air dikuasai negara untuk sebesar-besar kemakmuran rakyat" },
+      "kunci": "E",
+      "alasan": { "A": "Relevan sebagai asas, tetapi tidak menyebut air.", "B": "Berkaitan dengan cabang produksi, sedangkan kasusnya sumber air.", "C": "Otonomi tidak membenarkan atau menjadi dasar kritik utama.", "D": "Hak milik tidak menjadi dasar kritik atas penguasaan sumber air.", "E": "Benar. Pasal 33 ayat (3) langsung mengatur bumi, air, dan kekayaan alam." },
+      "sumber": "UUD 1945 Pasal 33 ayat (3)"
+    },
+    {
+      "id": "04-17", "tes": "TWK", "modul": "04", "kompetensi": "empat konsensus kebangsaan", "tingkat": "hots",
+      "soal": "Sebuah kelompok menggelar aksi dan mengklaim kebebasan berpendapat tidak mengenal batas apa pun, sampai mengabaikan hak orang lain. Tanggapan yang paling tepat adalah ...",
+      "opsi": { "A": "Kebebasan itu dijamin, tetapi tunduk pada pembatasan undang-undang", "B": "Kebebasan itu tidak dijamin karena hanya berlaku bagi organisasi", "C": "Kebebasan itu mutlak karena termasuk hak yang tidak dapat dikurangi", "D": "Kebebasan itu boleh dibatasi pejabat tanpa dasar undang-undang", "E": "Kebebasan itu gugur seluruhnya bila pernah mengganggu orang lain" },
+      "kunci": "A",
+      "alasan": { "A": "Benar. Pasal 28E ayat (3) menjamin dan Pasal 28J ayat (2) mengatur pembatasan.", "B": "Hak berpendapat dijamin bagi setiap orang.", "C": "Kebebasan berpendapat tidak termasuk daftar Pasal 28I ayat (1).", "D": "Pembatasan ditetapkan dengan undang-undang.", "E": "Pembatasan tidak sama dengan hilangnya hak seluruhnya." },
+      "sumber": "UUD 1945 Pasal 28E ayat (3), Pasal 28J"
+    },
+    {
+      "id": "04-18", "tes": "TWK", "modul": "04", "kompetensi": "empat konsensus kebangsaan", "tingkat": "hots",
+      "soal": "Seorang pengusul ingin memperkuat sistem parlementer melalui perubahan UUD dan menyatakan hal itu sejalan dengan arah perubahan 1999 sampai 2002. Tanggapan yang paling tepat adalah ...",
+      "opsi": { "A": "Sejalan, sebab kekuasaan membentuk undang-undang ada pada DPR", "B": "Sejalan, sebab masa jabatan Presiden telah dibatasi oleh perubahan", "C": "Tidak sejalan, sebab disepakati untuk mempertegas presidensial", "D": "Tidak sejalan, sebab seluruh sistem pemerintahan dilarang dibahas", "E": "Sejalan, sebab perubahan dilakukan dengan cara adendum naskah asli" },
+      "kunci": "C",
+      "alasan": { "A": "Penguatan DPR tidak berarti beralih ke parlementer.", "B": "Pembatasan masa jabatan tidak berarti beralih ke parlementer.", "C": "Benar. Salah satu lima kesepakatan dasar.", "D": "Kesepakatan itu bukan larangan membahas sistem pemerintahan.", "E": "Adendum menyangkut cara perubahan, bukan sistem pemerintahan." },
+      "sumber": "UUD 1945 terbitan Mahkamah Konstitusi, Kata Pengantar"
+    },
+    {
+      "id": "04-19", "tes": "TWK", "modul": "04", "kompetensi": "empat konsensus kebangsaan", "tingkat": "hots",
+      "soal": "Dalam sebuah kajian, Doni menyatakan bahwa seluruh isi Pasal 33 merupakan hasil Perubahan Keempat. Koreksi yang paling tepat adalah ...",
+      "opsi": { "A": "Seluruh Pasal 33 berasal dari naskah asli tanpa tambahan apa pun", "B": "Ayat (1) sampai (3) ditambahkan, sedangkan ayat (4) dan (5) asli", "C": "Seluruh Pasal 33 ditambahkan melalui Perubahan Kedua tahun 2000", "D": "Ayat (1) sampai (3) asli, sedangkan ayat (4) dan (5) tambahan", "E": "Ayat (1) asli, sedangkan ayat lainnya ditambahkan pada tahun 1999" },
+      "kunci": "D",
+      "alasan": { "A": "Ayat (4) dan (5) adalah tambahan.", "B": "Urutannya terbalik.", "C": "Perubahan Kedua tidak memuat Pasal 33.", "D": "Benar. Ayat (4) dan (5) ditambahkan lewat Perubahan Keempat.", "E": "Ayat (2) dan (3) juga berasal dari naskah asli." },
+      "sumber": "UUD 1945 Pasal 33; terbitan Mahkamah Konstitusi, naskah Perubahan Keempat"
+    },
+    {
+      "id": "04-20", "tes": "TWK", "modul": "04", "kompetensi": "empat konsensus kebangsaan", "tingkat": "hots",
+      "soal": "Panitia menulis: \"Setelah perubahan, UUD 1945 terdiri atas Pembukaan, pasal-pasal, dan Penjelasan.\" Koreksi yang paling tepat adalah ...",
+      "opsi": { "A": "Pembukaan dihapus, sehingga tersisa pasal-pasal dan Penjelasan", "B": "Terdiri atas Pembukaan dan pasal-pasal, tanpa Penjelasan", "C": "Penjelasan tetap menjadi bagian, tetapi Aturan Tambahan dihapus", "D": "Penjelasan diganti Satu Naskah sebagai bagian resmi konstitusi", "E": "Terdiri atas pasal-pasal saja, sedangkan Pembukaan berdiri sendiri" },
+      "kunci": "B",
+      "alasan": { "A": "Pembukaan justru disepakati tidak diubah.", "B": "Benar. Pasal II Aturan Tambahan.", "C": "Penjelasan tidak lagi menjadi bagian UUD.", "D": "Satu Naskah bukan naskah resmi.", "E": "Pembukaan tetap bagian dari UUD 1945." },
+      "sumber": "UUD 1945 Aturan Tambahan Pasal II"
+    }
+  ]
+}

@@ -1,0 +1,1014 @@
+{
+ "judul": "Diagnostik SKD",
+ "menit": 36,
+ "soal": [
+  {
+   "id": "00-01",
+   "tes": "TWK",
+   "modul": "00",
+   "kompetensi": "nasionalisme",
+   "tingkat": "dasar",
+   "soal": "Ikrar Sumpah Pemuda 28 Oktober 1928 menegaskan tiga hal, yaitu ...",
+   "opsi": {
+    "A": "Satu negara, satu bangsa, dan satu bahasa",
+    "B": "Satu tanah air, satu bangsa, dan bahasa persatuan",
+    "C": "Satu tanah air, satu negara, dan satu bendera",
+    "D": "Satu bangsa, satu ideologi, dan satu bahasa",
+    "E": "Satu tanah air, satu pemerintahan, dan satu bangsa"
+   },
+   "kunci": "B",
+   "alasan": {
+    "A": "Negara belum diikrarkan pada 1928.",
+    "B": "Sesuai tiga butir ikrar pemuda.",
+    "C": "Negara dan bendera bukan butir ikrar.",
+    "D": "Ideologi tidak disebut dalam ikrar.",
+    "E": "Pemerintahan tidak disebut dalam ikrar."
+   },
+   "sumber": "Sumpah Pemuda, 28 Oktober 1928"
+  },
+  {
+   "id": "00-02",
+   "tes": "TWK",
+   "modul": "00",
+   "kompetensi": "nasionalisme",
+   "tingkat": "aplikasi",
+   "soal": "Dalam kepanitiaan lintas daerah, seorang anggota diejek karena logat bicaranya. Sikap yang paling mencerminkan nasionalisme adalah ...",
+   "opsi": {
+    "A": "Menyarankan anggota itu mengubah logatnya agar tidak diejek",
+    "B": "Membiarkan karena ejekan tersebut hanya bagian dari candaan",
+    "C": "Memindahkan anggota itu ke kelompok yang berasal sedaerah",
+    "D": "Menegur ejekan dengan santun dan mengajak saling menghargai",
+    "E": "Membalas ejekan dengan menirukan logat daerah si pengejek"
+   },
+   "kunci": "D",
+   "alasan": {
+    "A": "Ini membebankan masalah kepada korban.",
+    "B": "Pembiaran merusak persatuan.",
+    "C": "Pemisahan menguatkan sekat kedaerahan.",
+    "D": "Menjaga persatuan dan menghargai keberagaman.",
+    "E": "Balasan memperbesar konflik."
+   },
+   "sumber": "Pancasila, sila ketiga; UUD NRI 1945 Pasal 36A"
+  },
+  {
+   "id": "00-03",
+   "tes": "TWK",
+   "modul": "00",
+   "kompetensi": "nasionalisme",
+   "tingkat": "hots",
+   "soal": "Sebuah instansi akan membeli seragam. Produk lokal memenuhi standar mutu dan harganya wajar, tetapi sebagian pegawai lebih menyukai merek impor. Keputusan yang paling tepat adalah ...",
+   "opsi": {
+    "A": "Memilih produk lokal sesuai standar mutu dan aturan pengadaan",
+    "B": "Memilih merek impor karena lebih disukai sebagian pegawai",
+    "C": "Memilih produk lokal walaupun nanti mutunya di bawah standar",
+    "D": "Membagi pembelian sama rata tanpa melihat hasil penilaian",
+    "E": "Menunda pembelian sampai semua pegawai memiliki selera sama"
+   },
+   "kunci": "A",
+   "alasan": {
+    "A": "Cinta produk dalam negeri tetap akuntabel.",
+    "B": "Selera bukan dasar pengadaan.",
+    "C": "Standar mutu tidak boleh diabaikan.",
+    "D": "Penilaian tidak boleh dikesampingkan.",
+    "E": "Kesamaan selera tidak realistis."
+   },
+   "sumber": "Pancasila, sila ketiga"
+  },
+  {
+   "id": "00-04",
+   "tes": "TWK",
+   "modul": "00",
+   "kompetensi": "integritas",
+   "tingkat": "aplikasi",
+   "soal": "Seorang penyedia jasa mengirim bingkisan ke rumah Dani setelah urusannya selesai diproses. Tindakan Dani yang paling tepat adalah ...",
+   "opsi": {
+    "A": "Menerima karena urusan penyedia jasa tersebut sudah selesai",
+    "B": "Menerima lalu membagikannya kepada seluruh rekan sekantor",
+    "C": "Menyimpan dahulu sambil menunggu apakah ada yang bertanya",
+    "D": "Menerima asalkan nilainya dianggap tidak terlalu mahal",
+    "E": "Menolak dengan sopan dan melaporkannya sesuai ketentuan"
+   },
+   "kunci": "E",
+   "alasan": {
+    "A": "Waktu pemberian tidak menghapus kaitan jabatan.",
+    "B": "Membagikan tetap berarti menerima.",
+    "C": "Menunda tidak menunjukkan kejujuran.",
+    "D": "Nilai kecil tidak otomatis membolehkan.",
+    "E": "Mencegah gratifikasi secara transparan."
+   },
+   "sumber": "UU 20 Tahun 2001 Pasal 12B (gratifikasi)"
+  },
+  {
+   "id": "00-05",
+   "tes": "TWK",
+   "modul": "00",
+   "kompetensi": "integritas",
+   "tingkat": "hots",
+   "soal": "Rina menemukan salah hitung pada laporan yang ia susun dan sudah diserahkan kepada atasan. Belum ada yang menyadarinya. Sikap yang paling berintegritas adalah ...",
+   "opsi": {
+    "A": "Memperbaiki arsip pribadi tanpa memberi tahu siapa pun",
+    "B": "Menunggu sampai atasan atau pemeriksa menemukannya sendiri",
+    "C": "Segera memberi tahu atasan dan menyerahkan hasil koreksinya",
+    "D": "Menyampaikan bahwa data dari unit lain menjadi penyebabnya",
+    "E": "Membetulkan kesalahan itu pada laporan periode berikutnya"
+   },
+   "kunci": "C",
+   "alasan": {
+    "A": "Laporan resmi tetap salah.",
+    "B": "Ini menghindari tanggung jawab.",
+    "C": "Jujur, bertanggung jawab, dan solutif.",
+    "D": "Melempar kesalahan tidak jujur.",
+    "E": "Koreksi tertunda dapat menyesatkan."
+   },
+   "sumber": "Kepmenpanrb 674/2026, rumusan nilai integritas"
+  },
+  {
+   "id": "00-06",
+   "tes": "TWK",
+   "modul": "00",
+   "kompetensi": "bela negara",
+   "tingkat": "dasar",
+   "soal": "Hak dan kewajiban warga negara untuk ikut serta dalam upaya pembelaan negara diatur dalam UUD NRI 1945 ...",
+   "opsi": {
+    "A": "Pasal 27 ayat (3)",
+    "B": "Pasal 28 ayat (1)",
+    "C": "Pasal 29 ayat (2)",
+    "D": "Pasal 31 ayat (1)",
+    "E": "Pasal 33 ayat (3)"
+   },
+   "kunci": "A",
+   "alasan": {
+    "A": "Memuat hak dan wajib bela negara.",
+    "B": "Bukan ketentuan bela negara.",
+    "C": "Mengatur kemerdekaan beragama.",
+    "D": "Mengatur hak mendapat pendidikan.",
+    "E": "Mengatur bumi, air, dan kekayaan alam."
+   },
+   "sumber": "UUD NRI 1945 Pasal 27 ayat (3)"
+  },
+  {
+   "id": "00-07",
+   "tes": "TWK",
+   "modul": "00",
+   "kompetensi": "bela negara",
+   "tingkat": "aplikasi",
+   "soal": "Seorang pegawai menerima pesan berantai tentang kerusuhan yang belum jelas kebenarannya. Wujud bela negara yang paling tepat adalah ...",
+   "opsi": {
+    "A": "Meneruskan pesan agar orang lain dapat segera berjaga-jaga",
+    "B": "Menambahkan komentar pribadi supaya warga lebih waspada",
+    "C": "Memeriksa ke sumber resmi dan tidak menyebarkannya dahulu",
+    "D": "Menghapus pesan lalu membiarkan anggota grup memercayainya",
+    "E": "Meneruskan pesan dengan catatan bahwa isinya belum pasti"
+   },
+   "kunci": "C",
+   "alasan": {
+    "A": "Penyebaran dapat memicu kepanikan.",
+    "B": "Komentar memperbesar spekulasi.",
+    "C": "Verifikasi menjaga keselamatan dan persatuan.",
+    "D": "Hoaks dibiarkan tanpa klarifikasi.",
+    "E": "Catatan ragu tidak menghentikan penyebaran."
+   },
+   "sumber": "UUD NRI 1945 Pasal 27 ayat (3)"
+  },
+  {
+   "id": "00-08",
+   "tes": "TWK",
+   "modul": "00",
+   "kompetensi": "empat konsensus kebangsaan",
+   "tingkat": "dasar",
+   "soal": "Istilah Pancasila diperkenalkan Ir. Soekarno dalam pidato di sidang BPUPK pada tanggal ...",
+   "opsi": {
+    "A": "29 Mei 1945",
+    "B": "22 Juni 1945",
+    "C": "17 Agustus 1945",
+    "D": "18 Agustus 1945",
+    "E": "1 Juni 1945"
+   },
+   "kunci": "E",
+   "alasan": {
+    "A": "Ini hari pertama sidang pertama.",
+    "B": "Ini tanggal Piagam Jakarta.",
+    "C": "Ini hari Proklamasi.",
+    "D": "Ini pengesahan UUD 1945.",
+    "E": "Tanggal pidato lahirnya Pancasila."
+   },
+   "sumber": "Keppres 24 Tahun 2016 tentang Hari Lahir Pancasila"
+  },
+  {
+   "id": "00-09",
+   "tes": "TWK",
+   "modul": "00",
+   "kompetensi": "empat konsensus kebangsaan",
+   "tingkat": "aplikasi",
+   "soal": "Ketua RT mengajak warga bermusyawarah sebelum menetapkan jadwal ronda dan menerima hasil bersama. Praktik ini terutama mencerminkan sila ke- ...",
+   "opsi": {
+    "A": "Ketiga",
+    "B": "Keempat",
+    "C": "Kelima",
+    "D": "Kedua",
+    "E": "Pertama"
+   },
+   "kunci": "B",
+   "alasan": {
+    "A": "Sila ketiga menekankan persatuan.",
+    "B": "Sila keempat memuat permusyawaratan.",
+    "C": "Sila kelima menekankan keadilan sosial.",
+    "D": "Sila kedua menekankan kemanusiaan.",
+    "E": "Sila pertama menekankan ketuhanan."
+   },
+   "sumber": "Pembukaan UUD NRI 1945 alinea keempat"
+  },
+  {
+   "id": "00-10",
+   "tes": "TWK",
+   "modul": "00",
+   "kompetensi": "empat konsensus kebangsaan",
+   "tingkat": "dasar",
+   "soal": "Menurut Pasal 1 ayat (2) UUD NRI 1945, kedaulatan berada di tangan rakyat dan dilaksanakan ...",
+   "opsi": {
+    "A": "sepenuhnya oleh Majelis Permusyawaratan Rakyat",
+    "B": "oleh Presiden sebagai pemegang kekuasaan pemerintahan",
+    "C": "oleh Dewan Perwakilan Rakyat bersama Presiden",
+    "D": "menurut Undang-Undang Dasar",
+    "E": "menurut ketetapan Majelis Permusyawaratan Rakyat"
+   },
+   "kunci": "D",
+   "alasan": {
+    "A": "Ini rumusan sebelum amendemen.",
+    "B": "Presiden bukan pelaksana tunggal kedaulatan.",
+    "C": "Rumusan ini tidak ada di pasal tersebut.",
+    "D": "Sesuai bunyi pasal hasil amendemen.",
+    "E": "Pasal tidak menyebut ketetapan MPR."
+   },
+   "sumber": "UUD NRI 1945 Pasal 1 ayat (2)"
+  },
+  {
+   "id": "00-11",
+   "tes": "TWK",
+   "modul": "00",
+   "kompetensi": "empat konsensus kebangsaan",
+   "tingkat": "aplikasi",
+   "soal": "Ketentuan yang menurut UUD NRI 1945 tidak dapat dilakukan perubahan adalah ...",
+   "opsi": {
+    "A": "Masa jabatan Presiden dan Wakil Presiden",
+    "B": "Susunan lembaga perwakilan rakyat",
+    "C": "Pembagian daerah provinsi dan kabupaten",
+    "D": "Kewenangan Mahkamah Konstitusi",
+    "E": "Bentuk Negara Kesatuan Republik Indonesia"
+   },
+   "kunci": "E",
+   "alasan": {
+    "A": "Secara konstitusi masih dapat diubah.",
+    "B": "Secara konstitusi masih dapat diubah.",
+    "C": "Tidak dikecualikan dari perubahan.",
+    "D": "Tidak dikecualikan dari perubahan.",
+    "E": "Dinyatakan tegas tidak dapat diubah."
+   },
+   "sumber": "UUD NRI 1945 Pasal 37 ayat (5)"
+  },
+  {
+   "id": "00-12",
+   "tes": "TWK",
+   "modul": "00",
+   "kompetensi": "empat konsensus kebangsaan",
+   "tingkat": "dasar",
+   "soal": "Semboyan Bhinneka Tunggal Ika terdapat dalam kitab ...",
+   "opsi": {
+    "A": "Nagarakretagama karya Mpu Prapanca",
+    "B": "Sutasoma karya Mpu Tantular",
+    "C": "Arjunawiwaha karya Mpu Kanwa",
+    "D": "Bharatayudha karya Mpu Sedah dan Panuluh",
+    "E": "Smaradahana karya Mpu Dharmaja"
+   },
+   "kunci": "B",
+   "alasan": {
+    "A": "Bukan sumber semboyan tersebut.",
+    "B": "Semboyan berasal dari Kakawin Sutasoma.",
+    "C": "Bukan sumber semboyan tersebut.",
+    "D": "Bukan sumber semboyan tersebut.",
+    "E": "Bukan sumber semboyan tersebut."
+   },
+   "sumber": "UUD NRI 1945 Pasal 36A; Kakawin Sutasoma"
+  },
+  {
+   "id": "00-13",
+   "tes": "TWK",
+   "modul": "00",
+   "kompetensi": "empat konsensus kebangsaan",
+   "tingkat": "hots",
+   "soal": "Sebuah desa hendak membuat aturan yang mewajibkan semua warga mengikuti ibadah agama mayoritas demi kekompakan. Penilaian yang paling tepat adalah ...",
+   "opsi": {
+    "A": "Dapat diterima karena disetujui oleh suara terbanyak warga",
+    "B": "Dapat diterima karena persatuan lebih utama daripada hak",
+    "C": "Dapat diterima apabila sanksi yang diberikan cukup ringan",
+    "D": "Harus ditolak karena negara menjamin kemerdekaan beragama",
+    "E": "Harus ditolak hanya apabila ada warga yang mengajukan protes"
+   },
+   "kunci": "D",
+   "alasan": {
+    "A": "Suara mayoritas tidak menghapus hak konstitusional.",
+    "B": "Persatuan tidak boleh memaksa keyakinan.",
+    "C": "Pemaksaan tetap melanggar meski sanksinya ringan.",
+    "D": "Sesuai jaminan Pasal 29 ayat (2).",
+    "E": "Pelanggaran tidak bergantung pada protes."
+   },
+   "sumber": "UUD NRI 1945 Pasal 29 ayat (2)"
+  },
+  {
+   "id": "00-14",
+   "tes": "TWK",
+   "modul": "00",
+   "kompetensi": "Bahasa Indonesia",
+   "tingkat": "aplikasi",
+   "soal": "Bacalah. \"Banyak warga memilah sampah di rumah. Namun, sampah itu kerap tercampur kembali saat diangkut. Akibatnya, semangat warga untuk memilah menurun.\" Gagasan utama paragraf tersebut adalah ...",
+   "opsi": {
+    "A": "Pengangkutan yang mencampur sampah melemahkan upaya pemilahan warga",
+    "B": "Warga tidak pernah mau memilah sampah yang dihasilkan di rumah",
+    "C": "Sampah rumah tangga sebaiknya tidak perlu dipilah oleh warga",
+    "D": "Jumlah petugas pengangkut sampah harus segera diperbanyak",
+    "E": "Semangat warga memilah sampah terus meningkat dari waktu ke waktu"
+   },
+   "kunci": "A",
+   "alasan": {
+    "A": "Merangkum masalah dan akibatnya.",
+    "B": "Bertentangan dengan kalimat pertama.",
+    "C": "Saran itu tidak ada di bacaan.",
+    "D": "Jumlah petugas tidak dibahas.",
+    "E": "Bertentangan dengan kalimat terakhir."
+   },
+   "sumber": "Bacaan karangan"
+  },
+  {
+   "id": "00-15",
+   "tes": "TWK",
+   "modul": "00",
+   "kompetensi": "Bahasa Indonesia",
+   "tingkat": "hots",
+   "soal": "Bacalah. \"Kantor A menerapkan antrean daring. Waktu tunggu di loket turun, tetapi warga lanjut usia yang tidak memiliki gawai kesulitan mendaftar.\" Simpulan yang paling tepat adalah ...",
+   "opsi": {
+    "A": "Antrean daring harus dihapus karena gagal mengurangi waktu tunggu",
+    "B": "Warga lanjut usia tidak lagi membutuhkan layanan dari Kantor A",
+    "C": "Antrean daring bermanfaat, tetapi perlu disertai jalur bantuan",
+    "D": "Seluruh warga lanjut usia wajib membeli gawai agar dilayani",
+    "E": "Waktu tunggu yang turun membuktikan semua warga sudah puas"
+   },
+   "kunci": "C",
+   "alasan": {
+    "A": "Waktu tunggu justru turun.",
+    "B": "Tidak didukung bacaan.",
+    "C": "Memuat manfaat sekaligus kendala.",
+    "D": "Solusi ini tidak didukung bacaan.",
+    "E": "Ada kelompok yang masih kesulitan."
+   },
+   "sumber": "Bacaan karangan"
+  },
+  {
+   "id": "00-16",
+   "tes": "TWK",
+   "modul": "00",
+   "kompetensi": "Bahasa Indonesia",
+   "tingkat": "aplikasi",
+   "soal": "Kalimat berikut yang paling efektif adalah ...",
+   "opsi": {
+    "A": "Bagi para peserta-peserta diharapkan agar segera hadir",
+    "B": "Kepada seluruh para peserta dimohon untuk hadir semua",
+    "C": "Para peserta-peserta diharap supaya agar hadir tepat waktu",
+    "D": "Peserta diharapkan hadir tepat waktu",
+    "E": "Demi untuk kelancaran, maka peserta harap hadir tepat waktunya"
+   },
+   "kunci": "D",
+   "alasan": {
+    "A": "Penanda jamak berlebihan.",
+    "B": "Kata seluruh, para, dan semua mubazir.",
+    "C": "Memuat jamak dan konjungsi ganda.",
+    "D": "Ringkas, jelas, dan tidak mubazir.",
+    "E": "Kata demi, untuk, dan maka berlebihan."
+   },
+   "sumber": "Kaidah kalimat efektif bahasa Indonesia"
+  },
+  {
+   "id": "00-17",
+   "tes": "TIU",
+   "modul": "00",
+   "kompetensi": "silogisme",
+   "tingkat": "dasar",
+   "soal": "Semua analis menguasai statistika. Sebagian pegawai Biro X adalah analis. Simpulan yang pasti benar adalah ...",
+   "opsi": {
+    "A": "Semua pegawai Biro X menguasai statistika",
+    "B": "Semua yang menguasai statistika adalah analis",
+    "C": "Sebagian pegawai Biro X menguasai statistika",
+    "D": "Sebagian pegawai Biro X tidak menguasai statistika",
+    "E": "Tidak ada pegawai Biro X yang bukan analis"
+   },
+   "kunci": "C",
+   "alasan": {
+    "A": "Premis hanya menyebut sebagian pegawai.",
+    "B": "Ini membalik premis pertama.",
+    "C": "Pegawai yang analis pasti menguasai statistika.",
+    "D": "Tidak dapat dipastikan dari premis.",
+    "E": "Bertentangan dengan batas informasi."
+   },
+   "sumber": "Soal karangan; logika deduktif"
+  },
+  {
+   "id": "00-18",
+   "tes": "TIU",
+   "modul": "00",
+   "kompetensi": "silogisme",
+   "tingkat": "aplikasi",
+   "soal": "Jika hujan deras, jalan tergenang. Jika jalan tergenang, bus terlambat. Hari ini bus tidak terlambat. Simpulan yang tepat adalah ...",
+   "opsi": {
+    "A": "Hari ini tidak hujan deras",
+    "B": "Hari ini hujan deras",
+    "C": "Hari ini jalan tergenang",
+    "D": "Hari ini tidak turun hujan sama sekali",
+    "E": "Bus selalu datang tepat waktu"
+   },
+   "kunci": "A",
+   "alasan": {
+    "A": "Modus tollens dua kali.",
+    "B": "Akan membuat bus terlambat.",
+    "C": "Akan membuat bus terlambat.",
+    "D": "Hujan ringan masih mungkin.",
+    "E": "Premis hanya tentang hari ini."
+   },
+   "sumber": "Soal karangan; logika deduktif"
+  },
+  {
+   "id": "00-19",
+   "tes": "TIU",
+   "modul": "00",
+   "kompetensi": "silogisme",
+   "tingkat": "hots",
+   "soal": "Tidak ada arsip rahasia yang boleh difotokopi. Sebagian dokumen di lemari K adalah arsip rahasia. Simpulan yang pasti benar adalah ...",
+   "opsi": {
+    "A": "Semua dokumen di lemari K tidak boleh difotokopi",
+    "B": "Sebagian dokumen di lemari K boleh difotokopi",
+    "C": "Semua arsip rahasia disimpan di lemari K",
+    "D": "Dokumen yang tidak boleh difotokopi pasti rahasia",
+    "E": "Sebagian dokumen di lemari K tidak boleh difotokopi"
+   },
+   "kunci": "E",
+   "alasan": {
+    "A": "Hanya sebagian yang diketahui rahasia.",
+    "B": "Keberadaan dokumen lain yang boleh tidak pasti.",
+    "C": "Premis tidak menyatakan hal itu.",
+    "D": "Ini membalik premis pertama.",
+    "E": "Dokumen rahasia di lemari itu pasti dilarang."
+   },
+   "sumber": "Soal karangan; logika deduktif"
+  },
+  {
+   "id": "00-20",
+   "tes": "TIU",
+   "modul": "00",
+   "kompetensi": "penalaran induktif",
+   "tingkat": "aplikasi",
+   "soal": "Pada jumlah pemohon yang sama, waktu tunggu loket tercatat: 2 petugas 40 menit, 3 petugas 30 menit, 4 petugas 20 menit. Jika pola berlanjut, waktu tunggu dengan 5 petugas adalah ...",
+   "opsi": {
+    "A": "5 menit",
+    "B": "10 menit",
+    "C": "15 menit",
+    "D": "20 menit",
+    "E": "25 menit"
+   },
+   "kunci": "B",
+   "alasan": {
+    "A": "Penurunannya terlalu besar.",
+    "B": "Setiap tambahan petugas mengurangi 10 menit.",
+    "C": "Penurunan 5 menit tidak sesuai pola.",
+    "D": "Ini nilai untuk 4 petugas.",
+    "E": "Waktu seharusnya turun."
+   },
+   "sumber": "Soal karangan; dihitung 20 - 10 = 10"
+  },
+  {
+   "id": "00-21",
+   "tes": "TIU",
+   "modul": "00",
+   "kompetensi": "penalaran induktif",
+   "tingkat": "hots",
+   "soal": "Tiga unit yang mulai memakai daftar periksa mengalami penurunan kesalahan berkas. Dua unit serupa yang tidak memakainya tidak mengalami penurunan. Pernyataan yang paling mungkin benar adalah ...",
+   "opsi": {
+    "A": "Daftar periksa pasti menghapus semua kesalahan berkas",
+    "B": "Dua unit lainnya memiliki pegawai yang kurang kompeten",
+    "C": "Kesalahan berkas tidak dipengaruhi cara kerja apa pun",
+    "D": "Daftar periksa kemungkinan membantu mengurangi kesalahan",
+    "E": "Semua instansi akan gagal tanpa memakai daftar periksa"
+   },
+   "kunci": "D",
+   "alasan": {
+    "A": "Penurunan bukan berarti penghapusan total.",
+    "B": "Tidak ada data kompetensi.",
+    "C": "Bertentangan dengan pola data.",
+    "D": "Generalisasi hati-hati yang didukung perbandingan.",
+    "E": "Generalisasi terlalu luas."
+   },
+   "sumber": "Soal karangan; penalaran induktif"
+  },
+  {
+   "id": "00-22",
+   "tes": "TIU",
+   "modul": "00",
+   "kompetensi": "analitis",
+   "tingkat": "aplikasi",
+   "soal": "P, Q, R, S, dan T antre. R paling depan, T paling belakang, P tepat di depan Q, dan S berada di belakang Q. Orang pada urutan ketiga adalah ...",
+   "opsi": {
+    "A": "P",
+    "B": "Q",
+    "C": "R",
+    "D": "S",
+    "E": "T"
+   },
+   "kunci": "B",
+   "alasan": {
+    "A": "P berada di urutan kedua.",
+    "B": "Urutannya R, P, Q, S, T.",
+    "C": "R berada di urutan pertama.",
+    "D": "S berada di urutan keempat.",
+    "E": "T berada di urutan kelima."
+   },
+   "sumber": "Soal karangan; analisis syarat"
+  },
+  {
+   "id": "00-23",
+   "tes": "TIU",
+   "modul": "00",
+   "kompetensi": "analitis",
+   "tingkat": "hots",
+   "soal": "Dipilih tiga orang dari A, B, C, D, E. E wajib dipilih. A dan B tidak boleh bersama. C dan D harus dipilih bersama atau tidak sama sekali. Tim yang memenuhi syarat adalah ...",
+   "opsi": {
+    "A": "A, B, E",
+    "B": "A, C, E",
+    "C": "B, D, E",
+    "D": "B, C, D",
+    "E": "C, D, E"
+   },
+   "kunci": "E",
+   "alasan": {
+    "A": "A dan B tidak boleh bersama.",
+    "B": "C dipilih tanpa D.",
+    "C": "D dipilih tanpa C.",
+    "D": "E tidak dipilih.",
+    "E": "Semua syarat terpenuhi."
+   },
+   "sumber": "Soal karangan; analisis syarat"
+  },
+  {
+   "id": "00-24",
+   "tes": "TIU",
+   "modul": "00",
+   "kompetensi": "analitis",
+   "tingkat": "hots",
+   "soal": "Rapat Anggaran, SDM, Hukum, dan TI dijadwalkan Senin sampai Kamis, satu per hari. SDM pada Kamis. TI tepat sehari setelah Anggaran. Hukum bukan pada Senin. Rapat pada Rabu adalah ...",
+   "opsi": {
+    "A": "Anggaran",
+    "B": "SDM",
+    "C": "Hukum",
+    "D": "TI",
+    "E": "Tidak dapat ditentukan"
+   },
+   "kunci": "C",
+   "alasan": {
+    "A": "Anggaran jatuh pada Senin.",
+    "B": "SDM jatuh pada Kamis.",
+    "C": "Anggaran Senin, TI Selasa, sehingga Hukum Rabu.",
+    "D": "TI jatuh pada Selasa.",
+    "E": "Hanya ada satu susunan yang memenuhi."
+   },
+   "sumber": "Soal karangan; analisis syarat"
+  },
+  {
+   "id": "00-25",
+   "tes": "TIU",
+   "modul": "00",
+   "kompetensi": "berhitung",
+   "tingkat": "dasar",
+   "soal": "Hasil dari 0,25 × 480 + 3/5 × 150 adalah ...",
+   "opsi": {
+    "A": "210",
+    "B": "200",
+    "C": "220",
+    "D": "180",
+    "E": "240"
+   },
+   "kunci": "A",
+   "alasan": {
+    "A": "120 + 90 = 210.",
+    "B": "Kurang 10 dari hasil.",
+    "C": "Lebih 10 dari hasil.",
+    "D": "Penjumlahan tidak tepat.",
+    "E": "Penjumlahan tidak tepat."
+   },
+   "sumber": "Soal karangan; hitungan 120 + 90"
+  },
+  {
+   "id": "00-26",
+   "tes": "TIU",
+   "modul": "00",
+   "kompetensi": "berhitung",
+   "tingkat": "aplikasi",
+   "soal": "Hasil dari (15% × 360) : 0,6 adalah ...",
+   "opsi": {
+    "A": "32,4",
+    "B": "54",
+    "C": "60",
+    "D": "90",
+    "E": "900"
+   },
+   "kunci": "D",
+   "alasan": {
+    "A": "Ini hasil perkalian dengan 0,6.",
+    "B": "Pembagian belum dilakukan.",
+    "C": "60 = 36 : 0,6, yaitu memakai 10%, bukan 15%.",
+    "D": "54 : 0,6 = 90.",
+    "E": "Salah letak koma."
+   },
+   "sumber": "Soal karangan; hitungan 54 : 0,6"
+  },
+  {
+   "id": "00-27",
+   "tes": "TIU",
+   "modul": "00",
+   "kompetensi": "deret angka",
+   "tingkat": "dasar",
+   "soal": "3, 7, 15, 31, 63, ...",
+   "opsi": {
+    "A": "127",
+    "B": "95",
+    "C": "125",
+    "D": "126",
+    "E": "129"
+   },
+   "kunci": "A",
+   "alasan": {
+    "A": "Pola kali 2 tambah 1.",
+    "B": "95 = 63 + 32 mengulang selisih terakhir; selisih berikutnya 64.",
+    "C": "Selisih seharusnya 64.",
+    "D": "Lupa menambah 1.",
+    "E": "Tambahan seharusnya 1."
+   },
+   "sumber": "Soal karangan; 63 × 2 + 1"
+  },
+  {
+   "id": "00-28",
+   "tes": "TIU",
+   "modul": "00",
+   "kompetensi": "deret angka",
+   "tingkat": "aplikasi",
+   "soal": "2, 20, 4, 17, 8, 14, 16, ...",
+   "opsi": {
+    "A": "12",
+    "B": "32",
+    "C": "11",
+    "D": "10",
+    "E": "13"
+   },
+   "kunci": "C",
+   "alasan": {
+    "A": "Selisih deret genap adalah 3.",
+    "B": "Ini suku deret ganjil berikutnya.",
+    "C": "Deret genap 20, 17, 14, 11.",
+    "D": "Selisih bukan 4.",
+    "E": "Selisih bukan 1."
+   },
+   "sumber": "Soal karangan; dua deret berselang"
+  },
+  {
+   "id": "00-29",
+   "tes": "TIU",
+   "modul": "00",
+   "kompetensi": "perbandingan kuantitatif",
+   "tingkat": "aplikasi",
+   "soal": "x = 40% dari 250 dan y = 250% dari 40. Hubungan yang benar adalah ...",
+   "opsi": {
+    "A": "x > y",
+    "B": "x = y",
+    "C": "x < y",
+    "D": "x = 2y",
+    "E": "Hubungan tidak dapat ditentukan"
+   },
+   "kunci": "B",
+   "alasan": {
+    "A": "Keduanya bernilai 100.",
+    "B": "x = 100 dan y = 100.",
+    "C": "Keduanya bernilai 100.",
+    "D": "x tidak dua kali y.",
+    "E": "Kedua nilai dapat dihitung."
+   },
+   "sumber": "Soal karangan; 0,4 × 250 = 2,5 × 40"
+  },
+  {
+   "id": "00-30",
+   "tes": "TIU",
+   "modul": "00",
+   "kompetensi": "perbandingan kuantitatif",
+   "tingkat": "hots",
+   "soal": "Diketahui x² = 49 dan y = 7. Hubungan yang benar adalah ...",
+   "opsi": {
+    "A": "x > y",
+    "B": "x < y",
+    "C": "x = y",
+    "D": "x = 2y",
+    "E": "Hubungan tidak dapat ditentukan"
+   },
+   "kunci": "E",
+   "alasan": {
+    "A": "x tidak pernah melebihi 7.",
+    "B": "Hanya berlaku jika x = -7.",
+    "C": "Hanya berlaku jika x = 7.",
+    "D": "x tidak mungkin 14.",
+    "E": "x dapat bernilai 7 atau -7."
+   },
+   "sumber": "Soal karangan; akar dari 49 adalah 7 atau -7"
+  },
+  {
+   "id": "00-31",
+   "tes": "TIU",
+   "modul": "00",
+   "kompetensi": "soal cerita",
+   "tingkat": "aplikasi",
+   "soal": "Suatu pekerjaan selesai dalam 15 hari oleh 12 orang berproduktivitas sama. Agar selesai dalam 10 hari, tambahan orang yang diperlukan adalah ...",
+   "opsi": {
+    "A": "3",
+    "B": "4",
+    "C": "5",
+    "D": "6",
+    "E": "18"
+   },
+   "kunci": "D",
+   "alasan": {
+    "A": "Total hanya 15 orang.",
+    "B": "Total hanya 16 orang.",
+    "C": "Total hanya 17 orang.",
+    "D": "180 : 10 = 18, tambah 6.",
+    "E": "Ini jumlah total, bukan tambahan."
+   },
+   "sumber": "Soal karangan; 12 × 15 : 10 - 12"
+  },
+  {
+   "id": "00-32",
+   "tes": "TIU",
+   "modul": "00",
+   "kompetensi": "soal cerita",
+   "tingkat": "hots",
+   "soal": "Harga barang didiskon 20%, lalu dikenai pajak 10% dari harga setelah diskon. Jika dibayar Rp176.000, harga awalnya adalah ...",
+   "opsi": {
+    "A": "Rp200.000",
+    "B": "Rp193.600",
+    "C": "Rp195.555",
+    "D": "Rp211.200",
+    "E": "Rp220.000"
+   },
+   "kunci": "A",
+   "alasan": {
+    "A": "0,8 × 1,1 × 200.000 = 176.000.",
+    "B": "Ini hanya menambah 10% pada 176.000.",
+    "C": "Menganggap potongan bersih 10%.",
+    "D": "Ini menambah 20% pada 176.000.",
+    "E": "Pembayarannya menjadi 193.600."
+   },
+   "sumber": "Soal karangan; 176.000 : 0,88"
+  },
+  {
+   "id": "00-33",
+   "tes": "TKP",
+   "modul": "00",
+   "kompetensi": "pelayanan publik",
+   "tingkat": "aplikasi",
+   "soal": "Seorang warga datang lima menit sebelum loket tutup dan berkasnya kurang satu lampiran. Anda akan ...",
+   "opsi": {
+    "A": "Meminta ia kembali besok karena loket segera ditutup",
+    "B": "Menerima berkasnya tanpa memberi tahu ada kekurangan",
+    "C": "Menjelaskan kekurangan dan mencatat cara melengkapinya",
+    "D": "Memintanya membaca papan pengumuman persyaratan layanan",
+    "E": "Menjelaskan kekurangan lalu memintanya datang lagi"
+   },
+   "nilai": {
+    "A": 2,
+    "B": 1,
+    "C": 5,
+    "D": 3,
+    "E": 4
+   },
+   "alasan": {
+    "A": "Warga tidak mendapat kejelasan.",
+    "B": "Menimbulkan masalah di proses berikutnya.",
+    "C": "Ramah, cekatan, dan memberi solusi lengkap.",
+    "D": "Informatif tetapi minim bantuan.",
+    "E": "Jelas tetapi belum memandu tindak lanjut."
+   },
+   "sumber": "Kepmenpanrb 674/2026, aspek pelayanan publik"
+  },
+  {
+   "id": "00-34",
+   "tes": "TKP",
+   "modul": "00",
+   "kompetensi": "jejaring kerja",
+   "tingkat": "hots",
+   "soal": "Tugas Anda membutuhkan data dari unit lain yang sering terlambat mengirimnya. Anda akan ...",
+   "opsi": {
+    "A": "Mengajak unit tersebut menyepakati jadwal dan format bersama",
+    "B": "Mengirim pengingat kepada unit tersebut menjelang tenggat",
+    "C": "Melapor kepada atasan agar unit tersebut segera ditegur",
+    "D": "Menyusun laporan dengan perkiraan data buatan sendiri",
+    "E": "Menunggu sampai data dikirim tanpa perlu menghubungi"
+   },
+   "nilai": {
+    "A": 5,
+    "B": 4,
+    "C": 3,
+    "D": 1,
+    "E": 2
+   },
+   "alasan": {
+    "A": "Membangun kolaborasi yang berkelanjutan.",
+    "B": "Proaktif tetapi belum menyelesaikan akar masalah.",
+    "C": "Eskalasi terlalu dini.",
+    "D": "Mengorbankan keakuratan.",
+    "E": "Pasif terhadap tujuan bersama."
+   },
+   "sumber": "Kepmenpanrb 674/2026, aspek jejaring kerja"
+  },
+  {
+   "id": "00-35",
+   "tes": "TKP",
+   "modul": "00",
+   "kompetensi": "sosial budaya",
+   "tingkat": "aplikasi",
+   "soal": "Rekan baru dari daerah lain tampak canggung karena kebiasaan di kantor berbeda dengan kebiasaannya. Anda akan ...",
+   "opsi": {
+    "A": "Membiarkannya menyesuaikan diri dengan caranya sendiri",
+    "B": "Memintanya segera mengikuti kebiasaan mayoritas pegawai",
+    "C": "Menyapanya sesekali ketika kebetulan berpapasan",
+    "D": "Menertawakan perbedaannya agar suasana menjadi cair",
+    "E": "Mengajaknya mengobrol, saling mengenal, dan melibatkannya"
+   },
+   "nilai": {
+    "A": 2,
+    "B": 3,
+    "C": 4,
+    "D": 1,
+    "E": 5
+   },
+   "alasan": {
+    "A": "Tidak memberi dukungan.",
+    "B": "Membantu arah tetapi kurang menghargai latarnya.",
+    "C": "Ramah tetapi dukungannya terbatas.",
+    "D": "Merendahkan dan melukai.",
+    "E": "Menghargai keragaman secara aktif."
+   },
+   "sumber": "Kepmenpanrb 674/2026, aspek sosial budaya"
+  },
+  {
+   "id": "00-36",
+   "tes": "TKP",
+   "modul": "00",
+   "kompetensi": "adaptasi TIK",
+   "tingkat": "hots",
+   "soal": "Kantor Anda beralih ke aplikasi persuratan baru, sementara Anda sedang dikejar tenggat. Anda akan ...",
+   "opsi": {
+    "A": "Tetap memakai cara lama sampai diwajibkan sepenuhnya",
+    "B": "Mempelajari fitur yang diperlukan dan bertanya bila kesulitan",
+    "C": "Meminta rekan mengerjakan semua surat Anda di aplikasi",
+    "D": "Meminjam akun rekan agar surat dapat segera dikirim",
+    "E": "Memakai cara lama kali ini dan mengikuti pelatihan nanti"
+   },
+   "nilai": {
+    "A": 2,
+    "B": 5,
+    "C": 3,
+    "D": 1,
+    "E": 4
+   },
+   "alasan": {
+    "A": "Menolak perubahan.",
+    "B": "Adaptif sambil tetap menyelesaikan tugas.",
+    "C": "Bergantung pada orang lain.",
+    "D": "Melanggar etika dan keamanan akun.",
+    "E": "Masih berniat belajar tetapi menunda."
+   },
+   "sumber": "Kepmenpanrb 674/2026, aspek adaptasi TIK"
+  },
+  {
+   "id": "00-37",
+   "tes": "TKP",
+   "modul": "00",
+   "kompetensi": "profesionalisme",
+   "tingkat": "aplikasi",
+   "soal": "Anda diberi tugas menyusun telaah tentang topik yang belum Anda kuasai. Anda akan ...",
+   "opsi": {
+    "A": "Meminta tugas tersebut dialihkan kepada rekan yang ahli",
+    "B": "Menyalin telaah lama yang topiknya terlihat mirip",
+    "C": "Menyusun sebisanya berdasarkan pengetahuan yang dimiliki",
+    "D": "Mempelajari bahan resmi dan berdiskusi dengan yang paham",
+    "E": "Mencari bahan di internet lalu merangkumnya dengan cepat"
+   },
+   "nilai": {
+    "A": 2,
+    "B": 1,
+    "C": 3,
+    "D": 5,
+    "E": 4
+   },
+   "alasan": {
+    "A": "Menghindari tanggung jawab.",
+    "B": "Tidak akuntabel.",
+    "C": "Berusaha tetapi tidak menambah kompetensi.",
+    "D": "Membangun keahlian dengan sumber kuat.",
+    "E": "Berusaha belajar tetapi sumber belum terjamin."
+   },
+   "sumber": "Kepmenpanrb 674/2026, aspek profesionalisme"
+  },
+  {
+   "id": "00-38",
+   "tes": "TKP",
+   "modul": "00",
+   "kompetensi": "anti radikalisme",
+   "tingkat": "hots",
+   "soal": "Seorang rekan mengajak Anda ke kelompok yang membenarkan pemaksaan keyakinan dengan kekerasan. Anda akan ...",
+   "opsi": {
+    "A": "Menolak tegas, berdialog, dan melapor ke pihak berwenang",
+    "B": "Menolak ajakan tersebut tanpa memberi tanggapan lanjutan",
+    "C": "Menolak secara halus sambil mengajaknya berdiskusi",
+    "D": "Menghadiri sekali untuk mengetahui isi kegiatannya",
+    "E": "Mengikuti ajakan demi menjaga hubungan pertemanan"
+   },
+   "nilai": {
+    "A": 5,
+    "B": 3,
+    "C": 4,
+    "D": 2,
+    "E": 1
+   },
+   "alasan": {
+    "A": "Menolak sekaligus mencegah bahaya.",
+    "B": "Aman bagi diri tetapi tidak mencegah.",
+    "C": "Berupaya menyadarkan tetapi tidak melapor.",
+    "D": "Berisiko terpapar.",
+    "E": "Mendukung paham kekerasan."
+   },
+   "sumber": "Kepmenpanrb 674/2026, aspek anti radikalisme"
+  },
+  {
+   "id": "00-39",
+   "tes": "TKP",
+   "modul": "00",
+   "kompetensi": "pelayanan publik",
+   "tingkat": "hots",
+   "soal": "Beberapa pemohon mengeluhkan persyaratan layanan yang sama-sama membingungkan mereka. Anda akan ...",
+   "opsi": {
+    "A": "Menjawab setiap pemohon ketika mereka datang bertanya",
+    "B": "Meminta pemohon membaca lagi persyaratan dengan teliti",
+    "C": "Menganggapnya wajar selama layanan masih berjalan",
+    "D": "Menyampaikan keluhan itu kepada atasan saat rapat",
+    "E": "Menyusun usulan panduan yang lebih jelas untuk diterapkan"
+   },
+   "nilai": {
+    "A": 3,
+    "B": 2,
+    "C": 1,
+    "D": 4,
+    "E": 5
+   },
+   "alasan": {
+    "A": "Membantu hanya kasus per kasus.",
+    "B": "Kurang membantu pemohon.",
+    "C": "Mengabaikan mutu layanan.",
+    "D": "Meneruskan masalah tanpa membawa solusi.",
+    "E": "Memperbaiki layanan secara berkesinambungan."
+   },
+   "sumber": "Kepmenpanrb 674/2026, aspek pelayanan publik"
+  },
+  {
+   "id": "00-40",
+   "tes": "TKP",
+   "modul": "00",
+   "kompetensi": "profesionalisme",
+   "tingkat": "hots",
+   "soal": "Dua tugas penting Anda memiliki tenggat bersamaan dan Anda memperkirakan tidak sempat menuntaskan keduanya. Anda akan ...",
+   "opsi": {
+    "A": "Mengerjakan tugas yang paling mudah dan menunda lainnya",
+    "B": "Mengerjakan keduanya terburu-buru tanpa memeriksa hasil",
+    "C": "Segera membahas prioritas dan pembagian kerja dengan atasan",
+    "D": "Lembur sendiri dan melapor jika akhirnya tidak selesai",
+    "E": "Menentukan prioritas sendiri dan mengabari atasan"
+   },
+   "nilai": {
+    "A": 2,
+    "B": 1,
+    "C": 5,
+    "D": 3,
+    "E": 4
+   },
+   "alasan": {
+    "A": "Mengabaikan prioritas organisasi.",
+    "B": "Mutu hasil dikorbankan.",
+    "C": "Akuntabel dan mengantisipasi risiko lebih awal.",
+    "D": "Berkomitmen tetapi terlambat memberi tahu.",
+    "E": "Terbuka tetapi prioritas belum disepakati."
+   },
+   "sumber": "Kepmenpanrb 674/2026, aspek profesionalisme"
+  }
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "modul": "02",
+ "judul": "Pancasila: Nilai & Implementasi",
+ "kompetensi": "empat konsensus kebangsaan",
+ "status": "terverifikasi",
+ "tujuan": [
+  "Membedakan kedudukan Pancasila dan UUD 1945 dalam sistem hukum.",
+  "Membedakan nilai dasar, instrumental, dan praksis.",
+  "Menjelaskan status hukum P4.",
+  "Menghubungkan lambang, indikator, dan contoh perilaku dengan sila yang tepat."
+ ],
+ "peta": [
+  "Kedudukan Pancasila dan hierarki peraturan",
+  "Tingkat nilai dan ideologi terbuka",
+  "Status P4",
+  "Lambang sila pada Garuda Pancasila",
+  "Indikator Nilai Pancasila",
+  "Contoh penerapan bagi ASN"
+ ],
+ "bagian": [
+  {
+   "judul": "Kedudukan Pancasila",
+   "label": "Resmi",
+   "paragraf": [
+    "Pancasila disebut sebagai dasar negara, pandangan hidup, dan ideologi negara atau bangsa.",
+    "Pasal 2 UU 12/2011 menyatakan: Pancasila merupakan sumber segala sumber hukum negara. Penjelasannya menempatkan Pancasila sebagai dasar dan ideologi negara sekaligus dasar filosofis negara, sesuai Pembukaan UUD 1945 alinea keempat. Karena itu materi muatan peraturan tidak boleh bertentangan dengan nilai Pancasila.",
+    "Menurut Pasal 3 ayat (1) UU 12/2011, UUD 1945 adalah hukum dasar dalam Peraturan Perundang-undangan."
+   ],
+   "rujukan": [1, 4, 5]
+  },
+  {
+   "judul": "Hierarki peraturan perundang-undangan",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Pancasila tidak tercantum dalam daftar hierarki Pasal 7 ayat (1) UU 12/2011. Ketetapan MPR dalam daftar ini, menurut Penjelasan Pasal 7 ayat (1) huruf b, adalah Ketetapan MPRS dan MPR yang masih berlaku menurut Pasal 2 dan Pasal 4 Tap MPR Nomor I/MPR/2003.",
+    "UU 12/2011 telah diubah, antara lain oleh UU 15/2019 dan UU 13/2022. Kedua perubahan itu tidak mengubah Pasal 2 dan Pasal 7."
+   ],
+   "tabel": {
+    "kolom": ["Urutan", "Jenis peraturan"],
+    "baris": [
+     ["1", "UUD 1945"],
+     ["2", "Ketetapan MPR"],
+     ["3", "Undang-Undang atau Perpu"],
+     ["4", "Peraturan Pemerintah"],
+     ["5", "Peraturan Presiden"],
+     ["6", "Peraturan Daerah Provinsi"],
+     ["7", "Peraturan Daerah Kabupaten/Kota"]
+    ]
+   },
+   "rujukan": [9, 10, 1]
+  },
+  {
+   "judul": "Tiga tingkat nilai",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Terbitan BPIP menyebut bahwa dalam perspektif ideologi terbuka, para ahli seringkali membagi nilai menjadi tiga. Ini konsep akademik yang dikutip terbitan resmi, bukan norma undang-undang."
+   ],
+   "tabel": {
+    "kolom": ["Tingkat", "Ciri", "Contoh latihan"],
+    "baris": [
+     ["Nilai dasar (ideal)", "Ketuhanan, kemanusiaan, persatuan, kerakyatan, keadilan sosial; fundamental, statis, universal", "Sila Keadilan sosial"],
+     ["Nilai instrumental", "Penjabaran nilai dasar ke norma hukum; dinamis dan fleksibel", "Undang-undang atau peraturan pemerintah tentang jaminan sosial"],
+     ["Nilai praksis", "Refleksi, implementasi, dan aktualisasi kedua nilai dalam kehidupan nyata", "Membayar iuran dan melayani peserta"]
+    ]
+   },
+   "rujukan": [5]
+  },
+  {
+   "judul": "Ideologi terbuka dan dimensinya",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Menurut Kaelan, yang dikutip dalam materi ajar Pusdik MK, ideologi adalah kumpulan gagasan dan keyakinan yang menyeluruh dan sistematis, yang mengatur tingkah laku kelompok manusia."
+   ],
+   "butir": [
+    "Rumusan tiga dimensi dalam terbitan BPIP: idealistis (memberi harapan dan motivasi), normatif (dilaksanakan sesuai norma), dan realistis (bisa diterapkan dalam kehidupan nyata).",
+    "Rumusan Alfian: realitas (nilai berakar dan hidup di masyarakat), idealitas (harapan masa depan yang lebih baik), dan fleksibilitas (luwes untuk pengembangan pemikiran)."
+   ],
+   "rujukan": [5, 7]
+  },
+  {
+   "judul": "P4 dan status hukumnya",
+   "label": "Pendalaman",
+   "butir": [
+    "Tap MPR Nomor II/MPR/1978 memuat Pedoman Penghayatan dan Pengamalan Pancasila (P4, Ekaprasetia Pancakarsa).",
+    "Menurut Pasal 1 Tap tersebut, sebagaimana dikutip BPIP, P4 bukan tafsir Pancasila sebagai dasar negara, melainkan penuntun dan pegangan hidup.",
+    "Tap MPR Nomor XVIII/MPR/1998 mencabut Tap II/MPR/1978 dan menegaskan Pancasila sebagai dasar negara.",
+    "Tap MPR Nomor I/MPR/2003 Pasal 6 memasukkan kedua Tap itu ke kelompok yang tidak perlu tindakan hukum lebih lanjut, karena bersifat einmalig (final), telah dicabut, atau selesai dilaksanakan.",
+    "Keppres 27/1999 mencabut Keppres 10/1979 tentang BP7. Penataran P4 berhenti dan BP7 dibubarkan."
+   ],
+   "rujukan": [2, 4]
+  },
+  {
+   "judul": "Lambang sila pada Garuda Pancasila",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Menurut UU 24/2009, Lambang Negara adalah Garuda Pancasila dengan kepala menoleh lurus ke kanan, perisai berbentuk jantung yang digantung rantai di leher, dan semboyan Bhinneka Tunggal Ika pada pita yang dicengkeram.",
+    "Garis hitam tebal di tengah perisai melambangkan khatulistiwa."
+   ],
+   "tabel": {
+    "kolom": ["Sila", "Lambang", "Posisi di perisai"],
+    "baris": [
+     ["1", "Bintang bersudut lima", "Tengah"],
+     ["2", "Tali rantai bermata bulatan dan persegi", "Kiri bawah"],
+     ["3", "Pohon beringin", "Kiri atas"],
+     ["4", "Kepala banteng", "Kanan atas"],
+     ["5", "Kapas dan padi", "Kanan bawah"]
+    ]
+   },
+   "butir": [
+    "Jumlah bulu: masing-masing sayap 17, ekor 8, pangkal ekor 19, dan leher 45.",
+    "Warna perisai: merah di kanan atas dan kiri bawah, putih di kiri atas dan kanan bawah, hitam di tengah. Seluruh burung Garuda berwarna kuning emas."
+   ],
+   "rujukan": [3]
+  },
+  {
+   "judul": "Indikator Nilai Pancasila",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Peraturan BPIP 4/2022, berlaku sejak 26 Agustus 2022, mendefinisikan indikator ini sebagai perwujudan dan aktualisasi nilai Pancasila sebagai sumber segala sumber hukum negara. Indikator menjadi pedoman pembentukan kebijakan dan peraturan oleh lembaga negara, kementerian/lembaga, pemerintah daerah, dan pemerintahan desa. Jadi indikator ini bukan butir perilaku pribadi. Penyelarasan dilakukan BPIP.",
+    "Tabel berikut adalah ringkasan lima indikator tiap sila."
+   ],
+   "tabel": {
+    "kolom": ["Sila", "Ringkasan indikator"],
+    "baris": [
+     ["1", "Mengakui Tuhan Yang Maha Esa; menjamin pengamalan agama atau kepercayaan, kebebasan beribadah, keselarasan dengan hidup bermasyarakat, dan penghormatan memeluk agama"],
+     ["2", "Kemerdekaan dan kesetaraan antarbangsa; kepentingan nasional dalam hubungan antarbangsa; HAM; kesederajatan martabat manusia; saling menghargai perbedaan suku, agama, ras, dan antargolongan"],
+     ["3", "Persatuan, keutuhan wilayah, dan pengembangan kebudayaan; semangat kebangsaan; kepentingan bangsa di atas pribadi atau golongan; cinta tanah air dan rela berkorban; gotong royong"],
+     ["4", "Negara untuk semua, bukan satu golongan; hikmat kebijaksanaan; demokrasi permusyawaratan yang mewujudkan kesejahteraan; menghormati dan melaksanakan hasil musyawarah; demokrasi politik berkeadaban"],
+     ["5", "Keadilan dan kesejahteraan lahir batin; perlindungan cipta, karya, dan karsa; hak pendidikan, kesehatan, pekerjaan, dan penghidupan layak; kemandirian ekonomi; ekonomi berkeadilan, berkelanjutan, dan berwawasan lingkungan"]
+    ]
+   },
+   "rujukan": [8]
+  },
+  {
+   "judul": "Contoh penerapan bagi ASN",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Contoh berikut diringkas dari standar materi pembinaan ideologi Pancasila bagi ASN."
+   ],
+   "tabel": {
+    "kolom": ["Sila", "Contoh perilaku"],
+    "baris": [
+     ["1", "Melayani dengan ikhlas tanpa membedakan agama; beribadah sesuai kepercayaan; toleran kepada rekan yang berbeda agama"],
+     ["2", "Menghormati hak dan kewajiban sesama; disiplin; bekerja optimal; berkolaborasi dalam tim; memberi teladan menaati peraturan; kegiatan kemanusiaan"],
+     ["3", "Menghormati keragaman dan bekerja sama dalam tim; mendahulukan kepentingan bangsa saat ada konflik kepentingan"],
+     ["4", "Memakai pendekatan humanis dan dialogis; bertanggung jawab dan berpartisipasi sebagai warga"],
+     ["5", "Hidup sederhana; mendukung program peningkatan pendidikan; menjalankan pola hidup sehat dan bersih; bekerja dengan baik dan bertanggung jawab (disiplin, taat aturan, kerja sama)"]
+    ]
+   },
+   "rujukan": [5]
+  },
+  {
+   "judul": "Arah pembinaan ideologi",
+   "label": "Pendalaman",
+   "paragraf": [
+    "BPIP dibentuk melalui Perpres 7/2018 dan menerbitkan Arah Kebijakan Pembinaan Ideologi Pancasila lewat Peraturan BPIP 4/2024."
+   ],
+   "rujukan": [4, 8]
+  }
+ ],
+ "jebakan": [
+  "Pancasila adalah sumber segala sumber hukum negara, sedangkan UUD 1945 adalah hukum dasar.",
+  "Pancasila tidak masuk daftar hierarki Pasal 7 ayat (1) UU 12/2011.",
+  "Kepentingan nasional dalam hubungan antarbangsa masuk indikator sila kedua, bukan sila ketiga. Cinta tanah air masuk sila ketiga.",
+  "Pencabutan P4 tidak mencabut kedudukan Pancasila sebagai dasar negara.",
+  "Daftar 45 butir pengamalan tidak ditemukan dasar hukum berlakunya dan tidak tampak dalam teks Tap I/MPR/2003. Pelajari contoh perilaku per sila, bukan nomor butir."
+ ],
+ "ringkasan": [
+  "Pancasila: dasar negara, ideologi, dan sumber segala sumber hukum negara.",
+  "Nilai dasar bersifat tetap, nilai instrumental menjabarkannya dalam norma, nilai praksis mewujudkannya dalam kehidupan nyata.",
+  "P4 dicabut oleh Tap XVIII/MPR/1998.",
+  "Lambang sila: bintang, rantai, beringin, banteng, serta padi dan kapas.",
+  "Indikator BPIP dipakai untuk membentuk kebijakan dan peraturan."
+ ],
+ "sumber": [
+  { "id": 1, "judul": "UU 12/2011 tentang Pembentukan Peraturan Perundang-undangan", "url": "https://peraturan.bpk.go.id/Download/28610/UU%2012%20Tahun%202011.pdf", "diakses": "2026-12-29" },
+  { "id": 2, "judul": "Ketetapan MPR RI Nomor I/MPR/2003", "url": "https://peraturan.bpk.go.id/Download/86368/ketetapan-mpr-ri-nomor-i-mpr-2003-1325650924.pdf", "diakses": "2026-12-29" },
+  { "id": 3, "judul": "UU 24/2009 (ketentuan Lambang Negara)", "url": "https://peraturan.bpk.go.id/Download/27970/UU%20Nomor%2024%20Tahun%202009.pdf", "diakses": "2026-12-29" },
+  { "id": 4, "judul": "Peraturan BPIP 4/2024 tentang Arah Kebijakan Pembinaan Ideologi Pancasila", "url": "https://peraturan.go.id/files/peraturan-bpip-no-4-tahun-2024.pdf", "diakses": "2026-12-29" },
+  { "id": 5, "judul": "Keputusan Kepala BPIP 55/2024, standar materi PIP bagi ASN", "url": "https://jdih.bpip.go.id/common/dokumen/2024_kep_kabpip_55_standarmateripipbagiasn_signed.pdf", "diakses": "2026-12-29" },
+  { "id": 7, "judul": "Materi ajar Pusdik Mahkamah Konstitusi (bukan norma)", "url": "https://pusdik.mkri.id/uploadedfiles/materi/Materi_3.pdf", "diakses": "2026-12-29" },
+  { "id": 8, "judul": "Peraturan BPIP 4/2022 tentang Indikator Nilai Pancasila", "url": "https://peraturan.go.id/files/bn814-2022.pdf", "diakses": "2026-12-29" },
+  { "id": 9, "judul": "UU 15/2019 tentang Perubahan atas UU 12/2011", "url": "https://peraturan.go.id/files/uu15-2019bt.pdf", "diakses": "2026-12-29" },
+  { "id": 10, "judul": "UU 13/2022 tentang Perubahan Kedua atas UU 12/2011", "url": "https://peraturan.go.id/files/uu13-2022.pdf", "diakses": "2026-12-29" }
+ ]
+}

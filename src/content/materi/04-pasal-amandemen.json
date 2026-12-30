@@ -1,0 +1,268 @@
+{
+ "modul": "04",
+ "judul": "Pasal & Amandemen UUD 1945",
+ "kompetensi": "empat konsensus kebangsaan",
+ "status": "terverifikasi",
+ "tujuan": [
+  "Menjelaskan alasan dan isi Dekrit Presiden 5 Juli 1959.",
+  "Menyebut lima kesepakatan dasar MPR dan akibat perubahan secara adendum.",
+  "Membedakan materi empat perubahan UUD 1945.",
+  "Menentukan pasal yang relevan, termasuk hak asasi manusia, dalam studi kasus.",
+  "Menerapkan syarat perubahan UUD menurut Pasal 37."
+ ],
+ "peta": [
+  "Dekrit 5 Juli 1959",
+  "Lima kesepakatan dasar",
+  "Empat perubahan",
+  "Sistematika setelah perubahan",
+  "Pasal prioritas",
+  "Hak asasi manusia",
+  "Cara perubahan menurut Pasal 37"
+ ],
+ "bagian": [
+  {
+   "judul": "Dekrit Presiden 5 Juli 1959",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Anjuran untuk kembali ke UUD 1945, yang disampaikan dalam amanat 22 April 1959, tidak memperoleh keputusan Konstituante. Sebagian besar anggota menyatakan tidak akan hadir lagi, sehingga Konstituante tidak mungkin menyelesaikan tugasnya.",
+    "UUD 1945 ditetapkan 18 Agustus 1945, diberlakukan kembali 5 Juli 1959, dan dikukuhkan secara aklamasi oleh DPR pada 22 Juli 1959."
+   ],
+   "butir": [
+    "Isi pertama: pembubaran Konstituante.",
+    "Isi kedua: UUD 1945 berlaku lagi dan UUDS tidak berlaku.",
+    "Isi ketiga: pembentukan MPRS dan DPAS dalam waktu sesingkat-singkatnya.",
+    "Konsiderans menyatakan Piagam Jakarta 22 Juni 1945 menjiwai UUD 1945 dan merupakan rangkaian kesatuan dengan konstitusi tersebut."
+   ],
+   "rujukan": [
+    3,
+    2
+   ]
+  },
+  {
+   "judul": "Lima kesepakatan dasar MPR",
+   "label": "Pendalaman",
+   "butir": [
+    "Tidak mengubah Pembukaan UUD 1945.",
+    "Tetap mempertahankan Negara Kesatuan Republik Indonesia.",
+    "Mempertegas sistem pemerintahan presidensial.",
+    "Penjelasan UUD 1945 yang memuat hal-hal normatif dimasukkan ke dalam pasal-pasal.",
+    "Perubahan dilakukan dengan cara adendum."
+   ],
+   "paragraf": [
+    "Akibat cara adendum, naskah resmi terdiri atas lima bagian: naskah asli serta Perubahan I sampai IV. Satu Naskah bukan naskah resmi, melainkan risalah atau lampiran untuk memudahkan pemahaman."
+   ],
+   "rujukan": [
+    2
+   ]
+  },
+  {
+   "judul": "Empat perubahan UUD 1945",
+   "label": "Pendalaman",
+   "tabel": {
+    "kolom": [
+     "Perubahan",
+     "Diputuskan",
+     "Forum",
+     "Materi pokok"
+    ],
+    "baris": [
+     [
+      "Pertama",
+      "19 Oktober 1999",
+      "Sidang Umum 1999",
+      "Masa jabatan Presiden dibatasi (dipilih kembali hanya sekali) dan kekuasaan membentuk undang-undang di DPR."
+     ],
+     [
+      "Kedua",
+      "18 Agustus 2000",
+      "Sidang Tahunan 2000",
+      "Pemerintah daerah, DPR, wilayah negara, warga negara, hak asasi manusia, pertahanan dan keamanan, lambang negara dan lagu kebangsaan."
+     ],
+     [
+      "Ketiga",
+      "9 November 2001",
+      "Sidang Tahunan 2001",
+      "Kedaulatan dan negara hukum (Pasal 1), MPR, kepresidenan, DPD, pemilu, keuangan, BPK, dan kekuasaan kehakiman."
+     ],
+     [
+      "Keempat",
+      "10 Agustus 2002",
+      "Sidang Tahunan 2002",
+      "Pendidikan dan kebudayaan, perekonomian dan kesejahteraan sosial, Pasal 37, Aturan Peralihan, Aturan Tambahan, serta penghapusan DPA."
+     ]
+    ]
+   },
+   "butir": [
+    "Perubahan Keempat menghapus judul Bab IV dan memindahkan Pasal 16 ke Bab III.",
+    "Perubahan Keempat juga menomori ulang Pasal 3 ayat (3) dan (4) menjadi ayat (2) dan (3), serta Pasal 25E menjadi Pasal 25A."
+   ],
+   "rujukan": [
+    2
+   ]
+  },
+  {
+   "judul": "Sistematika setelah perubahan",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Menurut Pasal II Aturan Tambahan, UUD 1945 terdiri atas Pembukaan dan pasal-pasal. Penjelasan tidak lagi menjadi bagiannya. Bab disusun dari I sampai XVI, ditambah Bab VIIA, VIIB, VIIIA, IXA, dan XA, sedangkan Bab IV dihapus."
+   ],
+   "tabel": {
+    "kolom": [
+     "Bab",
+     "Judul",
+     "Pasal"
+    ],
+    "baris": [
+     ["I", "Bentuk dan Kedaulatan", "1"],
+     ["II dan III", "MPR; Kekuasaan Pemerintahan Negara", "2 sampai 16"],
+     ["V", "Kementerian Negara", "17"],
+     ["VI", "Pemerintah Daerah", "18 sampai 18B"],
+     ["VII dan VIIA", "DPR; DPD", "19 sampai 22D"],
+     ["VIIB", "Pemilihan Umum", "22E"],
+     ["VIII dan VIIIA", "Hal Keuangan; BPK", "23 sampai 23G"],
+     ["IX", "Kekuasaan Kehakiman", "24 sampai 25"],
+     ["IXA", "Wilayah Negara", "25A"],
+     ["X", "Warga Negara dan Penduduk", "26 sampai 28"],
+     ["XA", "Hak Asasi Manusia", "28A sampai 28J"],
+     ["XI", "Agama", "29"],
+     ["XII", "Pertahanan dan Keamanan Negara", "30"],
+     ["XIII", "Pendidikan dan Kebudayaan", "31 sampai 32"],
+     ["XIV", "Perekonomian Nasional dan Kesejahteraan Sosial", "33 sampai 34"],
+     ["XV", "Bendera, Bahasa, Lambang Negara, serta Lagu Kebangsaan", "35 sampai 36C"],
+     ["XVI", "Perubahan Undang-Undang Dasar", "37"]
+    ]
+   },
+   "rujukan": [
+    1
+   ]
+  },
+  {
+   "judul": "Pasal prioritas: negara, daerah, dan warga negara",
+   "label": "Resmi",
+   "tabel": {
+    "kolom": [
+     "Pasal",
+     "Isi pokok"
+    ],
+    "baris": [
+     ["1", "Negara Kesatuan berbentuk Republik (ayat 1); kedaulatan di tangan rakyat dan dilaksanakan menurut UUD (ayat 2); negara hukum (ayat 3)."],
+     ["18 ayat (1) dan (2)", "NKRI dibagi atas provinsi, provinsi atas kabupaten dan kota; pemerintahan daerah berasas otonomi dan tugas pembantuan."],
+     ["18 ayat (3) sampai (6)", "DPRD dipilih lewat pemilu; Gubernur, Bupati, dan Walikota dipilih secara demokratis; otonomi seluas-luasnya kecuali urusan pemerintahan yang oleh undang-undang ditentukan sebagai urusan Pemerintah Pusat; daerah menetapkan peraturan daerah."],
+     ["18A dan 18B", "Hubungan pusat dan daerah; daerah khusus atau istimewa (18B ayat 1); masyarakat hukum adat (18B ayat 2)."],
+     ["25A", "Negara kepulauan berciri Nusantara; batas dan hak ditetapkan undang-undang."],
+     ["26", "Warga negara: orang bangsa Indonesia asli dan bangsa lain yang disahkan undang-undang. Penduduk: WNI dan orang asing yang tinggal di Indonesia."],
+     ["27", "Kedudukan sama dalam hukum dan pemerintahan (ayat 1); pekerjaan dan penghidupan layak (ayat 2); pembelaan negara (ayat 3)."],
+     ["28", "Kemerdekaan berserikat, berkumpul, dan mengeluarkan pikiran, ditetapkan dengan undang-undang."],
+     ["29", "Negara berdasar atas Ketuhanan Yang Maha Esa (ayat 1); kemerdekaan memeluk agama dan beribadat (ayat 2)."],
+     ["30", "Pertahanan dan keamanan negara (dirinci pada modul Bela Negara)."]
+    ]
+   },
+   "rujukan": [
+    1
+   ]
+  },
+  {
+   "judul": "Pasal prioritas: pendidikan, ekonomi, sosial, dan simbol negara",
+   "label": "Resmi",
+   "tabel": {
+    "kolom": [
+     "Pasal",
+     "Isi pokok"
+    ],
+    "baris": [
+     ["31", "Hak pendidikan; wajib pendidikan dasar dan pemerintah wajib membiayainya; satu sistem pendidikan nasional yang meningkatkan iman, takwa, dan akhlak mulia; anggaran minimal 20% APBN dan APBD; memajukan iptek dengan menjunjung nilai agama dan persatuan."],
+     ["32", "Memajukan kebudayaan nasional (ayat 1) dan memelihara bahasa daerah (ayat 2)."],
+     ["33 ayat (1) sampai (3)", "Usaha bersama berasas kekeluargaan; cabang produksi penting dikuasai negara; bumi, air, dan kekayaan alam dikuasai negara untuk sebesar-besar kemakmuran rakyat."],
+     ["33 ayat (4) dan (5)", "Demokrasi ekonomi dengan prinsip kebersamaan, efisiensi berkeadilan, berkelanjutan, berwawasan lingkungan, kemandirian, dan keseimbangan; pengaturan dengan undang-undang."],
+     ["34", "Fakir miskin dan anak terlantar dipelihara negara; jaminan sosial dan pemberdayaan; fasilitas pelayanan kesehatan dan umum; pengaturan dengan undang-undang."],
+     ["35 sampai 36C", "Sang Merah Putih (35); Bahasa Indonesia (36); Garuda Pancasila dan Bhinneka Tunggal Ika (36A); Indonesia Raya (36B); pengaturan dengan undang-undang (36C)."]
+    ]
+   },
+   "rujukan": [
+    1
+   ]
+  },
+  {
+   "judul": "Hak asasi manusia: Pasal 28A sampai 28J",
+   "label": "Resmi",
+   "tabel": {
+    "kolom": [
+     "Pasal",
+     "Isi pokok"
+    ],
+    "baris": [
+     ["28A", "Hidup dan mempertahankan kehidupan."],
+     ["28B", "Berkeluarga lewat perkawinan sah; hak anak atas tumbuh kembang dan perlindungan."],
+     ["28C", "Mengembangkan diri; pendidikan, iptek, seni, budaya; memperjuangkan hak secara kolektif."],
+     ["28D", "Kepastian hukum yang adil; imbalan kerja layak; kesempatan sama dalam pemerintahan; kewarganegaraan."],
+     ["28E", "Agama, pendidikan, pekerjaan, kewarganegaraan, tempat tinggal; keyakinan; berserikat, berkumpul, berpendapat."],
+     ["28F", "Komunikasi dan informasi."],
+     ["28G", "Perlindungan diri, keluarga, harta, dan rasa aman; bebas penyiksaan; suaka politik."],
+     ["28H", "Hidup sejahtera, tempat tinggal, lingkungan sehat, kesehatan; perlakuan khusus; jaminan sosial; hak milik."],
+     ["28I", "Hak yang tidak dapat dikurangi; bebas diskriminasi; identitas budaya dan masyarakat tradisional; tanggung jawab negara, terutama pemerintah."],
+     ["28J", "Wajib menghormati hak asasi orang lain dan tunduk pada pembatasan dengan undang-undang."]
+    ]
+   },
+   "butir": [
+    "Pasal 28I ayat (1), tidak dapat dikurangi dalam keadaan apa pun: hak hidup, tidak disiksa, kemerdekaan pikiran dan hati nurani, beragama, tidak diperbudak, diakui sebagai pribadi di hadapan hukum, dan tidak dituntut atas dasar hukum yang berlaku surut.",
+    "Pasal 28J ayat (2): pembatasan ditetapkan dengan undang-undang demi hak orang lain, serta untuk memenuhi tuntutan yang adil sesuai pertimbangan moral, nilai agama, keamanan, dan ketertiban umum dalam masyarakat demokratis."
+   ],
+   "rujukan": [
+    1
+   ]
+  },
+  {
+   "judul": "Cara mengubah UUD: Pasal 37",
+   "label": "Resmi",
+   "paragraf": [
+    "Yang berwenang mengubah dan menetapkan UUD adalah MPR (Pasal 3 ayat (1)). Dalam naskah asli, Pasal 37 mensyaratkan kehadiran 2/3 anggota dan putusan 2/3 dari yang hadir."
+   ],
+   "butir": [
+    "Usul diagendakan bila diajukan sekurang-kurangnya 1/3 anggota MPR.",
+    "Usul diajukan tertulis dan menunjukkan jelas bagian yang diubah beserta alasannya.",
+    "Sidang dihadiri sekurang-kurangnya 2/3 anggota MPR.",
+    "Putusan disetujui sekurang-kurangnya 50% ditambah satu anggota dari seluruh anggota MPR.",
+    "Bentuk Negara Kesatuan Republik Indonesia tidak dapat diubah."
+   ],
+   "rujukan": [
+    1,
+    3
+   ]
+  }
+ ],
+ "jebakan": [
+  "Angka Pasal 37: 1/3 untuk usul, 2/3 untuk kehadiran, dan 50% ditambah satu dari seluruh anggota untuk putusan. Rumus 2/3 dari yang hadir adalah aturan lama.",
+  "Yang tidak dapat diubah menurut Pasal 37 ayat (5) adalah bentuk NKRI. Pembukaan tidak diubah berdasarkan kesepakatan dasar.",
+  "Adendum tidak mengganti naskah lama. Dekrit 5 Juli 1959 bukan amandemen.",
+  "Hak asasi manusia (28A sampai 28J) masuk pada Perubahan Kedua, negara hukum (1 ayat 3) pada Ketiga, Pasal 31 dan 33 ayat (4) pada Keempat.",
+  "Pasal 33 ayat (1) sampai (3) berasal dari naskah asli, sedangkan ayat (4) dan (5) tambahan. Pasal 29, 35, dan 36 tidak diubah.",
+  "Pasal 28 berasal dari naskah asli dan berbeda dari Pasal 28E ayat (3)."
+ ],
+ "ringkasan": [
+  "Dekrit 5 Juli 1959: Konstituante dibubarkan, UUD 1945 berlaku lagi, MPRS dan DPAS dibentuk.",
+  "Lima kesepakatan: Pembukaan tetap, NKRI tetap, presidensial dipertegas, muatan normatif Penjelasan masuk pasal, dan adendum.",
+  "Empat perubahan diputuskan pada 1999, 2000, 2001, dan 2002.",
+  "Setelah perubahan, UUD 1945 terdiri atas Pembukaan dan pasal-pasal.",
+  "Pasal 37: 1/3 usul, 2/3 hadir, 50% ditambah satu dari seluruh anggota, dan bentuk NKRI tidak dapat diubah."
+ ],
+ "sumber": [
+  {
+   "id": 1,
+   "judul": "UUD 1945 (Satu Naskah), Sekretariat Jenderal MPR",
+   "url": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf",
+   "diakses": "2026-12-29"
+  },
+  {
+   "id": 2,
+   "judul": "UUD 1945 dan UU Mahkamah Konstitusi, terbitan Mahkamah Konstitusi",
+   "url": "https://www.mkri.id/public/content/infoumum/regulation/pdf/UUD%2045%2C%20UU%20MK%2C%20UU%20MK%20perubahan%20baru.pdf",
+   "diakses": "2026-12-29"
+  },
+  {
+   "id": 3,
+   "judul": "Keputusan Presiden Nomor 150 Tahun 1959 beserta lampiran UUD 1945",
+   "url": "https://peraturan.bpk.go.id/Download/87103/Kepres%20No.150%20Tahun%201959.pdf",
+   "diakses": "2026-12-29"
+  }
+ ]
+}

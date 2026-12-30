@@ -1,0 +1,149 @@
+{
+ "modul": "18",
+ "judul": "Berhitung",
+ "kompetensi": "berhitung",
+ "status": "terverifikasi",
+ "tujuan": [
+  "Menghitung operasi campuran dengan urutan yang benar.",
+  "Mengolah pecahan, desimal, dan persen serta mengubah satu bentuk ke bentuk lain.",
+  "Memilih cara hitung cepat tanpa mengubah nilai."
+ ],
+ "peta": [
+  "Cakupan menurut kisi-kisi",
+  "Urutan operasi",
+  "Pecahan",
+  "Desimal",
+  "Persen",
+  "Cara hitung cepat",
+  "Contoh dibahas"
+ ],
+ "bagian": [
+  {
+   "judul": "Cakupan menurut kisi-kisi",
+   "label": "Resmi",
+   "paragraf": [
+    "Kisi-kisi TIU menyebut berhitung sebagai kemampuan hitung sederhana."
+   ],
+   "rujukan": [1]
+  },
+  {
+   "judul": "Urutan operasi",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Catatan: sebagian aturan matematika baku di modul ini (urutan rinci, rumus pecahan, aturan desimal, dan cara cepat persen) BELUM TERVERIFIKASI pada sumber yang dibuka. Rujukan buku hanya mendukung topiknya."
+   ],
+   "butir": [
+    "Pertama, kerjakan isi kurung.",
+    "Kedua, pangkat dan akar.",
+    "Ketiga, kali dan bagi, dari kiri ke kanan.",
+    "Keempat, tambah dan kurang, dari kiri ke kanan.",
+    "Contoh: 20 - 12 : 4 × 2 = 20 - 3 × 2 = 20 - 6 = 14."
+   ],
+   "rujukan": [2]
+  },
+  {
+   "judul": "Pecahan",
+   "label": "Pendalaman",
+   "tabel": {
+    "kolom": ["Operasi", "Cara", "Contoh"],
+    "baris": [
+     ["Tambah dan kurang", "Samakan penyebut, lalu olah pembilang", "1/2 + 1/5 = 5/10 + 2/10 = 7/10"],
+     ["Kali", "Pembilang kali pembilang, penyebut kali penyebut", "2/5 × 3/4 = 6/20 = 3/10"],
+     ["Bagi", "Kalikan dengan kebalikan pembagi", "3/5 : 9/10 = 3/5 × 10/9 = 2/3"],
+     ["Campuran", "p q/r = (p × r + q)/r", "2 1/3 = 7/3"]
+    ]
+   },
+   "butir": [
+    "Penyebut dan pembagi tidak boleh nol.",
+    "Sederhanakan silang sebelum mengalikan agar angkanya kecil."
+   ],
+   "rujukan": [2]
+  },
+  {
+   "judul": "Desimal",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Bilangan rasional dapat ditulis sebagai pecahan maupun desimal, jadi pilih bentuk yang paling mudah dihitung."
+   ],
+   "butir": [
+    "Kali: kalikan tanpa koma, lalu jumlahkan banyak angka di belakang koma dari kedua faktor. Contoh: 1,5 × 0,04 = 0,060 = 0,06.",
+    "Bagi: kalikan kedua bilangan dengan pangkat 10 yang sama. Contoh: 4,5 : 0,15 = 450 : 15 = 30."
+   ],
+   "rujukan": [2]
+  },
+  {
+   "judul": "Persen",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Persen adalah pecahan per seratus. a% dari b sama dengan a × b / 100, sehingga sama juga dengan b% dari a. Contoh: 16% dari 25 = 25% dari 16 = 4."
+   ],
+   "tabel": {
+    "kolom": ["Persen", "Pecahan", "Desimal"],
+    "baris": [
+     ["12,5%", "1/8", "0,125"],
+     ["25%", "1/4", "0,25"],
+     ["37,5%", "3/8", "0,375"],
+     ["75%", "3/4", "0,75"]
+    ]
+   },
+   "rujukan": [2]
+  },
+  {
+   "judul": "Cara hitung cepat",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Urutan berikut adalah strategi latihan yang disusun untuk modul ini, bukan ketentuan resmi ujian."
+   ],
+   "butir": [
+    "Cari faktor bersama (sifat distributif): 36 × 14 + 64 × 14 = 100 × 14 = 1.400.",
+    "Tukar atau kelompokkan faktor (sifat komutatif dan asosiatif): 25 × 17 × 4 = 100 × 17 = 1.700.",
+    "Ubah desimal atau persen ke pecahan: 0,125 × 56 = 56 : 8 = 7.",
+    "Perkirakan besar hasil sebelum memilih opsi, terutama untuk memeriksa letak koma."
+   ],
+   "rujukan": [2]
+  },
+  {
+   "judul": "Contoh dibahas",
+   "label": "Pendalaman",
+   "tabel": {
+    "kolom": ["Soal", "Langkah", "Hasil"],
+    "baris": [
+     ["5 + 18 : 3 × (7 - 5)", "Kurung 2, lalu 18 : 3 = 6, 6 × 2 = 12, 5 + 12.", "17"],
+     ["1 1/4 : 5/8", "5/4 × 8/5.", "2"],
+     ["0,75 × 36 - 20% dari 45", "27 - 9.", "18"],
+     ["30% dari x = 24", "x = 24 : 0,3 = 240 : 3.", "80"],
+     ["Pecahan atau desimal terbesar: 4/7, 0,57, 56%", "4/7 = 0,5714..., lebih besar dari 0,57 dan 0,56.", "4/7"]
+    ]
+   },
+   "rujukan": [2]
+  }
+ ],
+ "jebakan": [
+  "Menambah atau mengurang lebih dahulu padahal ada kali atau bagi.",
+  "Mengerjakan bagi dan kali tidak dari kiri ke kanan.",
+  "Menjumlahkan penyebut saat menambah pecahan.",
+  "Lupa membalik pembagi saat membagi pecahan.",
+  "Salah meletakkan koma desimal.",
+  "Memakai jumlah hasil sebagai jawaban padahal yang ditanya selisih, persen kelebihan, atau bilangan semula."
+ ],
+ "ringkasan": [
+  "Kurung, pangkat atau akar, kali atau bagi, lalu tambah atau kurang.",
+  "Tambah pecahan perlu penyebut sama; bagi pecahan berarti kali kebalikannya.",
+  "a% dari b = b% dari a.",
+  "Cari faktor bersama dan bentuk pecahan sebelum menghitung panjang."
+ ],
+ "sumber": [
+  {
+   "id": 1,
+   "judul": "Kepmen PANRB 674/2026 (dibaca dari salinan pihak ketiga; tautan ke portal JDIH Kementerian PANRB)",
+   "url": "https://jdih.menpan.go.id/",
+   "diakses": "2026-12-29"
+  },
+  {
+   "id": 2,
+   "judul": "Matematika untuk SMP/MTs Kelas VII, Pusat Perbukuan Kemendikbudristek (salinan Wayback, hanya sebagian berkas)",
+   "url": "https://web.archive.org/web/20240708004320/https://static.buku.kemdikbud.go.id/content/pdf/bukuteks/kurikulum21/Matematika-BS-KLS-VII.pdf",
+   "diakses": "2026-12-29"
+  }
+ ]
+}

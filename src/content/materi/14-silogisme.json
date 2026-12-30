@@ -1,0 +1,184 @@
+{
+ "modul": "14",
+ "judul": "Silogisme",
+ "kompetensi": "silogisme",
+ "status": "terverifikasi",
+ "tujuan": [
+  "Menarik satu simpulan yang pasti benar dari premis tanpa menambah asumsi.",
+  "Memakai modus ponens, modus tollens, silogisme hipotetis, dan kontraposisi.",
+  "Menyimpulkan dari pernyataan semua, sebagian, dan tidak ada.",
+  "Menyusun ingkaran pernyataan semua, sebagian, dan jika maka.",
+  "Mengenali simpulan yang tampak benar tetapi tidak valid."
+ ],
+ "peta": [
+  "Cakupan menurut kisi-kisi",
+  "Arti valid",
+  "Cara cepat mengerjakan",
+  "Pernyataan jika maka",
+  "Pernyataan semua, sebagian, dan tidak ada",
+  "Ingkaran",
+  "Contoh dibahas"
+ ],
+ "bagian": [
+  {
+   "judul": "Cakupan menurut kisi-kisi",
+   "label": "Resmi",
+   "paragraf": [
+    "Kisi-kisi TIU meminta peserta bernalar deduktif dengan menghubungkan premis untuk menarik satu simpulan yang pasti benar, tanpa asumsi di luar informasi."
+   ],
+   "rujukan": [1]
+  },
+  {
+   "judul": "Arti valid",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Premis adalah pernyataan yang diberikan soal. Sebuah argumen tidak valid bila masih ada kasus ketika semua premisnya benar tetapi simpulannya salah.",
+    "Jadi uji setiap opsi dengan satu pertanyaan: dapatkah saya membayangkan keadaan yang memenuhi semua premis tetapi membuat opsi ini salah? Jika dapat, opsi itu bukan simpulan yang pasti benar.",
+    "Yang diuji adalah hubungan antarpernyataan. Terima premis apa adanya, sekalipun terasa aneh menurut pengalaman sehari-hari."
+   ],
+   "rujukan": [2]
+  },
+  {
+   "judul": "Cara cepat mengerjakan",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Langkah berikut adalah strategi latihan yang disusun untuk modul ini, bukan ketentuan resmi ujian. Soal latihan memberi 54 detik per soal."
+   ],
+   "butir": [
+    "10 detik: kenali bentuk premis, apakah jika maka atau semua, sebagian, tidak ada.",
+    "15 detik: beri huruf pada tiap pernyataan, misalnya p, q, r, agar kalimat panjang menjadi pendek.",
+    "15 detik: sambungkan premis lewat bagian yang muncul dua kali. Bagian itu tidak muncul lagi di simpulan.",
+    "14 detik: cocokkan dengan opsi, lalu coret yang membalik arah, meluaskan sebagian menjadi semua, atau membawa informasi baru.",
+    "Anggapan modul ini untuk latihan: kata sebagian dibaca minimal satu. Dari sebagian saja jangan menyimpulkan bahwa sisanya tidak begitu.",
+    "Anggapan modul ini juga: dari premis semua, jangan menyimpulkan sebagian bila soal tidak menyatakan bahwa anggotanya ada."
+   ],
+   "rujukan": [1, 2]
+  },
+  {
+   "judul": "Pernyataan jika maka",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Pada pernyataan jika p maka q, p adalah syarat di depan dan q adalah akibatnya. Modus ponens juga berlaku untuk bentuk umum: jika setiap x yang bersifat p juga bersifat q, dan c bersifat p, maka c bersifat q."
+   ],
+   "tabel": {
+    "kolom": ["Bentuk", "Premis", "Simpulan", "Sah?"],
+    "baris": [
+     ["Modus ponens", "Jika p maka q. p.", "q", "Ya"],
+     ["Modus tollens", "Jika p maka q. Tidak q.", "Tidak p", "Ya"],
+     ["Silogisme hipotetis", "Jika p maka q. Jika q maka r.", "Jika p maka r", "Ya"],
+     ["Kekeliruan konvers", "Jika p maka q. q.", "p", "Tidak"],
+     ["Kekeliruan invers", "Jika p maka q. Tidak p.", "Tidak q", "Tidak"]
+    ]
+   },
+   "butir": [
+    "Kontraposisi dari jika p maka q adalah jika tidak q maka tidak p. Keduanya setara.",
+    "Konvers, yaitu jika q maka p, bisa salah walaupun pernyataan asalnya benar.",
+    "Contoh invers: anggota klub bahasa Inggris pasti bisa berbahasa Inggris. Gina bukan anggota, tetapi belum tentu ia tidak bisa berbahasa Inggris.",
+    "Rantai panjang dikerjakan bertahap. Jika akhir rantai disangkal, penyangkalan menjalar mundur sampai awal rantai."
+   ],
+   "rujukan": [2, 4]
+  },
+  {
+   "judul": "Pernyataan semua, sebagian, dan tidak ada",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Silogisme kategoris memakai dua premis dan satu simpulan. Term penengah, yaitu kelompok yang disebut di kedua premis, menghubungkan keduanya.",
+    "Jika semua A adalah B dan semua B adalah C, maka semua A adalah C. Hubungan ini dapat diperiksa dengan diagram lingkaran: lingkaran A di dalam B, dan B di dalam C.",
+    "Arah tidak boleh dibalik. Semua manusia adalah organisme tidak berarti semua organisme adalah manusia."
+   ],
+   "tabel": {
+    "kolom": ["Keadaan premis", "Akibat bagi simpulan"],
+    "baris": [
+     ["Ada satu premis sebagian", "Simpulan harus sebagian, tidak boleh semua"],
+     ["Ada satu premis negatif (tidak atau bukan)", "Simpulan harus negatif"],
+     ["Kedua premis sebagian", "Tidak sah ditarik simpulan"],
+     ["Kedua premis negatif", "Tidak sah ditarik simpulan"]
+    ]
+   },
+   "butir": [
+    "Aturan di tabel adalah syarat penyaring, bukan jaminan. Opsi yang lolos tetap perlu diuji dengan diagram atau contoh tandingan.",
+    "Semua A adalah B dan sebagian C adalah B tidak menjamin ada C yang A. Anggota C itu bisa berada di B di luar lingkaran A."
+   ],
+   "rujukan": [3, 5]
+  },
+  {
+   "judul": "Ingkaran",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Ingkaran adalah penyangkalan yang tepat: bila pernyataan asal benar, ingkarannya salah, dan sebaliknya. Ingkaran semua bukan tidak ada."
+   ],
+   "tabel": {
+    "kolom": ["Pernyataan", "Ingkarannya", "Bukan ingkarannya"],
+    "baris": [
+     ["Semua A adalah B", "Ada A yang bukan B", "Tidak ada A yang B"],
+     ["Sebagian A adalah B", "Tidak ada A yang B", "Sebagian A bukan B"],
+     ["Tidak ada A yang B", "Sebagian A adalah B", "Semua A adalah B"],
+     ["Jika p maka q", "p dan tidak q", "Jika tidak p maka tidak q"]
+    ]
+   },
+   "rujukan": [2]
+  },
+  {
+   "judul": "Contoh dibahas",
+   "label": "Pendalaman",
+   "tabel": {
+    "kolom": ["Premis", "Jalan pikir", "Simpulan"],
+    "baris": [
+     ["Jika stok habis, toko tutup. Toko tidak tutup.", "Akibat disangkal, jadi pakai modus tollens.", "Stok tidak habis."],
+     ["Jika Ani rajin, ia naik kelas. Ani naik kelas.", "Ini mengakui akibat. Ada kemungkinan sebab lain.", "Tidak dapat dipastikan bahwa Ani rajin."],
+     ["Semua penari berlatih. Sebagian siswa adalah penari.", "Penari menjadi penghubung. Ada premis sebagian.", "Sebagian siswa berlatih."],
+     ["Tidak ada reptil yang menyusui. Sebagian hewan di kandang adalah reptil.", "Ada premis negatif dan premis sebagian.", "Sebagian hewan di kandang tidak menyusui."],
+     ["Semua kursi di ruang itu baru. Tentukan ingkarannya.", "Cukup satu kursi yang tidak baru.", "Ada kursi di ruang itu yang tidak baru."]
+    ]
+   },
+   "rujukan": [2, 3, 5]
+  }
+ ],
+ "jebakan": [
+  "Membalik arah: dari jika p maka q dan q, lalu menyimpulkan p.",
+  "Menyangkal syarat: dari tidak p lalu menyimpulkan tidak q.",
+  "Mengubah sebagian menjadi semua, atau menganggap sebagian berarti sisanya tidak.",
+  "Menghubungkan dua kelompok hanya karena sama-sama memiliki satu sifat.",
+  "Menganggap ingkaran semua adalah tidak ada.",
+  "Memilih pernyataan yang benar di dunia nyata tetapi tidak mengikuti dari premis."
+ ],
+ "ringkasan": [
+  "Simpulan harus benar pada setiap keadaan yang memenuhi premis.",
+  "Sah: modus ponens, modus tollens, silogisme hipotetis, dan kontraposisi.",
+  "Tidak sah: konvers dan invers.",
+  "Pada silogisme kategoris dua premis yang sah: jika satu premis sebagian, simpulan sebagian; jika satu premis negatif, simpulan negatif.",
+  "Ingkaran semua adalah ada yang tidak. Ingkaran sebagian adalah tidak ada. Ingkaran jika p maka q adalah p dan tidak q."
+ ],
+ "sumber": [
+  {
+   "id": 1,
+   "judul": "Kepmen PANRB 674/2026 (dibaca dari salinan pihak ketiga; tautan ke portal JDIH Kementerian PANRB)",
+   "url": "https://jdih.menpan.go.id/",
+   "diakses": "2026-12-29"
+  },
+  {
+   "id": 2,
+   "judul": "Universitas Terbuka, MPMT5103 Modul 1 Logika Matematika (Wahyudin)",
+   "url": "https://pustaka.ut.ac.id/lib/wp-content/uploads/pdfmk/MPMT5103-M1.pdf",
+   "diakses": "2026-12-29"
+  },
+  {
+   "id": 3,
+   "judul": "Universitas Terbuka, ISIP4211 Modul 1 Pengenalan Logika",
+   "url": "https://pustaka.ut.ac.id/lib/wp-content/uploads/pdfmk/ISIP4211-M1.pdf",
+   "diakses": "2026-12-29"
+  },
+  {
+   "id": 4,
+   "judul": "Poliban Press, Logika Matematika",
+   "url": "https://press.poliban.ac.id/uploads/file/9786237694724.pdf",
+   "diakses": "2026-12-29"
+  },
+  {
+   "id": 5,
+   "judul": "IIQ Jakarta, buku ajar Ilmu Logika (Mantiq)",
+   "url": "https://repository.iiq.ac.id/bitstream/123456789/4289/1/BUKU%20MANTIQ%20FIX.pdf",
+   "diakses": "2026-12-29"
+  }
+ ]
+}

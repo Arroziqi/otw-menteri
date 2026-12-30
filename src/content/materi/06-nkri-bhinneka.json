@@ -1,0 +1,218 @@
+{
+ "modul": "06",
+ "judul": "NKRI & Bhinneka Tunggal Ika",
+ "kompetensi": "empat konsensus kebangsaan",
+ "status": "terverifikasi",
+ "tujuan": [
+  "Menyebut ketentuan UUD 1945 tentang bentuk negara, wilayah, dan pemerintahan daerah.",
+  "Membedakan desentralisasi, dekonsentrasi, dan tugas pembantuan serta urusan absolut, konkuren, dan umum.",
+  "Mengurutkan tonggak Deklarasi Djuanda, UNCLOS 1982, dan pengesahannya.",
+  "Menerapkan Bhinneka Tunggal Ika dan penyelesaian damai dalam studi kasus."
+ ],
+ "peta": [
+  "NKRI dalam UUD 1945",
+  "Otonomi daerah (UU 23/2014)",
+  "Deklarasi Djuanda dan hukum laut",
+  "Wawasan Nusantara",
+  "Bhinneka Tunggal Ika",
+  "Keberagaman",
+  "Pencegahan dan penanganan konflik sosial",
+  "Penerapan dalam kasus"
+ ],
+ "bagian": [
+  {
+   "judul": "Bentuk negara dan wilayah",
+   "label": "Resmi",
+   "tabel": {
+    "kolom": ["Pasal UUD 1945", "Isi"],
+    "baris": [
+     ["1 ayat (1)", "Negara Indonesia ialah Negara Kesatuan, yang berbentuk Republik."],
+     ["1 ayat (2)", "Kedaulatan di tangan rakyat, dilaksanakan menurut UUD."],
+     ["1 ayat (3)", "Indonesia adalah negara hukum."],
+     ["25A", "NKRI adalah negara kepulauan yang berciri Nusantara dengan wilayah yang batas-batas dan hak-haknya ditetapkan dengan undang-undang."],
+     ["37 ayat (5)", "Khusus mengenai bentuk negara Kesatuan Republik Indonesia tidak dapat dilakukan perubahan."]
+    ]
+   },
+   "rujukan": [1]
+  },
+  {
+   "judul": "Pemerintahan daerah dalam UUD 1945",
+   "label": "Resmi",
+   "butir": [
+    "NKRI dibagi atas daerah provinsi, dan provinsi dibagi atas kabupaten dan kota. Masing-masing mempunyai pemerintahan daerah (Pasal 18 ayat (1)).",
+    "Pemerintahan daerah mengatur dan mengurus sendiri urusan pemerintahan menurut asas otonomi dan tugas pembantuan (Pasal 18 ayat (2)).",
+    "Pemerintahan daerah memiliki DPRD yang anggotanya dipilih lewat pemilu (Pasal 18 ayat (3)).",
+    "Gubernur, bupati, dan wali kota dipilih secara demokratis (Pasal 18 ayat (4)).",
+    "Otonomi dijalankan seluas-luasnya, kecuali urusan yang oleh undang-undang ditentukan sebagai urusan Pemerintah Pusat (Pasal 18 ayat (5)).",
+    "Pemerintahan daerah berhak menetapkan peraturan daerah dan peraturan lain (Pasal 18 ayat (6)). Susunan dan tata caranya diatur dalam undang-undang (Pasal 18 ayat (7)).",
+    "Hubungan wewenang pusat dan daerah memperhatikan kekhususan dan keragaman daerah (Pasal 18A ayat (1)). Hubungan keuangan, pelayanan umum, dan sumber daya alam diatur secara adil dan selaras (Pasal 18A ayat (2)).",
+    "Negara mengakui dan menghormati satuan-satuan pemerintahan daerah yang bersifat khusus atau bersifat istimewa yang diatur dengan undang-undang (Pasal 18B ayat (1)).",
+    "Negara mengakui dan menghormati kesatuan-kesatuan masyarakat hukum adat serta hak-hak tradisionalnya sepanjang masih hidup dan sesuai dengan perkembangan masyarakat dan prinsip Negara Kesatuan Republik Indonesia, yang diatur dalam undang-undang (Pasal 18B ayat (2))."
+   ],
+   "rujukan": [1]
+  },
+  {
+   "judul": "Otonomi daerah dan asasnya menurut UU 23/2014",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Otonomi Daerah adalah hak, wewenang, dan kewajiban daerah otonom untuk mengatur dan mengurus sendiri urusan pemerintahan dan kepentingan masyarakat setempat dalam sistem NKRI (Pasal 1 angka 6). Urusan di daerah dilaksanakan berdasarkan asas desentralisasi, dekonsentrasi, dan tugas pembantuan (Pasal 5 ayat (4)).",
+    "BELUM TERVERIFIKASI: UU 23/2014 telah diubah, antara lain oleh UU 2/2015, UU 9/2015, UU 6/2023, dan UU 1/2026, serta dicabut sebagian oleh UU 17/2019 dan UU 1/2022. Dampaknya pada pasal yang dikutip di modul ini belum ditelusuri penuh."
+   ],
+   "tabel": {
+    "kolom": ["Asas", "Kata kunci", "Pengertian"],
+    "baris": [
+     ["Desentralisasi", "Penyerahan", "Penyerahan urusan oleh Pemerintah Pusat kepada daerah otonom berdasarkan asas otonomi."],
+     ["Dekonsentrasi", "Pelimpahan", "Pelimpahan sebagian urusan Pemerintah Pusat kepada gubernur sebagai wakil Pusat, kepada instansi vertikal, dan/atau kepada gubernur dan bupati/wali kota sebagai penanggung jawab urusan pemerintahan umum."],
+     ["Tugas pembantuan", "Penugasan", "Penugasan dari Pusat kepada daerah otonom, atau dari provinsi kepada kabupaten/kota, untuk melaksanakan sebagian urusan milik pemberi tugas."]
+    ]
+   },
+   "rujukan": [2]
+  },
+  {
+   "judul": "Urusan absolut, konkuren, dan umum",
+   "label": "Pendalaman",
+   "tabel": {
+    "kolom": ["Jenis urusan", "Pengertian"],
+    "baris": [
+     ["Absolut", "Sepenuhnya kewenangan Pemerintah Pusat."],
+     ["Konkuren", "Dibagi antara Pusat, provinsi, dan kabupaten/kota. Yang diserahkan ke daerah menjadi dasar otonomi."],
+     ["Umum", "Kewenangan Presiden sebagai kepala pemerintahan."]
+    ]
+   },
+   "butir": [
+    "Urusan absolut ada enam: politik luar negeri, pertahanan, keamanan, yustisi, moneter dan fiskal nasional, serta agama (Pasal 10 ayat (1)).",
+    "Urusan absolut dilaksanakan sendiri oleh Pusat, atau dilimpahkan kepada instansi vertikal atau gubernur berdasarkan dekonsentrasi (Pasal 10 ayat (2)).",
+    "Urusan konkuren daerah terdiri atas urusan wajib (pelayanan dasar dan nonpelayanan dasar) dan urusan pilihan (Pasal 11).",
+    "Enam urusan wajib pelayanan dasar: pendidikan; kesehatan; pekerjaan umum dan penataan ruang; perumahan rakyat dan permukiman; ketenteraman, ketertiban umum, dan pelindungan masyarakat; serta sosial (Pasal 12 ayat (1)).",
+    "Delapan urusan pilihan: kelautan dan perikanan, pariwisata, pertanian, kehutanan, energi dan sumber daya mineral, perdagangan, perindustrian, dan transmigrasi (Pasal 12 ayat (3)).",
+    "Prinsip pembagian urusan konkuren: akuntabilitas, efisiensi, eksternalitas, dan kepentingan strategis nasional (Pasal 13 ayat (1)).",
+    "Urusan umum meliputi wawasan kebangsaan dan ketahanan nasional (termasuk pelestarian Bhinneka Tunggal Ika dan keutuhan NKRI); persatuan bangsa; kerukunan antarsuku, umat beragama, ras, dan golongan; penanganan konflik sosial; koordinasi antarinstansi; kehidupan demokrasi Pancasila; serta urusan lain yang bukan kewenangan daerah dan tidak dilaksanakan instansi vertikal (Pasal 25 ayat (1)).",
+    "Urusan umum dilaksanakan gubernur dan bupati/wali kota serta dibiayai APBN (Pasal 25 ayat (2) dan (5))."
+   ],
+   "rujukan": [2]
+  },
+  {
+   "judul": "Deklarasi Djuanda dan hukum laut",
+   "label": "Pendalaman",
+   "tabel": {
+    "kolom": ["Waktu", "Peristiwa"],
+    "baris": [
+     ["13 Desember 1957", "Deklarasi Djuanda diumumkan."],
+     ["30 April 1982", "UNCLOS diterima di New York."],
+     ["10 Desember 1982", "UNCLOS ditandatangani di Montego Bay, Jamaika."],
+     ["31 Desember 1985", "Indonesia mengesahkan UNCLOS dengan UU 17/1985."],
+     ["11 Desember 2001", "Keppres 126/2001 menetapkan 13 Desember sebagai Hari Nusantara, bukan hari libur."]
+    ]
+   },
+   "butir": [
+    "Deklarasi Djuanda dan UU 4/Prp/1960 tentang Perairan Indonesia dilandasi Wawasan Nusantara.",
+    "UNCLOS untuk pertama kalinya memberi pengakuan resmi internasional atas asas Negara Kepulauan yang diperjuangkan Indonesia selama 25 tahun.",
+    "Asas Negara Kepulauan diatur dalam Bab IV UNCLOS.",
+    "Menurut UNCLOS, lebar laut teritorial paling jauh 12 mil laut."
+   ],
+   "rujukan": [3, 4, 5]
+  },
+  {
+   "judul": "Wawasan Nusantara",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Menurut UU 17/1985, hukum negara kepulauan penting untuk implementasi Wawasan Nusantara sesuai amanat MPR. Wawasan Nusantara dalam GBHN menjadi dasar perwujudan kepulauan Indonesia sebagai satu kesatuan politik, ekonomi, sosial budaya, dan pertahanan keamanan.",
+    "TAP MPR II/MPR/1983 menetapkannya sebagai wawasan dalam mencapai pembangunan nasional."
+   ],
+   "rujukan": [3, 4]
+  },
+  {
+   "judul": "Bhinneka Tunggal Ika dalam UUD 1945",
+   "label": "Resmi",
+   "butir": [
+    "Lambang negara ialah Garuda Pancasila dengan semboyan Bhinneka Tunggal Ika (Pasal 36A).",
+    "Lagu kebangsaan ialah Indonesia Raya (Pasal 36B).",
+    "Ketentuan lebih lanjut tentang bendera, bahasa, lambang negara, dan lagu kebangsaan diatur dengan undang-undang (Pasal 36C)."
+   ],
+   "rujukan": [1]
+  },
+  {
+   "judul": "Lambang dan semboyan dalam peraturan",
+   "label": "Pendalaman",
+   "butir": [
+    "PP 66/1951: lambang negara terdiri atas burung Garuda yang menoleh ke kanan, perisai, dan semboyan pada pita (Pasal 1).",
+    "Semboyan berbahasa Jawa Kuno dan ditulis dengan huruf Latin (PP 66/1951 Pasal 5).",
+    "PP 66/1951 ditetapkan 17 Oktober 1951, diundangkan 28 November 1951, dan berlaku surut sejak 17 Agustus 1950 (Pasal 7).",
+    "UU 24/2009 Pasal 46 mengatur lambang yang sama. Pasal 47 mengatur sayap berbulu 17 dan ekor berbulu 8.",
+    "Penjelasan Pasal 46 UU 24/2009: Bhinneka Tunggal Ika adalah pepatah lama yang pernah dipakai pujangga Mpu Tantular, diartikan berbeda-beda tetapi tetap satu, dan menggambarkan persatuan bangsa serta NKRI."
+   ],
+   "rujukan": [6, 7]
+  },
+  {
+   "judul": "Keberagaman dalam UUD 1945",
+   "label": "Resmi",
+   "butir": [
+    "Setiap orang bebas dari perlakuan diskriminatif atas dasar apa pun (Pasal 28I ayat (2)).",
+    "Identitas budaya dan hak masyarakat tradisional dihormati selaras dengan perkembangan zaman dan peradaban (Pasal 28I ayat (3)).",
+    "Negara memajukan kebudayaan nasional Indonesia di tengah peradaban dunia dengan menjamin kebebasan masyarakat dalam memelihara dan mengembangkan nilai-nilai budayanya (Pasal 32 ayat (1)).",
+    "Bahasa daerah dihormati dan dipelihara (Pasal 32 ayat (2))."
+   ],
+   "rujukan": [1]
+  },
+  {
+   "judul": "Pencegahan dan penanganan konflik sosial menurut UU 7/2012",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Konflik sosial adalah perseteruan dan/atau benturan fisik dengan kekerasan antara dua kelompok masyarakat atau lebih, berlangsung dalam waktu tertentu dan berdampak luas, yang mengakibatkan ketidakamanan dan disintegrasi sosial (Pasal 1)."
+   ],
+   "butir": [
+    "Asas penanganan antara lain kemanusiaan, hak asasi manusia, kebangsaan, kekeluargaan, dan kebhinneka-tunggal-ikaan (Pasal 2).",
+    "Ruang lingkup penanganan: pencegahan, penghentian, dan pemulihan pascakonflik (Pasal 4).",
+    "Sumber konflik antara lain permasalahan politik, ekonomi, dan sosial budaya; perseteruan antarumat beragama, antarsuku, atau antaretnis; serta sengketa batas wilayah (Pasal 5).",
+    "Pencegahan dilakukan dengan memelihara kondisi damai, mengembangkan penyelesaian damai, meredam potensi konflik, dan membangun sistem peringatan dini (Pasal 6 ayat (1)).",
+    "Kewajiban setiap orang: menjaga toleransi beribadah, menghormati perbedaan suku, bahasa, dan adat, mengakui persamaan derajat, mengembangkan persatuan, dan menghargai pendapat (Pasal 7).",
+    "Perselisihan diselesaikan secara damai dengan mengutamakan musyawarah mufakat. Hasilnya mengikat para pihak (Pasal 8)."
+   ],
+   "rujukan": [8]
+  },
+  {
+   "judul": "Contoh penerapan dalam kasus",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Contoh berikut disusun untuk latihan, bukan bunyi peraturan."
+   ],
+   "tabel": {
+    "kolom": ["Situasi", "Sikap atau konsep yang tepat"],
+    "baris": [
+     ["Warga dua desa berselisih soal batas", "Dialog dan musyawarah mufakat (UU 7/2012 Pasal 8)"],
+     ["ASN melayani warga", "Tanpa membedakan suku atau agama (UUD 1945 Pasal 28I ayat (2))"],
+     ["Pesan bernada SARA beredar di grup warga", "Tidak meneruskan dan mengajak menghormati perbedaan (UU 7/2012 Pasal 7)"],
+     ["Gubernur membina kerukunan antarumat beragama", "Urusan pemerintahan umum, walaupun agama termasuk urusan absolut (UU 23/2014 Pasal 10 dan 25)"]
+    ]
+   },
+   "rujukan": [1, 2, 8]
+  }
+ ],
+ "jebakan": [
+  "Pasal 18 ayat (1) memakai frasa dibagi atas, bukan terdiri atas.",
+  "Pasal 18 ayat (2) menyebut asas otonomi dan tugas pembantuan, tidak menyebut dekonsentrasi.",
+  "Desentralisasi adalah penyerahan, dekonsentrasi adalah pelimpahan, tugas pembantuan adalah penugasan.",
+  "Agama termasuk urusan absolut, sedangkan kerukunan antarumat beragama termasuk urusan pemerintahan umum.",
+  "13 Desember (Djuanda dan Hari Nusantara) berbeda dari 10 Desember 1982 (penandatanganan UNCLOS) dan 1985 (pengesahan oleh Indonesia)."
+ ],
+ "ringkasan": [
+  "Indonesia ialah Negara Kesatuan yang berbentuk Republik. Bentuk NKRI tidak dapat diubah.",
+  "Wilayah NKRI berciri Nusantara; batas dan haknya ditetapkan dengan undang-undang.",
+  "Otonomi seluas-luasnya berlaku kecuali untuk urusan yang oleh undang-undang ditentukan sebagai urusan Pemerintah Pusat.",
+  "Masyarakat hukum adat dan hak tradisionalnya diakui dan dihormati sepanjang masih hidup, sesuai dengan perkembangan masyarakat dan prinsip NKRI.",
+  "Enam urusan absolut: politik luar negeri, pertahanan, keamanan, yustisi, moneter dan fiskal nasional, serta agama.",
+  "Deklarasi Djuanda 13 Desember 1957, UNCLOS ditandatangani 10 Desember 1982, disahkan Indonesia dengan UU 17/1985.",
+  "Bhinneka Tunggal Ika adalah semboyan pada lambang negara Garuda Pancasila (Pasal 36A).",
+  "Penanganan konflik sosial mencakup pencegahan, penghentian, dan pemulihan pascakonflik."
+ ],
+ "sumber": [
+  { "id": 1, "judul": "UUD 1945 (Satu Naskah)", "url": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf", "diakses": "2026-12-29" },
+  { "id": 2, "judul": "UU 23/2014 tentang Pemerintahan Daerah", "url": "https://peraturan.bpk.go.id/Download/28013/UU%20Nomor%2023%20Tahun%202014.pdf", "diakses": "2026-12-29" },
+  { "id": 3, "judul": "UU 17/1985 tentang Pengesahan UNCLOS", "url": "https://peraturan.bpk.go.id/Download/35773/UU%20Nomor%2017%20Tahun%201985.pdf", "diakses": "2026-12-29" },
+  { "id": 4, "judul": "UU 6/1996", "url": "https://peraturan.go.id/files/UU0061996.pdf", "diakses": "2026-12-29" },
+  { "id": 5, "judul": "Keputusan Presiden Nomor 126 Tahun 2001", "url": "https://peraturan.go.id/files/kp126-2001.pdf", "diakses": "2026-12-29" },
+  { "id": 6, "judul": "PP 66/1951", "url": "https://peraturan.bpk.go.id/Download/69076/PP%20No.%2066%20Tahun%201951.pdf", "diakses": "2026-12-29" },
+  { "id": 7, "judul": "UU 24/2009", "url": "https://peraturan.go.id/files/UU%2024%20Tahun%202009.pdf", "diakses": "2026-12-29" },
+  { "id": 8, "judul": "UU 7/2012 tentang Penanganan Konflik Sosial", "url": "https://peraturan.bpk.go.id/Download/28428/UU%20Nomor%207%20Tahun%202012.pdf", "diakses": "2026-12-29" }
+ ]
+}

@@ -1,0 +1,9 @@
+---
+import BaseLayout from '../components/templates/BaseLayout.astro';
+import { Cadangan } from '../components/organisms/Cadangan';
+import teks from '../content/data/cadangan.json';
+---
+<BaseLayout title={teks.judul}>
+  <h1>{teks.judul}</h1>
+  <Cadangan client:only="react" />
+</BaseLayout>

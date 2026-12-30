@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.astro/
+.DS_Store
+storybook-static/
+
+# Catatan kerja pribadi dan internal: tidak dipublikasikan
+/HANDOFF.md
+/CLAUDE.md
+/.claude/
+/twk/
+/docs/HANDOFF-*.md
+/docs/rencana-belajar.md
+/docs/rencana-tiu-tkp.md
+# Salinan dan kutipan sumber pihak ketiga
+/docs/sumber/

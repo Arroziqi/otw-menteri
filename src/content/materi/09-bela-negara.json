@@ -1,0 +1,296 @@
+{
+ "modul": "09",
+ "judul": "Bela Negara",
+ "kompetensi": "bela negara",
+ "status": "terverifikasi",
+ "tujuan": [
+  "Membedakan rumusan Pasal 27 ayat (3) dan Pasal 30 UUD 1945.",
+  "Menyebut bentuk penyelenggaraan bela negara, lima nilai dasar, serta hak dan kewajiban warga negara.",
+  "Membedakan Komponen Utama, Komponen Cadangan, dan Komponen Pendukung.",
+  "Menentukan unsur utama menurut jenis ancaman dalam studi kasus."
+ ],
+ "peta": [
+  "Pengertian dan dasar konstitusi",
+  "Pertahanan negara (UU 3/2002)",
+  "Ancaman, hak, kewajiban, dan nilai dasar (UU 23/2019)",
+  "Komponen pertahanan dan mobilisasi",
+  "TNI dan Polri",
+  "Hari Bela Negara",
+  "Penerapan dalam kasus"
+ ],
+ "bagian": [
+  {
+   "judul": "Pengertian dan dasar konstitusi",
+   "label": "Resmi",
+   "paragraf": [
+    "Bela Negara adalah tekad, sikap, perilaku, dan tindakan warga negara, secara perseorangan maupun kolektif, dalam menjaga kedaulatan negara, keutuhan wilayah, dan keselamatan bangsa, yang dijiwai kecintaan kepada NKRI berdasarkan Pancasila dan UUD 1945, demi kelangsungan hidup bangsa dari berbagai ancaman."
+   ],
+   "tabel": {
+    "kolom": [
+     "Pasal UUD 1945",
+     "Isi"
+    ],
+    "baris": [
+     [
+      "27 ayat (3)",
+      "Setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara."
+     ],
+     [
+      "30 ayat (1)",
+      "Tiap-tiap warga negara berhak dan wajib ikut serta dalam usaha pertahanan dan keamanan negara."
+     ],
+     [
+      "30 ayat (2)",
+      "Sistem pertahanan dan keamanan rakyat semesta, dengan TNI dan Polri sebagai kekuatan utama dan rakyat sebagai kekuatan pendukung."
+     ],
+     [
+      "30 ayat (3)",
+      "TNI (AD, AL, AU) adalah alat negara yang mempertahankan, melindungi, dan memelihara keutuhan dan kedaulatan negara."
+     ],
+     [
+      "30 ayat (4)",
+      "Polri adalah alat negara penjaga keamanan dan ketertiban masyarakat; melindungi, mengayomi, melayani masyarakat, serta menegakkan hukum."
+     ],
+     [
+      "30 ayat (5)",
+      "Susunan, kedudukan, hubungan TNI dan Polri, serta hal terkait pertahanan dan keamanan diatur dengan undang-undang."
+     ]
+    ]
+   },
+   "rujukan": [
+    1,
+    3
+   ]
+  },
+  {
+   "judul": "Pertahanan negara menurut UU 3/2002",
+   "label": "Resmi",
+   "paragraf": [
+    "Pertahanan negara adalah usaha mempertahankan kedaulatan negara, keutuhan wilayah NKRI, dan keselamatan bangsa dari ancaman dan gangguan. Sistemnya bersifat semesta."
+   ],
+   "butir": [
+    "Menghadapi ancaman militer: TNI sebagai komponen utama, didukung komponen cadangan dan komponen pendukung (Pasal 7 ayat (2)).",
+    "Menghadapi ancaman nonmiliter: lembaga pemerintah di luar bidang pertahanan sebagai unsur utama, sesuai bentuk dan sifat ancaman (Pasal 7 ayat (3)).",
+    "Bela negara warga diselenggarakan melalui pendidikan kewarganegaraan, pelatihan dasar kemiliteran secara wajib, pengabdian sebagai prajurit TNI secara sukarela atau wajib, dan pengabdian sesuai profesi (Pasal 9 ayat (2)).",
+    "TNI adalah alat pertahanan negara. Tugasnya mempertahankan kedaulatan dan wilayah, melindungi kehormatan dan keselamatan bangsa, menjalankan operasi militer selain perang, serta ikut dalam perdamaian regional dan internasional (Pasal 10)."
+   ],
+   "rujukan": [
+    2
+   ]
+  },
+  {
+   "judul": "Ancaman, hak, dan kewajiban menurut UU 23/2019",
+   "label": "Resmi",
+   "paragraf": [
+    "UU 23/2019 tentang Pengelolaan Sumber Daya Nasional untuk Pertahanan Negara berlaku sejak 24 Oktober 2019. Ancaman dapat berupa ancaman militer, nonmiliter, dan/atau hibrida."
+   ],
+   "butir": [
+    "Wujud ancaman antara lain agresi, terorisme, komunisme, separatisme, pemberontakan bersenjata, bencana alam, kerusakan lingkungan, pelanggaran perbatasan, perompakan, pencurian sumber daya alam, wabah, narkoba, serta serangan siber, nuklir, biologi, dan kimia (Pasal 4).",
+    "Hak warga: mendapat pendidikan kewarganegaraan melalui Pembinaan Kesadaran Bela Negara, mendaftar sebagai calon anggota TNI, dan mendaftar sebagai calon Komponen Cadangan (Pasal 6 ayat (3)).",
+    "Kewajiban warga: sebagai prajurit TNI, atau sebagai anggota Komponen Cadangan yang dimobilisasi untuk menghadapi ancaman militer dan hibrida (Pasal 6 ayat (4)).",
+    "Pembinaan Kesadaran Bela Negara diselenggarakan di lingkup pendidikan, masyarakat, dan pekerjaan (Pasal 7 ayat (2))."
+   ],
+   "rujukan": [
+    3,
+    8
+   ]
+  },
+  {
+   "judul": "Lima nilai dasar Bela Negara",
+   "label": "Resmi",
+   "butir": [
+    "Cinta tanah air.",
+    "Sadar berbangsa dan bernegara.",
+    "Setia pada Pancasila sebagai ideologi negara.",
+    "Rela berkorban untuk bangsa dan negara.",
+    "Kemampuan awal Bela Negara."
+   ],
+   "rujukan": [
+    3
+   ]
+  },
+  {
+   "judul": "Contoh penerapan nilai dasar",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Contoh berikut disusun untuk latihan, bukan bunyi undang-undang. Lima nilai dasarnya berasal dari Pasal 7 ayat (3) UU 23/2019."
+   ],
+   "tabel": {
+    "kolom": [
+     "Perilaku",
+     "Nilai dasar yang paling menonjol"
+    ],
+    "baris": [
+     [
+      "Membeli produk lokal dan menjaga lingkungan",
+      "Cinta tanah air"
+     ],
+     [
+      "Taat pajak dan ikut pemilu",
+      "Sadar berbangsa dan bernegara"
+     ],
+     [
+      "Menolak ajakan mengganti ideologi negara",
+      "Setia pada Pancasila"
+     ],
+     [
+      "Menjadi relawan bencana tanpa pamrih",
+      "Rela berkorban"
+     ],
+     [
+      "Berdisiplin dan menjaga kebugaran",
+      "Kemampuan awal Bela Negara"
+     ]
+    ]
+   },
+   "rujukan": [
+    3
+   ]
+  },
+  {
+   "judul": "Komponen pertahanan dan mobilisasi",
+   "label": "Resmi",
+   "tabel": {
+    "kolom": [
+     "Komponen",
+     "Pengertian"
+    ],
+    "baris": [
+     [
+      "Utama",
+      "TNI yang siap digunakan untuk tugas pertahanan."
+     ],
+     [
+      "Cadangan",
+      "Sumber daya nasional yang disiapkan untuk dikerahkan melalui mobilisasi guna memperbesar dan memperkuat Komponen Utama."
+     ],
+     [
+      "Pendukung",
+      "Sumber daya nasional yang dapat digunakan untuk meningkatkan kekuatan Komponen Utama dan Komponen Cadangan."
+     ]
+    ]
+   },
+   "butir": [
+    "Komponen Cadangan terdiri atas warga negara, sumber daya alam, sumber daya buatan, serta sarana dan prasarana. Keikutsertaan warga negara bersifat sukarela (Pasal 28).",
+    "Syarat warga negara untuk Komponen Cadangan antara lain berusia 18 sampai 35 tahun, sehat, dan tanpa catatan kriminal (Pasal 33).",
+    "Mobilisasi dinyatakan Presiden dengan persetujuan DPR pada saat darurat militer atau perang (Pasal 63).",
+    "Mobilisasi dikenakan pada Komponen Cadangan. Komponen Pendukung yang dimobilisasi harus dinaikkan dulu statusnya menjadi Komponen Cadangan (Pasal 64)."
+   ],
+   "rujukan": [
+    3
+   ]
+  },
+  {
+   "judul": "Putusan Mahkamah Konstitusi atas UU 23/2019",
+   "label": "Resmi",
+   "paragraf": [
+    "Dalam Putusan Nomor 27/PUU-XIX/2021 yang diucapkan 31 Oktober 2022, permohonan provisi ditolak, pengujian Pasal 75 dan 79 tidak dapat diterima, dan permohonan selebihnya ditolak. Dengan demikian, putusan ini tidak mengubah pasal yang diuji."
+   ],
+   "rujukan": [
+    4
+   ]
+  },
+  {
+   "judul": "TNI menurut UU 34/2004 yang diubah UU 3/2025",
+   "label": "Resmi",
+   "paragraf": [
+    "UU 3/2025 berlaku sejak 26 Maret 2025.",
+    "BELUM TERVERIFIKASI: Putusan MK 197/PUU-XXIII/2025 diberitakan memberi syarat pada ketentuan Pasal 47. Amar resminya belum dibaca."
+   ],
+   "butir": [
+    "Dalam pengerahan kekuatan, TNI berkedudukan di bawah Presiden. Kebijakan, strategi, dan perencanaan strategis berada dalam koordinasi Kementerian Pertahanan (Pasal 3).",
+    "Tugas pokok: menegakkan kedaulatan negara, mempertahankan keutuhan wilayah, dan melindungi segenap bangsa, melalui operasi militer untuk perang dan operasi militer selain perang (Pasal 7).",
+    "Operasi militer selain perang mencakup 16 tugas, antara lain mengatasi separatisme, pemberontakan, dan terorisme, mengamankan perbatasan dan objek vital, membantu pemerintah daerah dan Polri, menanggulangi bencana, pencarian dan pertolongan, pertahanan siber, serta melindungi WNI dan kepentingan nasional di luar negeri (Pasal 7 ayat (2) huruf b).",
+    "Prajurit aktif dapat menduduki jabatan pada kementerian atau lembaga tertentu, antara lain bidang politik dan keamanan, pertahanan, intelijen, siber dan sandi, Lemhannas, SAR, narkotika, perbatasan, bencana, terorisme, keamanan laut, Kejaksaan, dan Mahkamah Agung. Jabatan sipil lain hanya setelah mundur atau pensiun (Pasal 47).",
+    "Batas usia pensiun: bintara dan tamtama 55 tahun; perwira sampai kolonel 58; bintang 1 usia 60; bintang 2 usia 61; bintang 3 usia 62; bintang 4 usia 63 dan dapat diperpanjang (Pasal 53)."
+   ],
+   "rujukan": [
+    5
+   ]
+  },
+  {
+   "judul": "Tugas pokok Polri",
+   "label": "Resmi",
+   "paragraf": [
+    "Menurut Pasal 13 UU 2/2002, tugas pokok Polri adalah memelihara keamanan dan ketertiban masyarakat, menegakkan hukum, serta memberikan perlindungan, pengayoman, dan pelayanan kepada masyarakat."
+   ],
+   "rujukan": [
+    6
+   ]
+  },
+  {
+   "judul": "Hari Bela Negara",
+   "label": "Resmi",
+   "paragraf": [
+    "Hari Bela Negara diperingati setiap 19 Desember berdasarkan Keputusan Presiden Nomor 28 Tahun 2006 yang ditetapkan 18 Desember 2006, dan bukan hari libur. Dasarnya adalah terbentuknya Pemerintahan Darurat Republik Indonesia (PDRI) pada 19 Desember 1948 untuk mengisi kekosongan kepemimpinan pemerintahan."
+   ],
+   "rujukan": [
+    7
+   ]
+  }
+ ],
+ "jebakan": [
+  "Pasal 27 ayat (3) memakai istilah pembelaan negara, sedangkan Pasal 30 ayat (1) memakai istilah pertahanan dan keamanan negara.",
+  "Komponen Utama menurut UU 23/2019 hanya TNI, sedangkan Pasal 30 ayat (2) UUD menyebut TNI dan Polri sebagai kekuatan utama dalam sistem pertahanan dan keamanan.",
+  "Komponen Cadangan dapat dimobilisasi. Komponen Pendukung harus dinaikkan dulu statusnya menjadi Komponen Cadangan untuk dimobilisasi.",
+  "Mendaftar Komponen Cadangan bersifat sukarela, tetapi anggota yang dimobilisasi mempunyai kewajiban.",
+  "Untuk ancaman nonmiliter, unsur utamanya lembaga pemerintah di luar bidang pertahanan, bukan TNI."
+ ],
+ "ringkasan": [
+  "Bela negara mencakup tekad, sikap, perilaku, dan tindakan, baik perseorangan maupun kolektif.",
+  "Empat bentuk penyelenggaraan: pendidikan kewarganegaraan, pelatihan dasar kemiliteran secara wajib, pengabdian sebagai prajurit TNI, dan pengabdian sesuai profesi.",
+  "Lima nilai dasar: cinta tanah air, sadar berbangsa dan bernegara, setia pada Pancasila, rela berkorban, dan kemampuan awal.",
+  "Mobilisasi dinyatakan Presiden dengan persetujuan DPR saat darurat militer atau perang.",
+  "Hari Bela Negara: 19 Desember, merujuk pada terbentuknya PDRI tahun 1948."
+ ],
+ "sumber": [
+  {
+   "id": 1,
+   "judul": "UUD 1945 (Satu Naskah)",
+   "url": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf",
+   "diakses": "2026-12-29"
+  },
+  {
+   "id": 2,
+   "judul": "UU 3/2002 tentang Pertahanan Negara",
+   "url": "https://peraturan.bpk.go.id/Download/32692/UU%20Nomor%203%20Tahun%202002.pdf",
+   "diakses": "2026-12-29"
+  },
+  {
+   "id": 3,
+   "judul": "UU 23/2019 tentang PSDN untuk Pertahanan Negara",
+   "url": "https://peraturan.bpk.go.id/Home/Download/114482/UU%20Nomor%2023%20Tahun%202019.pdf",
+   "diakses": "2026-12-29"
+  },
+  {
+   "id": 4,
+   "judul": "Putusan MK Nomor 27/PUU-XIX/2021",
+   "url": "https://mkri.id/public/content/persidangan/putusan/putusan_mkri_8738_1667197834.pdf",
+   "diakses": "2026-12-29"
+  },
+  {
+   "id": 5,
+   "judul": "UU 3/2025 tentang Perubahan atas UU 34/2004 tentang TNI",
+   "url": "https://peraturan.bpk.go.id/Download/380719/UU%20Nomor%203%20Tahun%202025.pdf",
+   "diakses": "2026-12-29"
+  },
+  {
+   "id": 6,
+   "judul": "UU 2/2002 tentang Kepolisian Negara Republik Indonesia",
+   "url": "https://peraturan.bpk.go.id/Download/32689/UU%20Nomor%202%20Tahun%202002.pdf",
+   "diakses": "2026-12-29"
+  },
+  {
+   "id": 7,
+   "judul": "Keputusan Presiden Nomor 28 Tahun 2006",
+   "url": "https://peraturan.bpk.go.id/Download/44973/Keputusan_Presiden_No_28_th_2006.pdf",
+   "diakses": "2026-12-29"
+  },
+  {
+   "id": 8,
+   "judul": "Halaman peraturan UU 23/2019",
+   "url": "https://peraturan.bpk.go.id/Details/123685/uu-no-23-tahun-2019",
+   "diakses": "2026-12-29"
+  }
+ ]
+}

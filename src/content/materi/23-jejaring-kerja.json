@@ -1,0 +1,130 @@
+{
+ "modul": "23",
+ "judul": "Jejaring Kerja",
+ "kompetensi": "jejaring kerja",
+ "status": "terverifikasi",
+ "tujuan": [
+  "Menjelaskan rumusan kisi-kisi jejaring kerja: kolaborasi internal dan eksternal.",
+  "Mengenali tingkat perilaku kompetensi Kerjasama dalam PermenPANRB 38/2017.",
+  "Memilih tindakan yang melibatkan pihak terkait tanpa melampaui wewenang."
+ ],
+ "peta": [
+  "Apa yang dinilai",
+  "Nilai Kolaboratif",
+  "Kompetensi Kerjasama",
+  "Batas kerja sama",
+  "Cara memilih jawaban",
+  "Contoh dibahas"
+ ],
+ "bagian": [
+  {
+   "judul": "Apa yang dinilai",
+   "label": "Resmi",
+   "paragraf": [
+    "Kisi-kisi SKD merumuskan jejaring kerja sebagai membangun dan memelihara kolaborasi internal dan eksternal yang mendorong peran aktif berbagai pihak untuk mencapai tujuan organisasi.",
+    "Kisi-kisi tidak menyebut peraturan. Bagian selanjutnya adalah pendalaman."
+   ],
+   "tabel": {
+    "kolom": ["Unsur", "Pertanyaan saat menilai pilihan (buatan penyusun)"],
+    "baris": [
+     ["Membangun", "Apakah pihak yang relevan diajak?"],
+     ["Memelihara", "Apakah hubungan tetap baik setelah urusan selesai?"],
+     ["Internal dan eksternal", "Rekan, unit lain, dan pihak luar mana yang berkepentingan?"],
+     ["Peran aktif", "Apakah mereka diberi kesempatan berkontribusi, bukan hanya diberi tahu?"],
+     ["Tujuan organisasi", "Apakah kerja sama diarahkan pada hasil bersama?"]
+    ]
+   },
+   "rujukan": [1]
+  },
+  {
+   "judul": "Nilai Kolaboratif",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Kolaboratif adalah salah satu nilai dasar ASN dalam Pasal 3 ayat (2) UU 20/2023. SE MenPANRB 20/2021 mengartikannya sebagai membangun kerja sama yang sinergis. Keberlakuan formal surat edaran itu BELUM TERVERIFIKASI."
+   ],
+   "butir": [
+    "Memberi kesempatan berbagai pihak berkontribusi.",
+    "Terbuka bekerja sama untuk menghasilkan nilai tambah.",
+    "Menggerakkan berbagai sumber daya untuk tujuan bersama."
+   ],
+   "rujukan": [2, 3]
+  },
+  {
+   "judul": "Kompetensi manajerial Kerjasama",
+   "label": "Resmi",
+   "paragraf": [
+    "PermenPANRB 38/2017 memuat kompetensi Kerjasama (kode M.02): kemampuan menjalin, membina, dan mempertahankan hubungan kerja yang efektif, berkomitmen saling membantu menyelesaikan tugas, serta mengoptimalkan segala sumber daya untuk mencapai tujuan strategis organisasi.",
+    "Peraturan ini berlaku sejak 28 Desember 2017 dan tercatat berlaku. Indikator di tabel diringkas dari teks asli, yang dibaca dengan pengenalan karakter dari lampiran berupa gambar. Ada tidaknya pencabutan yang belum tercatat BELUM TERVERIFIKASI."
+   ],
+   "tabel": {
+    "kolom": ["Level", "Inti", "Indikator ringkas"],
+    "baris": [
+     ["1", "Berpartisipasi dalam kelompok kerja", "Kerjakan bagian sendiri dan dukung keputusan tim, dengarkan dan hargai masukan, jalin interaksi untuk menyelesaikan tugas."],
+     ["2", "Menumbuhkan tim yang partisipatif dan efektif", "Bantu orang lain demi sasaran tim, berbagi informasi dan mau belajar, bangun komitmen menyelesaikan tugas."],
+     ["3", "Membangun tim untuk peningkatan kinerja", "Kenali kekuatan dan kelemahan anggota, antisipasi hambatan, utamakan usulan anggota, bernegosiasi, bangun aliansi dengan pemangku kepentingan."],
+     ["4", "Membangun komitmen dan sinergi", "Bangun sinergi antarunit, fasilitasi kepentingan yang berbeda, kembangkan sistem yang menghargai kerja sama."],
+     ["5", "Kerja sama konsisten di dalam dan luar instansi", "Ciptakan hubungan kerja konstruktif, jadi panutan, jaga sinergi antar pemangku kepentingan secara konsisten."]
+    ]
+   },
+   "rujukan": [4, 5]
+  },
+  {
+   "judul": "Batas kerja sama",
+   "label": "Resmi",
+   "paragraf": [
+    "Pelaksana pelayanan publik dilarang membuat perjanjian kerja sama dengan pihak lain tanpa persetujuan penyelenggara (Pasal 17 UU 25/2009). Menyambut tawaran boleh, tetapi mengikatkan instansi harus lewat persetujuan."
+   ],
+   "rujukan": [6]
+  },
+  {
+   "judul": "Cara memilih jawaban",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Soal TKP memberi lima tindakan yang semuanya tampak masuk akal. Nilai 1 sampai 5 pada latihan ini adalah rancangan penyusun, bukan kunci resmi.",
+    "Pola yang dipakai penyusun, bukan aturan: mengajak pihak terkait sejak awal lebih kuat daripada bekerja sendiri, membagikan informasi lebih kuat daripada menyimpannya, dan menyepakati peran lebih kuat daripada saling menyalahkan. Kerja sama tetap dalam batas kewenangan, rahasia jabatan, dan benturan kepentingan."
+   ],
+   "tabel": {
+    "kolom": ["Nilai", "Ciri umum tindakan"],
+    "baris": [
+     ["5", "Melibatkan pihak yang tepat, peran dan tindak lanjut jelas, sesuai wewenang."],
+     ["4", "Kolaboratif, tetapi tindak lanjut atau kesepakatannya belum jelas."],
+     ["3", "Menyelesaikan urusan lewat jalur formal atau sendiri, tanpa membangun hubungan."],
+     ["2", "Mengalihkan, menunda, atau membatasi informasi."],
+     ["1", "Menutup diri atau merusak hubungan."]
+    ]
+   },
+   "rujukan": [1, 4]
+  },
+  {
+   "judul": "Contoh dibahas",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Kasus 1. Unit lain lambat mengirim data. Pilihan terkuat: hubungi, pahami kendalanya, sepakati jadwal, dan naikkan ke atasan bila tetap buntu. Langsung melapor ke atasan melewati upaya membangun hubungan.",
+    "Kasus 2. Rekan tim kewalahan sementara tugas Anda selesai. Tawarkan bantuan pada bagian yang bisa Anda kerjakan, tanpa mengambil alih tanggung jawabnya.",
+    "Kasus 3. Komunitas lokal ingin membantu program. Sambut, bahas peran, dan urus persetujuan resmi sebelum berjalan."
+   ],
+   "rujukan": [4, 6]
+  }
+ ],
+ "jebakan": [
+  "Bekerja sendiri demi cepat: hasil mungkin selesai, tetapi jejaring tidak terbangun.",
+  "Menerima tawaran pihak luar langsung tanpa persetujuan.",
+  "Membagikan semua data demi terbuka: rahasia jabatan tetap dijaga.",
+  "Mengadukan masalah ke atasan sebelum mencoba bicara dengan pihak terkait.",
+  "Rapat tanpa pembagian peran dan jadwal belum menjadi kerja sama."
+ ],
+ "ringkasan": [
+  "Kisi-kisi: kolaborasi internal dan eksternal, peran aktif, tujuan organisasi.",
+  "Kolaboratif: beri kesempatan berkontribusi, terbuka, gerakkan sumber daya.",
+  "Kerjasama M.02 bergradasi dari anggota tim sampai sinergi antarinstansi.",
+  "Nilai 1 sampai 5 pada latihan adalah rancangan penyusun, bukan kunci resmi."
+ ],
+ "sumber": [
+  { "id": 1, "judul": "Kepmen PANRB Nomor 674 Tahun 2026 (kisi-kisi SKD)", "url": "https://jdih.menpan.go.id/dokumen-hukum/keputusan-menteri-pendayagunaan-aparatur-negara-dan-reformasi-birokrasi-nomor-674-tahun-2026-tentang-2140", "diakses": "2026-12-29" },
+  { "id": 2, "judul": "UU 20/2023 tentang Aparatur Sipil Negara", "url": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf", "diakses": "2026-12-29" },
+  { "id": 3, "judul": "SE PANRB 20/2021 (nilai dasar BerAKHLAK)", "url": "https://peraturan.bpk.go.id/Download/396873/SE%20PANRB%20Nomor%2020%20Tahun%202021.pdf", "diakses": "2026-12-29" },
+  { "id": 4, "judul": "PermenPANRB 38/2017 tentang Standar Kompetensi Jabatan ASN", "url": "https://peraturan.go.id/files/bn1907-2017.pdf", "diakses": "2026-12-29" },
+  { "id": 5, "judul": "Halaman peraturan PermenPANRB 38/2017", "url": "https://peraturan.bpk.go.id/Details/132633/permen-pan-rb-no-38-tahun-2017", "diakses": "2026-12-29" },
+  { "id": 6, "judul": "UU 25/2009 tentang Pelayanan Publik", "url": "https://peraturan.bpk.go.id/Download/28077/UU%20Nomor%2025%20Tahun%202009.pdf", "diakses": "2026-12-29" }
+ ]
+}

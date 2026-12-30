@@ -1,0 +1,182 @@
+{
+ "modul": "15",
+ "judul": "Analitis",
+ "kompetensi": "analitis",
+ "status": "terverifikasi",
+ "tujuan": [
+  "Memetakan syarat soal urutan, posisi, jadwal, dan pengelompokan.",
+  "Membaca syarat jika maka, atau, dan jika dan hanya jika dengan tepat.",
+  "Menemukan semua susunan yang memenuhi syarat.",
+  "Membedakan yang pasti benar dari yang mungkin benar."
+ ],
+ "peta": [
+  "Cakupan menurut kisi-kisi",
+  "Cara cepat mengerjakan",
+  "Membaca syarat logika",
+  "Pasti, mungkin, dan tidak mungkin",
+  "Contoh dibahas: urutan",
+  "Contoh dibahas: jadwal",
+  "Contoh dibahas: pengelompokan"
+ ],
+ "bagian": [
+  {
+   "judul": "Cakupan menurut kisi-kisi",
+   "label": "Resmi",
+   "paragraf": [
+    "Kisi-kisi TIU meminta peserta mengurai informasi kompleks, memetakan hubungan antarvariabel, serta menyusun atau mengevaluasi kombinasi keputusan yang valid berdasarkan syarat dan batasan."
+   ],
+   "rujukan": [1]
+  },
+  {
+   "judul": "Cara cepat mengerjakan",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Langkah berikut adalah saran latihan dari penyusun modul, bukan ketentuan resmi ujian dan belum diverifikasi dari sumber. Kisi-kisi hanya menjadi acuan cakupannya."
+   ],
+   "butir": [
+    "Tulis anggota yang disusun (orang, kegiatan, barang) dengan satu huruf.",
+    "Gambar slotnya: nomor urut, hari, kursi, atau kotak kelompok.",
+    "Pasang syarat pasti lebih dulu, misalnya R harus di urutan ketiga.",
+    "Lanjutkan dengan syarat yang paling mengikat, misalnya dua anggota yang harus berurutan. Perlakukan keduanya sebagai satu blok.",
+    "Pasang syarat relatif (sebelum, sesudah, bersebelahan), lalu syarat bersyarat.",
+    "Jika masih ada dua kemungkinan, tulis keduanya sebagai dua baris. Jangan menebak salah satunya.",
+    "Bila opsi berupa susunan lengkap, ambil satu syarat, coret semua opsi yang melanggarnya, lalu pindah ke syarat berikutnya."
+   ],
+   "rujukan": [1]
+  },
+  {
+   "judul": "Membaca syarat logika",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Banyak batasan ditulis dalam bentuk kalimat logika. Salah membaca satu kalimat membuat seluruh susunan keliru."
+   ],
+   "tabel": {
+    "kolom": ["Syarat", "Artinya untuk susunan", "Hati-hati"],
+    "baris": [
+     ["Jika p maka q", "Bila p terjadi, q wajib terjadi. Bila q tidak terjadi, p tidak terjadi.", "q terjadi tidak berarti p terjadi."],
+     ["p atau q", "Paling sedikit satu terjadi. Keduanya boleh.", "Jangan otomatis melarang keduanya."],
+     ["p atau q, dan bukan p", "Maka q.", "Kalau p terjadi, q belum dapat dipastikan salah."],
+     ["p jika dan hanya jika q", "Keduanya sama-sama terjadi atau sama-sama tidak terjadi.", "Berlaku dua arah."],
+     ["Aturan jika p maka q dilanggar", "p terjadi dan q tidak terjadi.", "Bila p tidak terjadi, aturan tidak dilanggar."]
+    ]
+   },
+   "butir": [
+    "Kontraposisi dari jika p maka q adalah jika tidak q maka tidak p. Pakai untuk bergerak mundur.",
+    "Contoh: jika Dewi ikut, Eka ikut. Bila Eka tidak ikut, Dewi pasti tidak ikut. Bila Eka ikut, Dewi boleh ikut atau tidak.",
+    "Contoh: rapat diadakan di ruang A jika dan hanya jika peserta hadir semua. Bila rapat tidak di ruang A, berarti peserta tidak hadir semua."
+   ],
+   "rujukan": [2, 3]
+  },
+  {
+   "judul": "Pasti, mungkin, dan tidak mungkin",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Susunan valid adalah susunan yang memenuhi semua syarat sekaligus. Pembagian istilah di bawah ini adalah cara kerja yang disarankan penyusun."
+   ],
+   "tabel": {
+    "kolom": ["Pertanyaan", "Arti", "Cara menguji opsi"],
+    "baris": [
+     ["Pasti benar", "Benar di semua susunan valid", "Cari satu susunan valid yang membuat opsi salah. Jika ada, coret."],
+     ["Mungkin benar", "Benar di paling sedikit satu susunan valid", "Cukup temukan satu susunan valid yang cocok."],
+     ["Tidak mungkin", "Salah di semua susunan valid", "Jika satu susunan valid cocok, coret."],
+     ["Informasi tambahan agar tunggal", "Setelah ditambah, tersisa tepat satu susunan", "Hitung susunan yang tersisa untuk tiap opsi."]
+    ]
+   },
+   "rujukan": [1]
+  },
+  {
+   "judul": "Contoh dibahas: urutan",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Soal: empat berkas K, L, M, dan N diproses satu per satu. L diproses tepat setelah K. M diproses sebelum K. N bukan yang pertama dan bukan yang terakhir. Tentukan urutannya."
+   ],
+   "tabel": {
+    "kolom": ["Posisi blok K-L", "Yang terjadi", "Hasil"],
+    "baris": [
+     ["1 dan 2", "Tidak ada tempat bagi M sebelum K.", "Gugur"],
+     ["2 dan 3", "M harus di 1, sehingga N di 4. N tidak boleh terakhir.", "Gugur"],
+     ["3 dan 4", "M dan N di 1 dan 2. N tidak boleh pertama, jadi M di 1.", "M, N, K, L"]
+    ]
+   },
+   "butir": [
+    "Kuncinya: mulai dari blok, karena blok hanya punya tiga tempat yang mungkin."
+   ],
+   "rujukan": [1]
+  },
+  {
+   "judul": "Contoh dibahas: jadwal",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Soal: tugas X, Y, dan Z dikerjakan Senin sampai Rabu, satu tugas per hari. X dikerjakan sebelum Z.",
+    "Susunan valid menurut urutan hari ada tiga: X-Y-Z, X-Z-Y, dan Y-X-Z."
+   ],
+   "tabel": {
+    "kolom": ["Pernyataan", "Penilaian", "Alasan"],
+    "baris": [
+     ["Z bukan pada Senin", "Pasti benar", "Berlaku di ketiga susunan."],
+     ["Y pada Senin", "Mungkin benar", "Hanya pada Y-X-Z."],
+     ["X pada Rabu", "Tidak mungkin", "X harus mendahului Z."]
+    ]
+   },
+   "rujukan": [1]
+  },
+  {
+   "judul": "Contoh dibahas: pengelompokan",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Soal: dua orang dipilih dari P, Q, R, dan S. Jika P dipilih, Q juga dipilih. Q dan R tidak boleh bersama.",
+    "Daftarkan enam pasangan yang mungkin, lalu coret yang melanggar."
+   ],
+   "tabel": {
+    "kolom": ["Pasangan", "Status", "Alasan"],
+    "baris": [
+     ["P, Q", "Valid", "Kedua syarat terpenuhi."],
+     ["P, R", "Gugur", "P dipilih tanpa Q."],
+     ["P, S", "Gugur", "P dipilih tanpa Q."],
+     ["Q, R", "Gugur", "Q dan R dilarang bersama."],
+     ["Q, S", "Valid", "Syarat jika P tidak aktif karena P tidak dipilih."],
+     ["R, S", "Valid", "Tidak ada syarat yang dilanggar."]
+    ]
+   },
+   "butir": [
+    "Dari tabel: jika R dipilih, pasangannya pasti S. Jika P dipilih, pasangannya pasti Q."
+   ],
+   "rujukan": [2]
+  }
+ ],
+ "jebakan": [
+  "Membalik syarat: dari jika p maka q dan q, lalu menyimpulkan p.",
+  "Membaca atau sebagai larangan memilih keduanya, padahal soal tidak melarang.",
+  "Menganggap sebelum berarti tepat sebelum, atau sesudah berarti tepat sesudah.",
+  "Menganggap bersebelahan punya satu arah saja. Bila arah tidak disebut, kedua urutan harus diperiksa.",
+  "Berhenti setelah menemukan satu susunan lalu menganggapnya pasti.",
+  "Menambah aturan sendiri, misalnya menganggap tiap orang harus terpilih.",
+  "Memilih opsi yang mungkin benar untuk pertanyaan pasti benar."
+ ],
+ "ringkasan": [
+  "Slot dan anggota ditulis dulu, lalu syarat pasti, blok, syarat relatif, dan syarat bersyarat.",
+  "Jika p maka q boleh dipakai maju dan mundur lewat tidak q, tidak boleh dibalik.",
+  "Atau berarti paling sedikit satu. Jika dan hanya jika berarti keduanya senilai.",
+  "Pasti benar: benar di semua susunan. Mungkin benar: cukup satu susunan."
+ ],
+ "sumber": [
+  {
+   "id": 1,
+   "judul": "Kepmen PANRB 674/2026 (dibaca dari salinan pihak ketiga; tautan ke portal JDIH Kementerian PANRB)",
+   "url": "https://jdih.menpan.go.id/",
+   "diakses": "2026-12-29"
+  },
+  {
+   "id": 2,
+   "judul": "Universitas Terbuka, MPMT5103 Modul 1 Logika Matematika (Wahyudin)",
+   "url": "https://pustaka.ut.ac.id/lib/wp-content/uploads/pdfmk/MPMT5103-M1.pdf",
+   "diakses": "2026-12-29"
+  },
+  {
+   "id": 3,
+   "judul": "Poliban Press, Logika Matematika",
+   "url": "https://press.poliban.ac.id/uploads/file/9786237694724.pdf",
+   "diakses": "2026-12-29"
+  }
+ ]
+}

@@ -1,0 +1,267 @@
+{
+ "modul": "08",
+ "judul": "Integritas",
+ "kompetensi": "integritas",
+ "status": "terverifikasi",
+ "tujuan": [
+  "Menjelaskan rumusan resmi kompetensi integritas dan sembilan nilai antikorupsi.",
+  "Menentukan tindakan yang tepat atas gratifikasi, benturan kepentingan, dan dugaan pelanggaran di tempat kerja.",
+  "Membedakan tenggat, batas nilai, dan status pasal tindak pidana korupsi yang berlaku sejak 2 Januari 2026.",
+  "Menerapkan nilai dasar ASN BerAKHLAK, disiplin PNS, LHKPN, dan perlindungan pelapor dalam kasus."
+ ],
+ "peta": [
+  "Rumusan kisi-kisi integritas",
+  "Sembilan nilai antikorupsi",
+  "Pasal korupsi setelah KUHP baru",
+  "Tujuh kelompok korupsi",
+  "Gratifikasi",
+  "Benturan kepentingan",
+  "Nilai dasar ASN dan disiplin PNS",
+  "LHKPN",
+  "Pelapor dan perlindungannya",
+  "Penerapan dalam kasus"
+ ],
+ "bagian": [
+  {
+   "judul": "Kompetensi integritas menurut kisi-kisi",
+   "label": "Resmi",
+   "paragraf": [
+    "Integritas, dengan tujuan mengukur kemampuan memahami dan menerapkan nilai-nilai integritas yang tercermin dalam keselarasan antara pikiran, perkataan, sikap, dan tindakan berdasarkan prinsip kejujuran, tanggung jawab, konsistensi, keteguhan moral, serta komitmen terhadap kepentingan bangsa dan negara."
+   ],
+   "rujukan": [1]
+  },
+  {
+   "judul": "Sembilan nilai antikorupsi",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Kisi-kisi tidak menyebut pasal atau peraturan. Semua bagian mulai dari sini adalah pendalaman.",
+    "Sembilan nilai antikorupsi dalam buku terbitan Kemendikbud dan Kemenkes: jujur, peduli, mandiri, disiplin, tanggung jawab, kerja keras, sederhana, berani, dan adil. Jujur berarti lurus hati, tidak berbohong, dan tidak curang.",
+    "BELUM TERVERIFIKASI: penyebutan sebagai nilai KPK lazim dipakai, tetapi dokumen KPK sendiri belum dibaca."
+   ],
+   "tabel": {
+    "kolom": ["Kelompok", "Nilai"],
+    "baris": [
+     ["Inti", "Jujur, disiplin, tanggung jawab"],
+     ["Sikap", "Adil, berani, peduli"],
+     ["Etos kerja", "Kerja keras, sederhana, mandiri"]
+    ]
+   },
+   "rujukan": [2, 3]
+  },
+  {
+   "judul": "Pasal korupsi setelah KUHP baru",
+   "label": "Pendalaman",
+   "paragraf": [
+    "UU 1/2023 (KUHP) diundangkan 2 Januari 2023 dan berlaku sejak 2 Januari 2026. Pasal 622 mencabut Pasal 2 ayat (1), Pasal 3, Pasal 5, Pasal 11, dan Pasal 13 UU 31/1999 jo. UU 20/2001. Penggantinya diatur dalam KUHP dan UU 1/2026 tentang Penyesuaian Pidana."
+   ],
+   "tabel": {
+    "kolom": ["Pasal lama (dicabut)", "Pasal acuan sekarang", "Pokok isi"],
+    "baris": [
+     ["2 ayat (1)", "KUHP 603", "Melawan hukum memperkaya diri, orang lain, atau korporasi yang merugikan keuangan atau perekonomian negara. Penjara seumur hidup atau 2 sampai 20 tahun, denda kategori II sampai VI."],
+     ["3", "KUHP 604", "Menyalahgunakan kewenangan, kesempatan, atau sarana karena jabatan demi menguntungkan diri, orang lain, atau korporasi, yang merugikan keuangan negara. Penjara seumur hidup atau 2 sampai 20 tahun, denda kategori II sampai VI."],
+     ["5", "KUHP 605", "Suap. Pemberi 1 sampai 5 tahun, penerima 1 sampai 6 tahun."],
+     ["13", "KUHP 606 ayat (1)", "Memberi hadiah atau janji kepada Pejabat karena jabatannya, paling lama 3 tahun."],
+     ["11", "KUHP 606 ayat (2)", "Penerimanya paling lama 4 tahun."]
+    ]
+   },
+   "butir": [
+    "Frasa dapat merugikan pada Pasal 2 dan 3 lama berubah menjadi merugikan pada Pasal 603 dan 604.",
+    "Minimum penjara Pasal 2 lama 4 tahun, sedangkan Pasal 603 minimum 2 tahun.",
+    "Pasal 4 UU 31/1999 menyatakan pengembalian kerugian negara tidak menghapus pidana pelaku Pasal 2 dan 3.",
+    "BELUM TERVERIFIKASI: Pasal 2 ayat (2) dan Pasal 4 tidak masuk daftar pencabutan, tetapi penerapannya setelah Pasal 603 dan 604 berlaku tidak diatur dalam teks yang dibaca."
+   ],
+   "rujukan": [5, 7, 8]
+  },
+  {
+   "judul": "Tujuh kelompok tindak pidana korupsi",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Buku KPK tahun 2006 merumuskan 30 bentuk korupsi dari 13 pasal dalam tujuh kelompok. Kolom status diturunkan dari daftar pencabutan dalam KUHP. Perubahan lain atas pasal yang tidak dicabut, misalnya konversi denda, tidak ditelusuri."
+   ],
+   "tabel": {
+    "kolom": ["Kelompok", "Pasal menurut buku KPK", "Status sejak 2 Januari 2026"],
+    "baris": [
+     ["Kerugian keuangan negara", "2, 3", "Pasal 2 ayat (1) dan Pasal 3 diganti KUHP 603 dan 604"],
+     ["Suap-menyuap", "5, 6, 11, 12 huruf a sampai d, 13", "5 diganti 605; 11 dan 13 diganti 606; 6 dan 12 tidak dicabut"],
+     ["Penggelapan dalam jabatan", "8, 9, 10", "Tidak dicabut"],
+     ["Pemerasan", "12 huruf e, f, g", "Tidak dicabut"],
+     ["Perbuatan curang", "7, 12 huruf h", "Tidak dicabut"],
+     ["Benturan kepentingan dalam pengadaan", "12 huruf i", "Tidak dicabut"],
+     ["Gratifikasi", "12B jo. 12C", "Tidak dicabut"]
+    ]
+   },
+   "rujukan": [4, 7, 8]
+  },
+  {
+   "judul": "Gratifikasi menurut UU 20/2001",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Gratifikasi berarti pemberian dalam arti luas: uang, barang, rabat, komisi, pinjaman tanpa bunga, tiket, penginapan, wisata, pengobatan cuma-cuma, dan fasilitas lain, di dalam maupun di luar negeri, dengan atau tanpa sarana elektronik."
+   ],
+   "butir": [
+    "Gratifikasi kepada pegawai negeri atau penyelenggara negara dianggap suap bila berhubungan dengan jabatan dan berlawanan dengan kewajiban atau tugasnya.",
+    "Nilai Rp10 juta atau lebih: penerima yang membuktikan bahwa itu bukan suap. Di bawah Rp10 juta: penuntut umum yang membuktikan bahwa itu suap.",
+    "Ketentuan suap tersebut tidak berlaku bila penerima melapor kepada KPK, paling lambat 30 hari kerja sejak gratifikasi diterima.",
+    "KPK menetapkan status milik penerima atau milik negara paling lambat 30 hari kerja sejak menerima laporan."
+   ],
+   "rujukan": [6]
+  },
+  {
+   "judul": "Pelaporan gratifikasi menurut Peraturan KPK 1/2026",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Peraturan KPK 1/2026 mengubah Peraturan KPK 2/2019. Penerima wajib melaporkan gratifikasi. Gratifikasi yang berhubungan dengan jabatan dan berlawanan dengan kewajiban wajib ditolak, dan penolakan itu dapat dilaporkan."
+   ],
+   "tabel": {
+    "kolom": ["Tidak wajib dilaporkan", "Batas atau syarat"],
+    "baris": [
+     ["Pemberian keluarga", "Tanpa konflik kepentingan"],
+     ["Acara pernikahan, kelahiran, khitanan, keagamaan atau adat", "Paling banyak Rp1.500.000 per pemberi"],
+     ["Pemberian sesama rekan kerja, bukan uang", "Paling banyak Rp500.000 per pemberian per orang, total Rp1.500.000 setahun dari pemberi yang sama, tanpa konflik kepentingan"],
+     ["Musibah atau bencana keluarga inti", "Wajar atau patut dan tanpa konflik kepentingan"],
+     ["Honor profesi di luar dinas", "Tanpa konflik kepentingan"],
+     ["Lainnya", "Antara lain keuntungan investasi yang berlaku umum, perlengkapan peserta seminar, hadiah lomba biaya sendiri di luar kedinasan, penghargaan prestasi kerja dari pemerintah, diskon atau undian umum, karangan bunga, hidangan yang berlaku umum, dan cendera mata untuk instansi"]
+    ]
+   },
+   "butir": [
+    "Semua pengecualian gugur bila instansi penerima melarangnya.",
+    "Laporan tidak lengkap yang dikembalikan harus dilengkapi paling lama 20 hari kerja; bila tidak, statusnya tidak ditetapkan.",
+    "Laporan yang lewat 30 hari kerja, atau sudah menjadi temuan pengawas internal, dapat ditetapkan milik negara. Untuk yang lewat 30 hari kerja, Pasal 12B UU Tipikor tetap berlaku."
+   ],
+   "rujukan": [9]
+  },
+  {
+   "judul": "Benturan kepentingan menurut PermenPANRB 17/2024",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Benturan atau konflik kepentingan adalah kondisi pejabat yang memiliki kepentingan pribadi untuk menguntungkan diri atau orang lain dalam penggunaan wewenang, sehingga dapat memengaruhi netralitas dan kualitas keputusan atau tindakannya."
+   ],
+   "butir": [
+    "Jenisnya aktual dan potensial.",
+    "Konflik aktual wajib dideklarasikan kepada atasan.",
+    "Daftar kepentingan pribadi terkait potensi konflik dicatat secara berkala.",
+    "Sumbernya: bisnis atau finansial, keluarga dan kerabat, afiliasi, pekerjaan sampingan, rangkap jabatan, pengaruh jabatan lama, hadiah atau gratifikasi, dan lainnya."
+   ],
+   "rujukan": [10]
+  },
+  {
+   "judul": "Nilai dasar ASN BerAKHLAK",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Pasal 3 ayat (1) UU 20/2023 mewajibkan ASN memegang teguh Pancasila dan UUD 1945 serta setia kepada NKRI dan pemerintahan yang sah. Pasal 3 ayat (2) memuat tujuh nilai dasar, yang dijabarkan dalam kode etik dan kode perilaku.",
+    "Panduan perilaku berikut diambil dari SE PANRB 20/2021. Dasar hukum SE itu, UU 5/2014, kini telah diganti UU 20/2023."
+   ],
+   "tabel": {
+    "kolom": ["Nilai", "Arti", "Panduan perilaku"],
+    "baris": [
+     ["Berorientasi Pelayanan", "Pelayanan prima demi kepuasan masyarakat", "Penuhi kebutuhan; ramah, cekatan, solutif, andal; perbaikan tiada henti"],
+     ["Akuntabel", "Bertanggung jawab atas kepercayaan", "Jujur, cermat, disiplin, berintegritas; pakai barang negara secara efektif dan efisien; tidak menyalahgunakan wewenang"],
+     ["Kompeten", "Terus belajar dan mengembangkan kapabilitas", "Tingkatkan kompetensi; bantu orang lain belajar; hasil berkualitas terbaik"],
+     ["Harmonis", "Peduli dan menghargai perbedaan", "Hargai setiap orang; suka menolong; bangun lingkungan kondusif"],
+     ["Loyal", "Berdedikasi serta mengutamakan bangsa dan negara", "Pegang Pancasila, UUD, NKRI, dan pemerintah yang sah; jaga nama baik; jaga rahasia jabatan dan negara"],
+     ["Adaptif", "Berinovasi dan antusias menghadapi perubahan", "Cepat menyesuaikan diri; inovatif dan kreatif; proaktif"],
+     ["Kolaboratif", "Kerja sama yang sinergis", "Beri kesempatan berkontribusi; terbuka bekerja sama; gerakkan sumber daya untuk tujuan bersama"]
+    ]
+   },
+   "rujukan": [11, 12]
+  },
+  {
+   "judul": "Disiplin PNS menurut PP 94/2021",
+   "label": "Pendalaman",
+   "butir": [
+    "Kewajiban antara lain bertugas dengan jujur dan bertanggung jawab serta menunjukkan integritas dan keteladanan di dalam maupun di luar kedinasan (Pasal 3).",
+    "PNS wajib mengutamakan kepentingan negara dan segera melapor kepada atasan bila mengetahui hal yang membahayakan keamanan atau merugikan keuangan negara (Pasal 4).",
+    "Larangan antara lain menyalahgunakan wewenang dan menjadi perantara keuntungan dengan memakai kewenangan orang lain yang diduga ada konflik kepentingan (Pasal 5).",
+    "Hukuman ringan: teguran lisan, teguran tertulis, atau pernyataan tidak puas secara tertulis (Pasal 8 ayat (2)).",
+    "Hukuman sedang: pemotongan tunjangan kinerja 25% selama 6, 9, atau 12 bulan (Pasal 8 ayat (3)).",
+    "Hukuman berat: penurunan jabatan setingkat selama 12 bulan, pembebasan menjadi pelaksana selama 12 bulan, atau pemberhentian dengan hormat tidak atas permintaan sendiri (Pasal 8 ayat (4))."
+   ],
+   "rujukan": [13]
+  },
+  {
+   "judul": "Laporan Harta Kekayaan Penyelenggara Negara (LHKPN)",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Aturannya Peraturan KPK 7/2016 yang diubah dengan Peraturan KPK 2/2020 dan 3/2024. UU 28/1999 mewajibkan penyelenggara negara bersedia diperiksa kekayaannya sebelum, selama, dan setelah menjabat, melaporkan serta mengumumkan kekayaan sebelum dan setelah menjabat, dan tidak melakukan KKN."
+   ],
+   "butir": [
+    "Wajib lapor saat pertama menjabat, berakhir jabatan atau pensiun, diangkat kembali, dan selama menjabat.",
+    "Saat diangkat, berhenti, atau diangkat kembali: paling lambat 2 bulan.",
+    "Laporan periodik tahunan: posisi harta per 31 Desember, paling lambat 31 Maret tahun berikutnya.",
+    "Mencakup harta penyelenggara negara, istri atau suami, dan anak tanggungan, termasuk yang atas nama pihak lain.",
+    "Penyelenggara negara antara lain pejabat lembaga tertinggi dan tinggi negara, menteri, gubernur, hakim, dan pejabat berfungsi strategis seperti pimpinan BUMN atau BUMD, pejabat eselon I, jaksa, penyidik, panitera pengadilan, serta pemimpin dan bendaharawan proyek (istilah tahun 1999).",
+    "BELUM TERVERIFIKASI: perluasan wajib LHKPN oleh aturan instansi belum ditelusuri."
+   ],
+   "rujukan": [14, 15]
+  },
+  {
+   "judul": "Pelapor dan perlindungannya",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Pelapor adalah orang yang memberi laporan, informasi, atau keterangan kepada penegak hukum tentang tindak pidana yang akan, sedang, atau telah terjadi. Saksi Pelaku (justice collaborator) berbeda: ia tersangka, terdakwa, atau terpidana yang bekerja sama."
+   ],
+   "butir": [
+    "Saksi, Korban, Saksi Pelaku, dan Pelapor yang memberikan keterangan atau laporan dengan iktikad baik berhak tidak dituntut secara pidana maupun perdata atasnya, serta tidak didiskriminasi atau diberi sanksi di tempat kerja, pendidikan, atau instansi lain.",
+    "Bila tetap dituntut, tuntutan wajib ditunda sampai perkara yang dilaporkan diputus dan berkekuatan hukum tetap.",
+    "Masyarakat berhak mencari dan memberi informasi dugaan korupsi, mendapat pelayanan, menyampaikan saran, memperoleh jawaban, dan mendapat perlindungan hukum.",
+    "Pelapor yang laporannya mengandung kebenaran mendapat perlindungan hukum, antara lain kerahasiaan identitas dan materi laporan serta perlindungan fisik. Penegak hukum dapat bekerja sama dengan LPSK.",
+    "Penghargaan berupa piagam dan/atau premi 2 permil dari kerugian negara yang dikembalikan, paling banyak Rp200 juta; untuk suap 2 permil, paling banyak Rp10 juta.",
+    "BELUM TERVERIFIKASI: kanal KPK Whistleblower System (KWS) dan SP4N-LAPOR!."
+   ],
+   "rujukan": [16, 17]
+  },
+  {
+   "judul": "Penerapan dalam kasus",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Contoh berikut disusun untuk latihan, bukan soal atau bunyi peraturan."
+   ],
+   "tabel": {
+    "kolom": ["Situasi", "Tindakan yang tepat"],
+    "baris": [
+     ["Vendor memberi parsel kepada panitia pengadaan", "Tolak; penolakan dapat dilaporkan"],
+     ["Bingkisan terkait jabatan tidak dapat ditolak", "Laporkan paling lambat 30 hari kerja"],
+     ["Adik ikut seleksi yang Anda nilai", "Deklarasikan kepada atasan, jangan menilai diam-diam"],
+     ["Rekan memalsukan bukti perjalanan dinas", "Jangan ikut, kumpulkan fakta, laporkan lewat jalur resmi"],
+     ["Bekerja tanpa pengawasan", "Isi presensi dan laporan apa adanya"]
+    ]
+   },
+   "rujukan": [1, 9, 10, 13]
+  }
+ ],
+ "jebakan": [
+  "30 hari kerja adalah batas melapor gratifikasi, sedangkan 20 hari kerja adalah batas melengkapi laporan yang dikembalikan.",
+  "Rp10 juta menentukan beban pembuktian, sedangkan Rp1.500.000 adalah batas pengecualian pada acara tertentu.",
+  "Melapor setelah lewat 30 hari kerja tidak menghapus berlakunya Pasal 12B.",
+  "Konflik kepentingan aktual dideklarasikan kepada atasan; berniat objektif saja tidak cukup.",
+  "Pasal 2 ayat (1), 3, 5, 11, dan 13 sudah diganti, tetapi Pasal 12B dan 12C tidak dicabut.",
+  "Pelapor berbeda dari Saksi Pelaku."
+ ],
+ "ringkasan": [
+  "Integritas adalah keselarasan antara pikiran, perkataan, sikap, dan tindakan berdasarkan prinsip kejujuran, tanggung jawab, konsistensi, keteguhan moral, serta komitmen terhadap kepentingan bangsa dan negara.",
+  "Nilai inti antikorupsi: jujur, disiplin, tanggung jawab.",
+  "Gratifikasi terkait jabatan dan berlawanan dengan tugas wajib ditolak; pelaporan paling lambat 30 hari kerja.",
+  "Sejak 2 Januari 2026 acuan suap dan kerugian negara yang diganti ada di Pasal 603 sampai 606 KUHP.",
+  "BerAKHLAK: Berorientasi Pelayanan, Akuntabel, Kompeten, Harmonis, Loyal, Adaptif, Kolaboratif.",
+  "LHKPN periodik paling lambat 31 Maret."
+ ],
+ "sumber": [
+  { "id": 1, "judul": "Kepmen PANRB Nomor 674 Tahun 2026 (kisi-kisi SKD)", "url": "https://jdih.menpan.go.id/dokumen-hukum/keputusan-menteri-pendayagunaan-aparatur-negara-dan-reformasi-birokrasi-nomor-674-tahun-2026-tentang-2140", "diakses": "2026-12-29" },
+  { "id": 2, "judul": "Kemendikbud, Pendidikan Anti-Korupsi untuk Perguruan Tinggi (2017)", "url": "https://www.ut.ac.id/wp-content/uploads/2025/01/Buku-Pendidikan-Anti-Korupsi-untuk-Perguruan-Tinggi-2017-bagian-1_compressed.pdf", "diakses": "2026-12-29" },
+  { "id": 3, "judul": "Kemenkes, Buku Ajar Pendidikan dan Budaya Antikorupsi (2014)", "url": "https://repositori-ditjen-nakes.kemkes.go.id/102/2/01bukuajar_pbak.pdf", "diakses": "2026-12-29" },
+  { "id": 4, "judul": "KPK, Memahami untuk Membasmi (2006)", "url": "https://aclc.kpk.go.id/content/download/0782b56f-d012-4e82-afa2-24cf9b6884c4?filename=Memahami-untuk-Membasmi.pdf", "diakses": "2026-12-29" },
+  { "id": 5, "judul": "UU 31/1999 tentang Pemberantasan Tindak Pidana Korupsi", "url": "https://peraturan.bpk.go.id/Download/33850/UU%20Nomor%2031%20Tahun%201999.pdf", "diakses": "2026-12-29" },
+  { "id": 6, "judul": "UU 20/2001 tentang Perubahan atas UU 31/1999", "url": "https://peraturan.bpk.go.id/Download/33263/UU%20Nomor%2020%20Tahun%202001.pdf", "diakses": "2026-12-29" },
+  { "id": 7, "judul": "UU 1/2023 tentang Kitab Undang-Undang Hukum Pidana", "url": "https://peraturan.bpk.go.id/Download/287456/UU%20Nomor%201%20Tahun%202023.pdf", "diakses": "2026-12-29" },
+  { "id": 8, "judul": "UU 1/2026 tentang Penyesuaian Pidana", "url": "https://peraturan.bpk.go.id/Download/400929/UU%20Nomor%201%20Tahun%202026.pdf", "diakses": "2026-12-29" },
+  { "id": 9, "judul": "Peraturan KPK 1/2026 tentang Perubahan atas Peraturan KPK 2/2019", "url": "https://peraturan.go.id/files/peraturan-kpk-no-1-tahun-2026.pdf", "diakses": "2026-12-29" },
+  { "id": 10, "judul": "PermenPANRB 17/2024 (benturan kepentingan)", "url": "https://peraturan.bpk.go.id/Download/367447/2024permenpanrb017.pdf", "diakses": "2026-12-29" },
+  { "id": 11, "judul": "UU 20/2023 tentang Aparatur Sipil Negara", "url": "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf", "diakses": "2026-12-29" },
+  { "id": 12, "judul": "SE PANRB 20/2021 (nilai dasar BerAKHLAK)", "url": "https://peraturan.bpk.go.id/Download/396873/SE%20PANRB%20Nomor%2020%20Tahun%202021.pdf", "diakses": "2026-12-29" },
+  { "id": 13, "judul": "PP 94/2021 tentang Disiplin PNS", "url": "https://peraturan.bpk.go.id/Download/170383/PP%20Nomor%2094%20Tahun%202021.pdf", "diakses": "2026-12-29" },
+  { "id": 14, "judul": "Peraturan KPK 3/2024 (perubahan aturan LHKPN)", "url": "https://peraturan.bpk.go.id/Download/370420/peraturan-kpk-no-3-tahun-2024.pdf", "diakses": "2026-12-29" },
+  { "id": 15, "judul": "UU 28/1999 tentang Penyelenggara Negara yang Bersih dan Bebas KKN", "url": "https://peraturan.bpk.go.id/Download/33845/UU%20Nomor%2028%20Tahun%201999.pdf", "diakses": "2026-12-29" },
+  { "id": 16, "judul": "UU 3/2026 tentang Pelindungan Saksi dan Korban (mencabut UU 13/2006 dan UU 31/2014)", "url": "https://peraturan.bpk.go.id/Download/413642/UU%20Nomor%203%20Tahun%202026.pdf", "diakses": "2026-12-29" },
+  { "id": 17, "judul": "PP 43/2018 (peran serta masyarakat dan penghargaan pelapor korupsi)", "url": "https://peraturan.bpk.go.id/Download/85307/PP%20Nomor%2043%20Tahun%202018.pdf", "diakses": "2026-12-29" }
+ ]
+}

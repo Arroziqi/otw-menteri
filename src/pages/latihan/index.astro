@@ -1,0 +1,12 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../components/templates/BaseLayout.astro';
+import { DaftarLatihan } from '../../components/organisms/DaftarLatihan';
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const daftar = (await getCollection('soal'))
+  .sort((a, b) => a.id.localeCompare(b.id))
+  .map((s) => ({ id: s.id, judul: s.data.judul, soal: s.data.soal.length, menit: s.data.menit, tes: new Set(s.data.soal.map((x) => x.tes)).size === 1 ? s.data.soal[0].tes : undefined, href: `${base}/latihan/${s.id}/` }));
+---
+<BaseLayout title="Latihan">
+  <DaftarLatihan client:load daftar={daftar} />
+</BaseLayout>

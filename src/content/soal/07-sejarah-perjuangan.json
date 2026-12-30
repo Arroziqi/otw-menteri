@@ -1,0 +1,166 @@
+{
+  "judul": "Modul 07 · Sejarah Perjuangan & Nasionalisme",
+  "menit": 18,
+  "soal": [
+    {
+      "id": "07-01", "tes": "TWK", "modul": "07", "kompetensi": "nasionalisme", "tingkat": "dasar",
+      "soal": "Rumusan cita-cita nasional dalam Pembukaan UUD 1945 alinea kedua adalah negara Indonesia yang ...",
+      "opsi": { "A": "merdeka, berdaulat, dan berkeadilan sosial", "B": "bersatu, berketuhanan, adil, dan beradab", "C": "merdeka, bersatu, berdaulat, adil dan makmur", "D": "merdeka, damai, sejahtera, dan bermartabat", "E": "berdaulat, mandiri, maju, adil, dan makmur" },
+      "kunci": "C",
+      "alasan": { "A": "Tidak lengkap dan bukan rumusan alinea kedua.", "B": "Bukan rumusan alinea kedua.", "C": "Benar. Inilah rumusan alinea kedua.", "D": "Bukan rumusan dalam Pembukaan alinea kedua.", "E": "Menambahkan kata yang tidak ada dalam rumusan." },
+      "sumber": "UUD 1945 Pembukaan alinea kedua"
+    },
+    {
+      "id": "07-02", "tes": "TWK", "modul": "07", "kompetensi": "nasionalisme", "tingkat": "dasar",
+      "soal": "Organisasi Budi Utomo berdiri pada ...",
+      "opsi": { "A": "20 Mei 1908", "B": "25 Desember 1912", "C": "28 Oktober 1928", "D": "3 Oktober 1943", "E": "5 Oktober 1945" },
+      "kunci": "A",
+      "alasan": { "A": "Benar. Budi Utomo berdiri 20 Mei 1908.", "B": "Tanggal berdirinya Indische Partij.", "C": "Tanggal ikrar Sumpah Pemuda.", "D": "Tanggal resmi berdirinya PETA.", "E": "Bukan tanggal berdirinya Budi Utomo; 5 Oktober diperingati sebagai Hari Angkatan Perang." },
+      "sumber": "Modul Sejarah Indonesia XI KD 3.7 (organisasi pergerakan), Direktorat SMA 2020"
+    },
+    {
+      "id": "07-03", "tes": "TWK", "modul": "07", "kompetensi": "nasionalisme", "tingkat": "dasar",
+      "soal": "Ketua Kongres Pemuda II tahun 1928 adalah ...",
+      "opsi": { "A": "Mohammad Yamin", "B": "Amir Sjarifuddin", "C": "R.M. Djoko Marsaid", "D": "Wage Rudolf Supratman", "E": "Soegondo Djojopoespito" },
+      "kunci": "E",
+      "alasan": { "A": "Ia sekretaris kongres.", "B": "Ia bendahara kongres.", "C": "Ia wakil ketua kongres.", "D": "Ia penggubah Indonesia Raya.", "E": "Benar. Soegondo dari PPPI menjadi ketua." },
+      "sumber": "Modul Sejarah Indonesia XI KD 3.4, Direktorat SMA 2020"
+    },
+    {
+      "id": "07-04", "tes": "TWK", "modul": "07", "kompetensi": "nasionalisme", "tingkat": "dasar",
+      "soal": "Ketentuan bahwa Lagu Kebangsaan ialah Indonesia Raya terdapat dalam UUD 1945 ...",
+      "opsi": { "A": "Pasal 36A", "B": "Pasal 36B", "C": "Pasal 36C", "D": "Pasal 35", "E": "Pasal 36" },
+      "kunci": "B",
+      "alasan": { "A": "Mengatur Lambang Negara dan semboyan.", "B": "Benar. Pasal 36B mengatur Lagu Kebangsaan.", "C": "Mengatur bahwa ketentuan lebih lanjut diatur dengan undang-undang.", "D": "Mengatur Bendera Negara.", "E": "Mengatur Bahasa Negara." },
+      "sumber": "UUD 1945 Pasal 36B"
+    },
+    {
+      "id": "07-05", "tes": "TWK", "modul": "07", "kompetensi": "nasionalisme", "tingkat": "dasar",
+      "soal": "Hari Penegakan Kedaulatan Negara pada 1 Maret ditetapkan untuk mengenang ...",
+      "opsi": { "A": "Pertempuran Surabaya tahun 1945", "B": "Agresi Militer Belanda II tahun 1948", "C": "Pengakuan kedaulatan tahun 1949", "D": "Serangan Umum 1 Maret 1949", "E": "Terbentuknya PDRI tahun 1948" },
+      "kunci": "D",
+      "alasan": { "A": "Bukan peristiwa yang dikenang 1 Maret.", "B": "Terjadi 19 Desember 1948.", "C": "Terjadi 27 Desember 1949.", "D": "Benar. Keppres 2/2022 merujuk pada Serangan Umum 1 Maret 1949.", "E": "Menjadi dasar Hari Bela Negara." },
+      "sumber": "Keputusan Presiden Nomor 2 Tahun 2022"
+    },
+    {
+      "id": "07-06", "tes": "TWK", "modul": "07", "kompetensi": "nasionalisme", "tingkat": "aplikasi",
+      "soal": "Seorang pejabat negara akan menyampaikan pidato resmi di sebuah forum di luar negeri. Menurut UU 24/2009, bahasa yang wajib dipakai adalah ...",
+      "opsi": { "A": "bahasa resmi negara yang menjadi tuan rumah", "B": "bahasa Indonesia, walaupun forumnya di luar negeri", "C": "bahasa Inggris karena merupakan forum internasional", "D": "bahasa apa saja yang dipahami sebagian besar peserta", "E": "bahasa Indonesia hanya jika forumnya di dalam negeri" },
+      "kunci": "B",
+      "alasan": { "A": "Kewajiban menyangkut bahasa Indonesia.", "B": "Benar. Pidato resmi pejabat negara di dalam dan luar negeri memakai bahasa Indonesia.", "C": "Sifat internasional forum tidak menghapus kewajiban.", "D": "Pemahaman peserta tidak menjadi dasar pengecualian dalam ketentuan ini.", "E": "Kewajiban juga berlaku di luar negeri." },
+      "sumber": "UU 24/2009 Pasal 26 sampai 29"
+    },
+    {
+      "id": "07-07", "tes": "TWK", "modul": "07", "kompetensi": "nasionalisme", "tingkat": "aplikasi",
+      "soal": "Sebuah sekolah membuat Bendera Negara dengan panjang 180 cm. Agar sesuai UU 24/2009, ukuran dan susunannya adalah ...",
+      "opsi": { "A": "lebar 90 cm, merah dan putih masing-masing 45 cm", "B": "lebar 100 cm, merah 60 cm dan putih 40 cm", "C": "lebar 135 cm, merah dan putih sama besar", "D": "lebar 120 cm, merah dan putih masing-masing 60 cm", "E": "lebar 120 cm, merah 80 cm dan putih 40 cm" },
+      "kunci": "D",
+      "alasan": { "A": "Lebar 90 cm hanya setengah panjang.", "B": "Lebar tidak dua pertiga panjang dan bagiannya tidak sama.", "C": "Lebar 135 cm adalah tiga perempat panjang.", "D": "Benar. Dua pertiga dari 180 cm adalah 120 cm, dibagi sama besar.", "E": "Merah dan putih harus sama besar." },
+      "sumber": "UU 24/2009 Pasal 4 ayat (1)"
+    },
+    {
+      "id": "07-08", "tes": "TWK", "modul": "07", "kompetensi": "nasionalisme", "tingkat": "aplikasi",
+      "soal": "Pemerintah daerah membuka beasiswa dan perpustakaan desa agar warga kurang mampu dapat belajar. Program ini paling langsung mewujudkan tujuan negara ...",
+      "opsi": { "A": "mencerdaskan kehidupan bangsa", "B": "melindungi seluruh tumpah darah", "C": "melaksanakan ketertiban dunia", "D": "menjaga kedaulatan wilayah negara", "E": "mewujudkan perdamaian yang abadi" },
+      "kunci": "A",
+      "alasan": { "A": "Benar. Akses belajar langsung terkait dengan mencerdaskan kehidupan bangsa.", "B": "Lebih terkait perlindungan bangsa dan wilayah.", "C": "Menyangkut hubungan internasional.", "D": "Bukan rumusan tujuan yang paling sesuai dengan kasus.", "E": "Bagian dari dasar ketertiban dunia, bukan pendidikan." },
+      "sumber": "UUD 1945 Pembukaan alinea keempat"
+    },
+    {
+      "id": "07-09", "tes": "TWK", "modul": "07", "kompetensi": "nasionalisme", "tingkat": "aplikasi",
+      "soal": "Panitia pameran ingin menyusun empat panel menurut urutan waktu: (1) Proklamasi, (2) berdirinya Budi Utomo, (3) pembentukan PDRI, (4) Sumpah Pemuda. Urutan yang tepat adalah ...",
+      "opsi": { "A": "2 - 1 - 4 - 3", "B": "4 - 2 - 1 - 3", "C": "2 - 4 - 1 - 3", "D": "2 - 4 - 3 - 1", "E": "4 - 2 - 3 - 1" },
+      "kunci": "C",
+      "alasan": { "A": "Sumpah Pemuda mendahului Proklamasi.", "B": "Budi Utomo (1908) mendahului Sumpah Pemuda (1928).", "C": "Benar. Urutannya 1908, 1928, 1945, 1948.", "D": "PDRI (1948) terbentuk setelah Proklamasi.", "E": "Urutan awal dan akhirnya sama-sama keliru." },
+      "sumber": "Modul Sejarah Indonesia XI KD 3.7 dan KD 3.4; Keppres 28/2006"
+    },
+    {
+      "id": "07-10", "tes": "TWK", "modul": "07", "kompetensi": "nasionalisme", "tingkat": "aplikasi",
+      "soal": "Siswa membuat peta wilayah yang diakui Belanda secara de facto menurut Persetujuan Linggarjati. Wilayah yang harus diwarnai adalah ...",
+      "opsi": { "A": "Jawa, Sumatera, dan Kalimantan", "B": "Jawa Tengah, Yogyakarta, dan Sumatera", "C": "Jawa, Madura, dan Sulawesi", "D": "Sumatera, Madura, dan Maluku", "E": "Jawa, Sumatera, dan Madura" },
+      "kunci": "E",
+      "alasan": { "A": "Kalimantan tidak termasuk.", "B": "Ini wilayah yang diakui dalam Renville.", "C": "Sulawesi tidak termasuk.", "D": "Maluku tidak termasuk dan Jawa terlewat.", "E": "Benar. Linggarjati mengakui de facto ketiga wilayah itu." },
+      "sumber": "Modul Sejarah Indonesia XI KD 3.10, Direktorat SMA 2020"
+    },
+    {
+      "id": "07-11", "tes": "TWK", "modul": "07", "kompetensi": "nasionalisme", "tingkat": "aplikasi",
+      "soal": "Dalam sebuah drama, pemeran golongan muda menjelaskan mengapa Soekarno dan Hatta dibawa ke Rengasdengklok. Dialog yang sesuai sejarah adalah ...",
+      "opsi": { "A": "\"Agar keduanya jauh dari pengaruh Jepang.\"", "B": "\"Agar keduanya dapat berunding dengan Belanda.\"", "C": "\"Agar naskah proklamasi diketik di sana.\"", "D": "\"Agar keduanya menghadiri Kongres Pemuda.\"", "E": "\"Agar keduanya memimpin perlawanan PETA.\"" },
+      "kunci": "A",
+      "alasan": { "A": "Benar. Tujuannya menjauhkan dari pengaruh Jepang.", "B": "Tidak ada perundingan dengan Belanda di sana.", "C": "Naskah diketik Sayuti Melik setelah disusun di rumah Laksamana Maeda.", "D": "Kongres Pemuda II berlangsung pada 1928.", "E": "Perlawanan PETA di Blitar dipimpin Supriyadi." },
+      "sumber": "Modul Sejarah Indonesia XI KD 3.7 (Proklamasi), Direktorat SMA 2020"
+    },
+    {
+      "id": "07-12", "tes": "TWK", "modul": "07", "kompetensi": "nasionalisme", "tingkat": "aplikasi",
+      "soal": "Setelah Yogyakarta diduduki dan Soekarno-Hatta ditawan pada 19 Desember 1948, pemerintahan tetap berjalan karena ...",
+      "opsi": { "A": "Konferensi Meja Bundar segera digelar di Den Haag", "B": "Persetujuan Roem-Royen ditandatangani pada hari itu", "C": "Sjafruddin Prawiranegara diberi mandat memimpin PDRI", "D": "Republik Indonesia Serikat dibentuk sebagai pengganti", "E": "Sultan Hamengku Buwono IX dilantik menjadi presiden" },
+      "kunci": "C",
+      "alasan": { "A": "KMB baru berlangsung Agustus sampai November 1949.", "B": "Roem-Royen ditandatangani 7 Mei 1949.", "C": "Benar. Mandat diberikan lewat radiogram kepada Sjafruddin di Sumatera.", "D": "RIS menjadi bentuk negara saat pengakuan kedaulatan 1949.", "E": "Tidak terjadi pelantikan tersebut." },
+      "sumber": "Modul Sejarah Indonesia XI KD 3.10, Direktorat SMA 2020"
+    },
+    {
+      "id": "07-13", "tes": "TWK", "modul": "07", "kompetensi": "nasionalisme", "tingkat": "hots",
+      "soal": "Dalam lomba pidato, Rani berkata, \"Pemuda 1928 bersumpah mengaku berbahasa satu, seperti mereka mengaku bertumpah darah dan berbangsa satu.\" Koreksi yang paling tepat adalah ...",
+      "opsi": { "A": "Ikrar ketiga menetapkan bahasa Indonesia sebagai bahasa negara", "B": "Ikrar ketiga menghapus pemakaian bahasa daerah di Indonesia", "C": "Ikrar ketiga menyebut bahasa Melayu sebagai bahasa persatuan", "D": "Ikrar ketiga berbunyi menjunjung bahasa persatuan, bahasa Indonesia", "E": "Ikrar ketiga mewajibkan bahasa Indonesia dalam dokumen resmi" },
+      "kunci": "D",
+      "alasan": { "A": "Bahasa negara diatur dalam UUD 1945 Pasal 36, bukan bunyi ikrar.", "B": "Ikrar tidak berbunyi demikian.", "C": "Ikrar menyebut bahasa Indonesia.", "D": "Benar. Bahasa persatuan dijunjung, bukan diikrarkan sebagai pengakuan berbahasa satu.", "E": "Kewajiban itu diatur UU 24/2009." },
+      "sumber": "Modul Sejarah Indonesia XI KD 3.4, Direktorat SMA 2020"
+    },
+    {
+      "id": "07-14", "tes": "TWK", "modul": "07", "kompetensi": "nasionalisme", "tingkat": "hots",
+      "soal": "Rapat warga pendatang dari berbagai suku macet karena tiap kelompok ingin memakai bahasa daerahnya. Ketua rapat mengusulkan bahasa Indonesia tanpa merendahkan bahasa mana pun. Usul ini paling tepat didasarkan pada fungsi bahasa Indonesia sebagai ...",
+      "opsi": { "A": "bahasa resmi untuk menyusun peraturan perundang-undangan", "B": "pemersatu suku bangsa dan sarana komunikasi antarbudaya", "C": "bahasa pengantar yang dipakai dalam lembaga pendidikan", "D": "bahasa yang dipakai dalam dokumen resmi milik negara", "E": "bahasa yang dipakai dalam pidato resmi pejabat negara" },
+      "kunci": "B",
+      "alasan": { "A": "Rapat warga bukan penyusunan peraturan.", "B": "Benar. Kasusnya tentang menyatukan dan menjembatani suku yang berbeda.", "C": "Rapat warga bukan kegiatan pendidikan formal.", "D": "Kasusnya tidak menyangkut dokumen negara.", "E": "Ketua rapat warga tidak sedang berpidato sebagai pejabat negara." },
+      "sumber": "UU 24/2009 Pasal 25"
+    },
+    {
+      "id": "07-15", "tes": "TWK", "modul": "07", "kompetensi": "nasionalisme", "tingkat": "hots",
+      "soal": "Organisasi pemuda dari beberapa daerah berselisih soal siapa yang memimpin kegiatan bersama. Mereka ingin meneladani susunan panitia Kongres Pemuda II. Sikap yang paling sesuai adalah ...",
+      "opsi": { "A": "Menyerahkan semua jabatan kepada organisasi dengan anggota terbanyak", "B": "Menunda kegiatan sampai semua organisasi melebur menjadi satu", "C": "Menyelenggarakan kegiatan terpisah di daerah masing-masing", "D": "Meminta pemerintah menunjuk seluruh panitia dari luar organisasi", "E": "Membagi jabatan kepada wakil beberapa organisasi demi tujuan bersama" },
+      "kunci": "E",
+      "alasan": { "A": "Panitia kongres tidak didominasi satu organisasi.", "B": "Kerja sama kongres tidak mensyaratkan peleburan lebih dulu.", "C": "Bertentangan dengan komitmen persatuan.", "D": "Bukan teladan dari susunan panitia tersebut.", "E": "Benar. Ketua, wakil, sekretaris, dan bendahara berasal dari organisasi berbeda." },
+      "sumber": "Modul Sejarah Indonesia XI KD 3.4, Direktorat SMA 2020; penerapan contoh untuk latihan"
+    },
+    {
+      "id": "07-16", "tes": "TWK", "modul": "07", "kompetensi": "nasionalisme", "tingkat": "hots",
+      "soal": "Sebuah poster berbunyi, \"Pada 27 Desember 1949 Belanda mengakui kedaulatan, dan sejak hari itu Indonesia kembali berbentuk negara kesatuan.\" Koreksi yang paling tepat adalah ...",
+      "opsi": { "A": "Saat itu bentuknya RIS; kesatuan kembali pada 17 Agustus 1950", "B": "Saat itu bentuknya sudah kesatuan; RIS baru dibentuk pada 1950", "C": "Pengakuan kedaulatan baru terjadi pada saat UUDS 1950 berlaku", "D": "Kesatuan kembali pada 19 Desember 1948 melalui pembentukan PDRI", "E": "Kesatuan kembali pada 7 Mei 1949 melalui persetujuan Roem-Royen" },
+      "kunci": "A",
+      "alasan": { "A": "Benar. UUDS 1950 berlaku 17 Agustus 1950 dan negara kembali berbentuk kesatuan.", "B": "Urutannya terbalik.", "C": "Pengakuan kedaulatan terjadi 27 Desember 1949.", "D": "PDRI bukan perubahan bentuk negara.", "E": "Roem-Royen bukan perubahan bentuk negara menjadi kesatuan." },
+      "sumber": "Modul Sejarah Indonesia XII KD 3.3; UU RIS 7/1950"
+    },
+    {
+      "id": "07-17", "tes": "TWK", "modul": "07", "kompetensi": "nasionalisme", "tingkat": "hots",
+      "soal": "Karang taruna menggambar Garuda dengan sayap 17 bulu, ekor 8, pangkal ekor 45, dan leher 19, serta kepala menoleh ke kanan. Demi menjaga identitas nasional, perbaikan yang tepat adalah ...",
+      "opsi": { "A": "Mengubah arah kepala Garuda menjadi menoleh ke kiri", "B": "Menukar jumlah bulu sayap dengan jumlah bulu ekor", "C": "Menjadikan bulu pangkal ekor 19 dan bulu leher 45", "D": "Menjadikan bulu pangkal ekor 17 dan bulu leher 45", "E": "Mempertahankan gambar karena semua angkanya sudah ada" },
+      "kunci": "C",
+      "alasan": { "A": "Garuda memang menoleh ke kanan.", "B": "Sayap 17 dan ekor 8 sudah benar.", "C": "Benar. Pangkal ekor 19 dan leher 45.", "D": "Pangkal ekor seharusnya 19.", "E": "Angka yang ada tertukar letaknya." },
+      "sumber": "UU 24/2009 Pasal 46 dan 47 ayat (2)"
+    },
+    {
+      "id": "07-18", "tes": "TWK", "modul": "07", "kompetensi": "nasionalisme", "tingkat": "hots",
+      "soal": "Seorang warga berpendapat bahwa bantuan Indonesia untuk mendamaikan konflik di negara lain tidak sejalan dengan nasionalisme. Sanggahan yang paling kuat adalah ...",
+      "opsi": { "A": "Nasionalisme berarti mendahulukan bangsa lain daripada bangsa sendiri", "B": "Bantuan itu wajib karena tertulis dalam ikrar Sumpah Pemuda", "C": "Cita-cita bangsa hanya dapat dicapai jika ikut pada semua konflik", "D": "Kedaulatan negara lain menjadi tanggung jawab penuh pemerintah kita", "E": "Ikut melaksanakan ketertiban dunia termasuk tujuan negara Indonesia" },
+      "kunci": "E",
+      "alasan": { "A": "Nasionalisme tidak berarti demikian.", "B": "Sumpah Pemuda tidak memuat hal itu.", "C": "Pembukaan UUD tidak menuntut ikut pada semua konflik.", "D": "Melampaui rumusan tujuan negara.", "E": "Benar. Alinea keempat memuat ketertiban dunia berdasarkan kemerdekaan, perdamaian abadi, dan keadilan sosial." },
+      "sumber": "UUD 1945 Pembukaan alinea keempat"
+    },
+    {
+      "id": "07-19", "tes": "TWK", "modul": "07", "kompetensi": "nasionalisme", "tingkat": "hots",
+      "soal": "Dalam debat, Fajar menyatakan kemerdekaan dipertahankan hanya dengan senjata, sehingga perunding tidak berjasa. Tanggapan yang paling tepat adalah ...",
+      "opsi": { "A": "Tepat, sebab perundingan tidak pernah menghasilkan pengakuan apa pun", "B": "Keliru, sebab perlawanan bersenjata dan diplomasi sama-sama ditempuh", "C": "Keliru, sebab kemerdekaan dipertahankan hanya lewat jalur perundingan", "D": "Tepat, sebab pertempuran Surabaya langsung diikuti pengakuan kedaulatan", "E": "Keliru, sebab setelah Proklamasi tidak pernah terjadi agresi militer" },
+      "kunci": "B",
+      "alasan": { "A": "KMB berujung pada pengakuan kedaulatan.", "B": "Benar. Ada pertempuran Surabaya dan juga Linggarjati, Renville, Roem-Royen, serta KMB.", "C": "Mengabaikan pertempuran yang terjadi.", "D": "Pengakuan kedaulatan baru pada 27 Desember 1949.", "E": "Terjadi Agresi Militer I dan II." },
+      "sumber": "Modul Sejarah Indonesia XI KD 3.10 dan XII KD 3.3, Direktorat SMA 2020"
+    },
+    {
+      "id": "07-20", "tes": "TWK", "modul": "07", "kompetensi": "nasionalisme", "tingkat": "hots",
+      "soal": "Siswa mengusulkan agar ikrar kelas cukup ditandatangani dua pengurus. Guru mengaitkannya dengan usul Sukarni tentang penandatanganan naskah Proklamasi. Pelajaran yang paling sesuai adalah ...",
+      "opsi": { "A": "Dua penanda tangan bertindak untuk kepentingan diri mereka sendiri", "B": "Dua penanda tangan bertindak mewakili golongan muda saja", "C": "Dua penanda tangan bertindak atas persetujuan pemerintah Jepang", "D": "Dua penanda tangan bertindak atas nama seluruh pihak yang diwakili", "E": "Dua penanda tangan menjadi satu-satunya pemilik hasil kesepakatan" },
+      "kunci": "D",
+      "alasan": { "A": "Bertentangan dengan usul atas nama bangsa.", "B": "Usulnya atas nama bangsa Indonesia, bukan satu golongan.", "C": "Proklamasi tidak ditandatangani atas nama Jepang.", "D": "Benar. Sukarni mengusulkan Soekarno-Hatta menandatangani atas nama bangsa Indonesia.", "E": "Perwakilan tidak menjadikan hasil milik penanda tangan." },
+      "sumber": "Modul Sejarah Indonesia XI KD 3.7 (Proklamasi), Direktorat SMA 2020; penerapan contoh untuk latihan"
+    }
+  ]
+}

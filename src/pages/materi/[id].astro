@@ -1,0 +1,29 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../components/templates/BaseLayout.astro';
+import { MateriTemplate } from '../../components/templates/MateriTemplate';
+import { AlatBuku } from '../../components/organisms/AlatBuku';
+import { PanggungModel } from '../../components/organisms/tiga/PanggungModel';
+import { StudyTools } from '../../components/organisms/StudyTools';
+export async function getStaticPaths() {
+  const semua = (await getCollection('materi')).sort((a, b) => a.data.modul.localeCompare(b.data.modul));
+  return semua.map((m, i) => ({ params: { id: m.id }, props: { m: m.data, lalu: semua[i - 1], lanjut: semua[i + 1] } }));
+}
+const { m, lalu, lanjut } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+<BaseLayout title={m.judul} lebar>
+  <div class="meja-baca">
+    <AlatBuku client:load modul={m.modul} />
+    <div>
+      <MateriTemplate m={m}>
+        <PanggungModel client:visible slot="panggung" modul={m.modul} />
+      </MateriTemplate>
+      <nav class="baris antara balik-halaman" aria-label="Modul lain">
+        {lalu ? <a class="btn btn-garis" href={`${base}/materi/${lalu.id}/`}>← Modul {lalu.data.modul}</a> : <span />}
+        {lanjut && <a class="btn btn-garis" href={`${base}/materi/${lanjut.id}/`}>Modul {lanjut.data.modul} →</a>}
+      </nav>
+      <StudyTools client:load modul={m.modul} kartu={m.ringkasan} />
+    </div>
+  </div>
+</BaseLayout>

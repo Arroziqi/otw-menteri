@@ -1,0 +1,366 @@
+{
+ "judul": "Latihan TKP Profesionalisme (nilai 1-5 rancangan penyusun)",
+ "menit": 16,
+ "soal": [
+  {"id": "22-01", "tes": "TKP", "modul": "22", "kompetensi": "profesionalisme", "tingkat": "dasar",
+   "soal": "Anda diberi tugas mengolah data memakai aplikasi yang belum Anda kuasai. Tindakan Anda ...",
+   "opsi": {
+    "A": "Menerima tugas itu dan mempelajari aplikasinya sendiri sambil mengerjakan sebisanya.",
+    "B": "Menyarankan atasan memberikan tugas tersebut kepada rekan yang sudah terbiasa.",
+    "C": "Menerima tugas itu lalu meminta rekan yang mahir mengerjakan bagian yang sulit.",
+    "D": "Menerima, jujur soal keterbatasan, mempelajarinya, dan meminta bimbingan pada bagian sulit.",
+    "E": "Menerima tugas itu, mengikuti panduan aplikasinya, dan memeriksa hasil sebelum diserahkan."
+   },
+   "nilai": {"A": 3, "B": 1, "C": 2, "D": 5, "E": 4},
+   "alasan": {
+    "A": "Nilai 3. Mau belajar, tetapi atasan tidak tahu risiko mutu.",
+    "B": "Nilai 1. Kesempatan menambah keahlian dan berkontribusi ditolak.",
+    "C": "Nilai 2. Bagian sulit dialihkan sehingga keahlian tidak bertambah.",
+    "D": "Nilai 5. Jujur, belajar, dan menjaga mutu hasil.",
+    "E": "Nilai 4. Cermat dan mandiri, tetapi keterbatasan belum dikomunikasikan."
+   },
+   "sumber": "Kisi-kisi Kepmen PANRB 674/2026 (keahlian, integritas)"},
+  {"id": "22-02", "tes": "TKP", "modul": "22", "kompetensi": "profesionalisme", "tingkat": "dasar",
+   "soal": "Anda menemukan salah hitung pada laporan yang sudah Anda kirim kepada atasan. Tindakan Anda ...",
+   "opsi": {
+    "A": "Segera memberi tahu atasan, mengirim perbaikan, dan menambah langkah pemeriksaan ulang.",
+    "B": "Memperbaiki berkas di folder bersama tanpa memberi tahu siapa pun agar tidak gaduh.",
+    "C": "Menunggu apakah atasan menemukan kesalahan itu sebelum menyiapkan berkas perbaikannya.",
+    "D": "Segera memberi tahu atasan tentang kesalahan itu dan mengirimkan laporan yang sudah diperbaiki.",
+    "E": "Menyiapkan perbaikan dan menyertakannya pada laporan periode berikutnya sebagai koreksi."
+   },
+   "nilai": {"A": 5, "B": 2, "C": 1, "D": 4, "E": 3},
+   "alasan": {
+    "A": "Nilai 5. Akuntabel, cepat, dan mencegah terulang.",
+    "B": "Nilai 2. Data diperbaiki, tetapi tidak terbuka.",
+    "C": "Nilai 1. Kesalahan dibiarkan dan berisiko dipakai.",
+    "D": "Nilai 4. Jujur dan cepat, tetapi belum mencegah pengulangan.",
+    "E": "Nilai 3. Dikoreksi secara tercatat, tetapi terlambat."
+   },
+   "sumber": "Kisi-kisi Kepmen PANRB 674/2026 (akuntabilitas)"},
+  {"id": "22-03", "tes": "TKP", "modul": "22", "kompetensi": "profesionalisme", "tingkat": "dasar",
+   "soal": "Rekan mengajak Anda memakai mobil dinas untuk mengantar keperluan pribadinya di sela jam kerja. Tindakan Anda ...",
+   "opsi": {
+    "A": "Menolak ikut dengan alasan masih ada pekerjaan yang harus Anda selesaikan di kantor.",
+    "B": "Ikut mengantar dengan syarat ia mengisi sendiri bahan bakar kendaraan yang terpakai.",
+    "C": "Menolak dengan santun dan mengingatkannya bahwa kendaraan itu untuk urusan kedinasan.",
+    "D": "Ikut satu kali karena jaraknya dekat dan memintanya tidak membiasakan hal tersebut.",
+    "E": "Menolak, mengingatkannya soal fasilitas negara, dan menyarankan izin serta transportasi lain."
+   },
+   "nilai": {"A": 3, "B": 2, "C": 4, "D": 1, "E": 5},
+   "alasan": {
+    "A": "Nilai 3. Anda tidak terlibat, tetapi prinsipnya tidak disampaikan.",
+    "B": "Nilai 2. Barang negara tetap dipakai untuk urusan pribadi.",
+    "C": "Nilai 4. Integritas jelas, tetapi tidak menawarkan jalan keluar.",
+    "D": "Nilai 1. Penyimpangan diikuti dengan pembenaran.",
+    "E": "Nilai 5. Menjaga integritas sekaligus memberi solusi yang sah."
+   },
+   "sumber": "PP 94/2021 Pasal 4 dan 5; kisi-kisi Kepmen PANRB 674/2026"},
+  {"id": "22-04", "tes": "TKP", "modul": "22", "kompetensi": "profesionalisme", "tingkat": "dasar",
+   "soal": "Ada pelatihan singkat yang relevan dengan tugas Anda, tetapi jadwalnya berdekatan dengan tenggat pekerjaan. Tindakan Anda ...",
+   "opsi": {
+    "A": "Melewatkan pelatihan tersebut dan mempelajari materinya sendiri kalau sempat.",
+    "B": "Menyusun rencana agar tenggat terpenuhi, meminta izin ikut, lalu membagikan hasilnya.",
+    "C": "Mengikuti pelatihan dan meminta rekan menyelesaikan pekerjaan yang jatuh tempo.",
+    "D": "Menyusun rencana kerja agar tenggat tetap terpenuhi lalu meminta izin atasan untuk mengikutinya.",
+    "E": "Mengikuti pelatihan sambil mengerjakan tugas tersebut di sela-sela sesi berlangsung."
+   },
+   "nilai": {"A": 2, "B": 5, "C": 1, "D": 4, "E": 3},
+   "alasan": {
+    "A": "Nilai 2. Pengembangan keahlian bergantung pada waktu sisa.",
+    "B": "Nilai 5. Tugas tuntas, keahlian naik, dan orang lain ikut belajar.",
+    "C": "Nilai 1. Tanggung jawab sendiri dialihkan.",
+    "D": "Nilai 4. Terencana, tetapi hasil belajar tidak dibagikan.",
+    "E": "Nilai 3. Keduanya jalan, tetapi mutu masing-masing berisiko turun."
+   },
+   "sumber": "Kisi-kisi Kepmen PANRB 674/2026; SE PANRB 20/2021 (Kompeten)"},
+  {"id": "22-05", "tes": "TKP", "modul": "22", "kompetensi": "profesionalisme", "tingkat": "dasar",
+   "soal": "Seorang rekanan memberi bingkisan kepada Anda setelah pekerjaan yang Anda tangani selesai. Tindakan Anda ...",
+   "opsi": {
+    "A": "Menerima bingkisan lalu membagikannya kepada seluruh pegawai di ruangan Anda.",
+    "B": "Menerima karena pekerjaan sudah selesai sehingga tidak dapat memengaruhi keputusan.",
+    "C": "Menolak bingkisan itu, menjelaskan aturannya dengan santun, dan memberi tahu atasan.",
+    "D": "Menolak bingkisan tersebut dengan halus dan mengucapkan terima kasih atas perhatiannya.",
+    "E": "Menyimpan bingkisan dahulu sambil menanyakan kepada rekan kebiasaan di kantor."
+   },
+   "nilai": {"A": 2, "B": 1, "C": 5, "D": 4, "E": 3},
+   "alasan": {
+    "A": "Nilai 2. Pemberian tetap diterima walau dibagikan.",
+    "B": "Nilai 1. Hadiah terkait jabatan diterima dengan pembenaran.",
+    "C": "Nilai 5. Menolak, terbuka, dan akuntabel.",
+    "D": "Nilai 4. Menolak dengan baik, tetapi tidak ada pelaporan.",
+    "E": "Nilai 3. Belum memutuskan, tetapi mencari kejelasan sebelum memakai."
+   },
+   "sumber": "PP 94/2021 Pasal 4 dan 5"},
+  {"id": "22-06", "tes": "TKP", "modul": "22", "kompetensi": "profesionalisme", "tingkat": "aplikasi",
+   "soal": "Pimpinan menetapkan prosedur baru yang sah, tetapi menurut Anda prosedur itu memperlambat pekerjaan. Tindakan Anda ...",
+   "opsi": {
+    "A": "Melaksanakan prosedur itu sambil menyampaikan masukan resmi disertai data hambatannya.",
+    "B": "Tetap memakai cara lama yang lebih cepat selama hasil akhirnya sama dengan yang diminta.",
+    "C": "Melaksanakan prosedur baru tersebut sepenuhnya tanpa memberikan komentar apa pun.",
+    "D": "Melaksanakan prosedur itu dan menyampaikan keberatan secara lisan kepada atasan saat ada kesempatan.",
+    "E": "Membahas kelemahan prosedur itu dengan rekan agar pimpinan mendengar keluhan bersama."
+   },
+   "nilai": {"A": 5, "B": 1, "C": 3, "D": 4, "E": 2},
+   "alasan": {
+    "A": "Nilai 5. Komitmen pada kebijakan sah sekaligus kontribusi perbaikan.",
+    "B": "Nilai 1. Kebijakan sah tidak dilaksanakan.",
+    "C": "Nilai 3. Patuh, tetapi tidak berkontribusi memperbaiki.",
+    "D": "Nilai 4. Patuh dan memberi masukan, tetapi tanpa data dan jalur resmi.",
+    "E": "Nilai 2. Keluhan beredar tanpa saluran yang jelas."
+   },
+   "sumber": "PP 94/2021 Pasal 3; kisi-kisi Kepmen PANRB 674/2026"},
+  {"id": "22-07", "tes": "TKP", "modul": "22", "kompetensi": "profesionalisme", "tingkat": "aplikasi",
+   "soal": "Anda menyadari tidak akan mampu memenuhi tenggat laporan karena data dari lapangan terlambat masuk. Tindakan Anda ...",
+   "opsi": {
+    "A": "Menyelesaikan laporan tepat waktu dengan mengisi data yang kurang berdasarkan perkiraan.",
+    "B": "Menunggu data lengkap lalu menjelaskan alasan keterlambatan saat laporan diserahkan.",
+    "C": "Memberi tahu atasan sejak awal dan meminta perpanjangan waktu sampai data tersedia.",
+    "D": "Memberi tahu atasan, mengejar data, dan menawarkan laporan sementara berlabel jelas.",
+    "E": "Memberi tahu atasan bahwa keterlambatan berasal dari petugas lapangan yang lambat."
+   },
+   "nilai": {"A": 1, "B": 3, "C": 4, "D": 5, "E": 2},
+   "alasan": {
+    "A": "Nilai 1. Data perkiraan yang disajikan seolah nyata merusak integritas.",
+    "B": "Nilai 3. Data benar, tetapi atasan terlambat tahu.",
+    "C": "Nilai 4. Terbuka sejak awal, tetapi belum ada upaya alternatif.",
+    "D": "Nilai 5. Terbuka, berupaya, dan tetap memberi hasil yang jujur.",
+    "E": "Nilai 2. Fokus pada menyalahkan, bukan menyelesaikan."
+   },
+   "sumber": "Kisi-kisi Kepmen PANRB 674/2026 (akuntabilitas, komitmen)"},
+  {"id": "22-08", "tes": "TKP", "modul": "22", "kompetensi": "profesionalisme", "tingkat": "aplikasi",
+   "soal": "Menjelang pilkada, seorang kerabat calon meminta Anda membagikan materi kampanyenya di media sosial. Tindakan Anda ...",
+   "opsi": {
+    "A": "Membagikannya lewat akun pribadi di luar jam kerja tanpa menyebut status Anda sebagai pegawai.",
+    "B": "Menolak dengan santun, menjelaskan kewajiban netralitas, dan tidak meneruskan materi itu.",
+    "C": "Menolak dengan alasan Anda jarang memakai media sosial sehingga tidak banyak berguna.",
+    "D": "Menyukai unggahan tersebut saja agar hubungan baik tetap terjaga tanpa ikut menyebarkan.",
+    "E": "Menolak permintaan itu dengan santun tanpa menjelaskan alasannya lebih jauh kepada kerabat tersebut."
+   },
+   "nilai": {"A": 1, "B": 5, "C": 3, "D": 2, "E": 4},
+   "alasan": {
+    "A": "Nilai 1. Dukungan terbuka kepada calon melanggar netralitas.",
+    "B": "Nilai 5. Netral, jujur, dan menjelaskan dasarnya.",
+    "C": "Nilai 3. Tidak ikut, tetapi alasannya menghindar dari prinsip.",
+    "D": "Nilai 2. Masih menunjukkan keberpihakan.",
+    "E": "Nilai 4. Netral dan tegas, tetapi tidak menjelaskan kewajiban yang mendasarinya."
+   },
+   "sumber": "UU 20/2023 Pasal 24; PP 94/2021 Pasal 5"},
+  {"id": "22-09", "tes": "TKP", "modul": "22", "kompetensi": "profesionalisme", "tingkat": "aplikasi",
+   "soal": "Anda dipindahtugaskan ke unit yang jauh dari bidang pendidikan Anda. Tindakan Anda ...",
+   "opsi": {
+    "A": "Menjalankan tugas baru sambil sesekali mengajukan permohonan kembali ke bidang semula.",
+    "B": "Menjalankan tugas yang diberikan dengan mengikuti cara kerja pendahulu secara teliti.",
+    "C": "Menerima, memetakan kompetensi yang dibutuhkan, belajar terencana, dan memberi usul perbaikan.",
+    "D": "Menyampaikan keberatan dan menunda penyesuaian sampai ada kepastian tentang penempatan.",
+    "E": "Menerima penempatan itu dan mempelajari tugas baru dengan bertanya kepada rekan yang berpengalaman."
+   },
+   "nilai": {"A": 2, "B": 3, "C": 5, "D": 1, "E": 4},
+   "alasan": {
+    "A": "Nilai 2. Komitmen pada tugas baru setengah hati.",
+    "B": "Nilai 3. Tugas berjalan, tetapi tanpa pengembangan keahlian.",
+    "C": "Nilai 5. Komitmen, peningkatan keahlian, dan kontribusi.",
+    "D": "Nilai 1. Pekerjaan tertahan dan kesediaan ditempatkan diabaikan.",
+    "E": "Nilai 4. Mau belajar, tetapi belum terencana dan berkontribusi."
+   },
+   "sumber": "UU 20/2023 Pasal 24; kisi-kisi Kepmen PANRB 674/2026"},
+  {"id": "22-10", "tes": "TKP", "modul": "22", "kompetensi": "profesionalisme", "tingkat": "aplikasi",
+   "soal": "Anda diminta menandatangani daftar hadir rapat yang sebenarnya tidak Anda ikuti agar berkas pertanggungjawaban lengkap. Tindakan Anda ...",
+   "opsi": {
+    "A": "Menandatangani dengan catatan kecil di arsip pribadi bahwa Anda tidak hadir.",
+    "B": "Menolak menandatangani tanpa menjelaskan agar tidak menyinggung pembuat berkas.",
+    "C": "Menolak menandatangani dan menjelaskan bahwa daftar hadir harus sesuai kenyataan.",
+    "D": "Menandatangani karena rapat memang terlaksana dan hasilnya sudah Anda baca.",
+    "E": "Menolak dengan alasan yang jelas, membantu memperbaiki berkas apa adanya, dan melapor bila dipaksa."
+   },
+   "nilai": {"A": 2, "B": 3, "C": 4, "D": 1, "E": 5},
+   "alasan": {
+    "A": "Nilai 2. Dokumen resmi tetap tidak benar.",
+    "B": "Nilai 3. Tidak ikut memalsukan, tetapi masalah tidak diluruskan.",
+    "C": "Nilai 4. Jujur dan jelas, tetapi tidak membantu penyelesaiannya.",
+    "D": "Nilai 1. Ikut membuat bukti yang tidak benar.",
+    "E": "Nilai 5. Integritas, solusi, dan jalur akuntabel."
+   },
+   "sumber": "PP 94/2021 Pasal 3 dan 4; kisi-kisi Kepmen PANRB 674/2026"},
+  {"id": "22-11", "tes": "TKP", "modul": "22", "kompetensi": "profesionalisme", "tingkat": "aplikasi",
+   "soal": "Sebagai ketua tim kecil, Anda melihat seorang anggota belum mampu membuat analisis yang diminta. Tindakan Anda ...",
+   "opsi": {
+    "A": "Mengerjakan sendiri analisis tersebut supaya hasil tim selesai dengan mutu yang baik.",
+    "B": "Memberikan contoh, mendampingi, memberi kesempatan mencoba, dan meninjau hasilnya bersama.",
+    "C": "Memindahkan anggota itu ke pekerjaan administratif yang lebih sesuai kemampuannya.",
+    "D": "Memberikan contoh analisis yang baik dan memintanya mempelajari sendiri di luar jam sibuk.",
+    "E": "Menegurnya agar segera belajar karena analisis merupakan bagian dari tugasnya."
+   },
+   "nilai": {"A": 3, "B": 5, "C": 2, "D": 4, "E": 1},
+   "alasan": {
+    "A": "Nilai 3. Hasil aman, tetapi anggota tidak berkembang.",
+    "B": "Nilai 5. Membantu orang lain belajar sambil menjaga mutu.",
+    "C": "Nilai 2. Kesempatan mengembangkan kompetensi ditutup.",
+    "D": "Nilai 4. Ada bantuan belajar, tetapi tanpa pendampingan.",
+    "E": "Nilai 1. Menuntut tanpa memberi dukungan."
+   },
+   "sumber": "PP 94/2021 Pasal 4; SE PANRB 20/2021 (Kompeten)"},
+  {"id": "22-12", "tes": "TKP", "modul": "22", "kompetensi": "profesionalisme", "tingkat": "aplikasi",
+   "soal": "Seorang kenalan bertanya tentang rencana kebijakan internal yang belum diumumkan dan Anda terlibat menyusunnya. Tindakan Anda ...",
+   "opsi": {
+    "A": "Memberi gambaran umum saja dengan pesan agar informasi itu tidak diteruskan.",
+    "B": "Menyatakan tidak tahu apa-apa mengenai rencana kebijakan yang sedang disusun.",
+    "C": "Mengalihkan pembicaraan ke topik lain sampai ia berhenti menanyakan hal itu.",
+    "D": "Menjelaskan bahwa Anda belum boleh menyampaikannya dan mengarahkannya ke pengumuman resmi.",
+    "E": "Menyampaikan bahwa hal tersebut masih rahasia sehingga Anda tidak dapat membahasnya."
+   },
+   "nilai": {"A": 1, "B": 2, "C": 3, "D": 5, "E": 4},
+   "alasan": {
+    "A": "Nilai 1. Rahasia jabatan tetap bocor.",
+    "B": "Nilai 2. Rahasia terjaga, tetapi dengan jawaban tidak jujur.",
+    "C": "Nilai 3. Rahasia terjaga, tetapi tidak tegas.",
+    "D": "Nilai 5. Jujur, menjaga rahasia, dan memberi arah yang sah.",
+    "E": "Nilai 4. Jujur dan tegas, tetapi tanpa arahan."
+   },
+   "sumber": "PP 94/2021 Pasal 3; SE PANRB 20/2021 (Loyal)"},
+  {"id": "22-13", "tes": "TKP", "modul": "22", "kompetensi": "profesionalisme", "tingkat": "hots",
+   "soal": "Atasan langsung meminta Anda mengubah angka capaian agar target unit tampak tercapai menjelang evaluasi. Tindakan Anda ...",
+   "opsi": {
+    "A": "Menolak, menjelaskan risikonya, menyajikan data asli disertai rencana perbaikan capaian.",
+    "B": "Menolak permintaan itu dan meminta atasan menugaskan pegawai lain yang bersedia.",
+    "C": "Mengubah tampilan penyajian agar bagian yang belum tercapai tidak tampak menonjol.",
+    "D": "Menolak dengan sopan dan menyatakan bahwa angka laporan harus sesuai data yang ada.",
+    "E": "Mengikuti permintaan tersebut sambil menyimpan data asli sebagai bukti bila dipersoalkan."
+   },
+   "nilai": {"A": 5, "B": 3, "C": 2, "D": 4, "E": 1},
+   "alasan": {
+    "A": "Nilai 5. Integritas, akuntabilitas, dan membantu menyelesaikan akar masalah capaian.",
+    "B": "Nilai 3. Anda bersih, tetapi pelanggaran dibiarkan beralih.",
+    "C": "Nilai 2. Menyesatkan walau angkanya tidak diubah.",
+    "D": "Nilai 4. Tegas dan jujur, tetapi tanpa solusi.",
+    "E": "Nilai 1. Data dipalsukan."
+   },
+   "sumber": "PP 94/2021 Pasal 3 dan 5; kisi-kisi Kepmen PANRB 674/2026"},
+  {"id": "22-14", "tes": "TKP", "modul": "22", "kompetensi": "profesionalisme", "tingkat": "hots",
+   "soal": "Anda mengetahui ada indikasi penggelembungan biaya pengadaan yang melibatkan rekan dekat Anda. Tindakan Anda ...",
+   "opsi": {
+    "A": "Menasihati rekan itu dan memberinya kesempatan memperbaiki sebelum Anda melapor.",
+    "B": "Menjauhkan diri dari kegiatan pengadaan tersebut agar tidak ikut terseret masalah.",
+    "C": "Mengumpulkan fakta secukupnya lalu segera melaporkannya kepada atasan atau jalur resmi.",
+    "D": "Menyampaikan kecurigaan itu secara lisan kepada pengawas internal tanpa menunjukkan fakta.",
+    "E": "Menunggu pemeriksaan rutin karena pengawas internal yang berwenang menemukannya."
+   },
+   "nilai": {"A": 3, "B": 2, "C": 5, "D": 4, "E": 1},
+   "alasan": {
+    "A": "Nilai 3. Berniat memperbaiki, tetapi kewajiban segera melapor tertunda.",
+    "B": "Nilai 2. Melindungi diri tanpa melindungi keuangan negara.",
+    "C": "Nilai 5. Sesuai kewajiban segera melapor, berbasis fakta.",
+    "D": "Nilai 4. Segera disuarakan lewat jalur internal, tetapi tanpa dasar fakta yang rapi.",
+    "E": "Nilai 1. Membiarkan kerugian berjalan."
+   },
+   "sumber": "PP 94/2021 Pasal 4"},
+  {"id": "22-15", "tes": "TKP", "modul": "22", "kompetensi": "profesionalisme", "tingkat": "hots",
+   "soal": "Anda ditunjuk menilai proposal kegiatan, dan salah satu pengusulnya adalah saudara Anda. Tindakan Anda ...",
+   "opsi": {
+    "A": "Menilai semua proposal dengan kriteria yang sama secara ketat termasuk milik saudara.",
+    "B": "Memberi nilai agak rendah kepada saudara supaya tidak dianggap berpihak kepadanya.",
+    "C": "Meminta saudara Anda menarik proposalnya agar penilaian dapat berjalan lancar.",
+    "D": "Menyatakan hubungan itu kepada atasan, lalu tetap menilai dengan kriteria tertulis.",
+    "E": "Menyatakan hubungan itu kepada atasan dan mengundurkan diri dari penilaian proposalnya."
+   },
+   "nilai": {"A": 3, "B": 1, "C": 2, "D": 4, "E": 5},
+   "alasan": {
+    "A": "Nilai 3. Berniat adil, tetapi konflik kepentingan tidak dibuka.",
+    "B": "Nilai 1. Penilaian sengaja dibuat tidak objektif dan merugikan.",
+    "C": "Nilai 2. Hak pihak lain dikorbankan demi kenyamanan penilai.",
+    "D": "Nilai 4. Terbuka, tetapi konflik masih melekat pada penilaian.",
+    "E": "Nilai 5. Terbuka dan memisahkan diri dari keputusan yang berkonflik."
+   },
+   "sumber": "PermenPANRB 17/2024 (benturan kepentingan); kisi-kisi Kepmen PANRB 674/2026 (integritas)"},
+  {"id": "22-16", "tes": "TKP", "modul": "22", "kompetensi": "profesionalisme", "tingkat": "hots",
+   "soal": "Hasil analisis Anda menunjukkan program unggulan pimpinan kurang efektif, padahal pimpinan sangat mendukungnya. Tindakan Anda ...",
+   "opsi": {
+    "A": "Menyajikan temuan dengan bahasa lunak sehingga kesimpulan lemahnya tidak terlalu terlihat.",
+    "B": "Menyajikan temuan apa adanya dalam laporan tertulis dan menyerahkannya sesuai tugas.",
+    "C": "Meminta rekan senior yang menyampaikan temuan agar Anda tidak dinilai menentang.",
+    "D": "Menunda laporan sambil mencari data tambahan yang mungkin mendukung program tersebut.",
+    "E": "Memaparkan temuan beserta bukti, batasan analisis, dan usulan perbaikan program."
+   },
+   "nilai": {"A": 2, "B": 4, "C": 3, "D": 1, "E": 5},
+   "alasan": {
+    "A": "Nilai 2. Kesimpulan dikaburkan.",
+    "B": "Nilai 4. Jujur dan akuntabel, tetapi tanpa usulan perbaikan.",
+    "C": "Nilai 3. Temuan tersampaikan, tetapi tanggung jawab dialihkan.",
+    "D": "Nilai 1. Mencari pembenaran dan menunda informasi penting.",
+    "E": "Nilai 5. Keahlian, kejujuran, dan kontribusi."
+   },
+   "sumber": "Kisi-kisi Kepmen PANRB 674/2026"},
+  {"id": "22-17", "tes": "TKP", "modul": "22", "kompetensi": "profesionalisme", "tingkat": "hots",
+   "soal": "Hanya Anda yang memahami pengelolaan suatu sistem di unit, dan Anda akan cuti panjang. Tindakan Anda ...",
+   "opsi": {
+    "A": "Menyatakan siap dihubungi kapan saja selama cuti bila ada masalah pada sistem.",
+    "B": "Menyelesaikan seluruh pekerjaan sistem sebelum cuti sehingga tidak ada yang tertunda.",
+    "C": "Menyusun panduan, melatih pengganti, menguji serah terima, dan melaporkannya ke atasan.",
+    "D": "Menyusun panduan singkat lalu menyerahkannya kepada rekan yang ditunjuk sebelum berangkat.",
+    "E": "Menitipkan kata sandi akun Anda kepada rekan tepercaya untuk berjaga-jaga."
+   },
+   "nilai": {"A": 3, "B": 2, "C": 5, "D": 4, "E": 1},
+   "alasan": {
+    "A": "Nilai 3. Berkomitmen, tetapi unit tetap bergantung pada Anda.",
+    "B": "Nilai 2. Tunggakan beres, tetapi gangguan selama cuti tidak tertangani.",
+    "C": "Nilai 5. Tuntas, menularkan keahlian, dan akuntabel.",
+    "D": "Nilai 4. Ada serah terima, tetapi belum diuji.",
+    "E": "Nilai 1. Akun pribadi dibagikan sehingga akuntabilitas hilang."
+   },
+   "sumber": "Kisi-kisi Kepmen PANRB 674/2026; SE PANRB 20/2021 (Akuntabel, Kompeten)"},
+  {"id": "22-18", "tes": "TKP", "modul": "22", "kompetensi": "profesionalisme", "tingkat": "hots",
+   "soal": "Sebuah perusahaan asing menawari Anda menjadi konsultan paruh waktu di bidang yang berkaitan dengan tugas Anda. Tindakan Anda ...",
+   "opsi": {
+    "A": "Menerima pekerjaan itu di luar jam kerja selama tidak memakai data dan fasilitas kantor.",
+    "B": "Menunda jawaban dan menanyakan kepada rekan yang pernah menerima tawaran serupa.",
+    "C": "Menolak tawaran itu karena khawatir menimbulkan pembicaraan di lingkungan kantor.",
+    "D": "Menolak karena dilarang tanpa penugasan resmi, memberi tahu atasan, dan menilai konflik kepentingan.",
+    "E": "Menolak tawaran tersebut karena berkaitan dengan tugas dan menjelaskan alasannya kepada perusahaan."
+   },
+   "nilai": {"A": 1, "B": 2, "C": 3, "D": 5, "E": 4},
+   "alasan": {
+    "A": "Nilai 1. Bekerja pada perusahaan asing tanpa penugasan PPK dilarang.",
+    "B": "Nilai 2. Bergantung pada kebiasaan rekan, bukan aturan.",
+    "C": "Nilai 3. Aman, tetapi alasannya reputasi, bukan kewajiban.",
+    "D": "Nilai 5. Patuh pada larangan, terbuka, dan cermat soal konflik.",
+    "E": "Nilai 4. Berintegritas, tetapi atasan tidak diberi tahu."
+   },
+   "sumber": "PP 94/2021 Pasal 5"},
+  {"id": "22-19", "tes": "TKP", "modul": "22", "kompetensi": "profesionalisme", "tingkat": "hots",
+   "soal": "Unit Anda berulang kali terlambat menyetor dokumen pertanggungjawaban meskipun setiap pegawai merasa sudah bekerja. Tindakan Anda ...",
+   "opsi": {
+    "A": "Lembur menyusun dokumen yang tertinggal agar unit tidak terlambat pada periode ini.",
+    "B": "Memetakan sebab keterlambatan, mengusulkan pembagian peran dan jadwal, lalu memantaunya.",
+    "C": "Menyelesaikan bagian dokumen Anda lebih awal sehingga tanggung jawab Anda aman.",
+    "D": "Mengingatkan setiap rekan beberapa hari sebelum tenggat melalui pesan di grup kerja.",
+    "E": "Menyampaikan masalah itu dalam rapat dan meminta pimpinan menegur pegawai yang terlambat."
+   },
+   "nilai": {"A": 3, "B": 5, "C": 2, "D": 4, "E": 1},
+   "alasan": {
+    "A": "Nilai 3. Menyelamatkan periode ini tanpa memperbaiki sebab.",
+    "B": "Nilai 5. Kontribusi pada akar masalah dengan tindak lanjut.",
+    "C": "Nilai 2. Hanya mengamankan diri.",
+    "D": "Nilai 4. Kolaboratif dan preventif, tetapi sebab belum dianalisis.",
+    "E": "Nilai 1. Mencari yang disalahkan tanpa data dan perbaikan."
+   },
+   "sumber": "Kisi-kisi Kepmen PANRB 674/2026 (komitmen dan kontribusi)"},
+  {"id": "22-20", "tes": "TKP", "modul": "22", "kompetensi": "profesionalisme", "tingkat": "hots",
+   "soal": "Anda memberi saran teknis dalam rapat, lalu menyadari saran itu sudah dipakai sebagai dasar keputusan padahal datanya usang. Tindakan Anda ...",
+   "opsi": {
+    "A": "Segera mengoreksi secara tertulis dengan data terbaru dan menjelaskan dampaknya pada keputusan.",
+    "B": "Memberi tahu pimpinan rapat secara lisan bahwa sebagian data Anda perlu dicek ulang.",
+    "C": "Menunggu keputusan dievaluasi, lalu menyampaikan data terbaru sebagai bahan tambahan.",
+    "D": "Segera memberi tahu pimpinan rapat bahwa data usang dan berjanji mengirimkan data terbaru.",
+    "E": "Memperbarui data di berkas Anda agar saran berikutnya memakai angka yang benar."
+   },
+   "nilai": {"A": 5, "B": 3, "C": 2, "D": 4, "E": 1},
+   "alasan": {
+    "A": "Nilai 5. Akuntabel, cepat, dan lengkap sehingga keputusan bisa diperbaiki.",
+    "B": "Nilai 3. Ada peringatan, tetapi samar.",
+    "C": "Nilai 2. Terlambat dan menyamarkan kesalahan.",
+    "D": "Nilai 4. Jujur dan cepat, tetapi koreksinya belum tersedia.",
+    "E": "Nilai 1. Keputusan yang keliru dibiarkan."
+   },
+   "sumber": "Kisi-kisi Kepmen PANRB 674/2026 (akuntabilitas, integritas)"}
+ ]
+}

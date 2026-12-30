@@ -161,6 +161,70 @@
       "kunci": "D",
       "alasan": { "A": "Bertentangan dengan usul atas nama bangsa.", "B": "Usulnya atas nama bangsa Indonesia, bukan satu golongan.", "C": "Proklamasi tidak ditandatangani atas nama Jepang.", "D": "Benar. Sukarni mengusulkan Soekarno-Hatta menandatangani atas nama bangsa Indonesia.", "E": "Perwakilan tidak menjadikan hasil milik penanda tangan." },
       "sumber": "Modul Sejarah Indonesia XI KD 3.7 (Proklamasi), Direktorat SMA 2020; penerapan contoh untuk latihan"
+    },
+    {
+      "id": "07-21", "tes": "TWK", "modul": "07", "kompetensi": "nasionalisme", "tingkat": "dasar",
+      "soal": "Dekrit Presiden 5 Juli 1959 antara lain berisi pembubaran lembaga yang gagal menyusun UUD pengganti UUDS 1950, yaitu ...",
+      "opsi": { "A": "Konstituante", "B": "DPAS", "C": "MPRS", "D": "KNIP", "E": "Kabinet Djuanda" },
+      "kunci": "A",
+      "alasan": { "A": "Benar. Konstituante dibubarkan karena pemungutan suara soal kembali ke UUD 1945 tidak mencapai dua pertiga suara.", "B": "DPAS justru dibentuk oleh dekrit ini.", "C": "MPRS juga dibentuk oleh dekrit ini, bukan dibubarkan.", "D": "KNIP sudah dibubarkan jauh sebelumnya pada masa awal kemerdekaan.", "E": "Kabinet Djuanda adalah kabinet terakhir sebelum dekrit, bukan lembaga yang dibubarkan dekrit." },
+      "sumber": "Sejarah Nasional Indonesia, CV Gita Lentera 2024, hlm. 156"
+    },
+    {
+      "id": "07-22", "tes": "TWK", "modul": "07", "kompetensi": "nasionalisme", "tingkat": "dasar",
+      "soal": "Soeharto diangkat menjadi pejabat presiden menggantikan Soekarno melalui ...",
+      "opsi": { "A": "Supersemar 11 Maret 1966", "B": "Sidang Istimewa MPRS 1967", "C": "Dekrit Presiden 5 Juli 1959", "D": "Sidang Umum MPR 1973", "E": "Maklumat Wakil Presiden No. X" },
+      "kunci": "B",
+      "alasan": { "A": "Supersemar adalah surat perintah mengamankan situasi, bukan pengangkatan presiden.", "B": "Benar. Ketetapan MPRS No. XXXIII/MPRS/1967 mengangkat Soeharto sebagai pejabat presiden.", "C": "Dekrit 1959 adalah peristiwa pada masa Soekarno, bukan pengangkatan Soeharto.", "D": "Sidang 1973 adalah saat Soeharto dikukuhkan untuk periode berikutnya, bukan pengangkatan pertamanya.", "E": "Maklumat itu soal KNIP tahun 1945, tidak terkait Soeharto." },
+      "sumber": "Sejarah Nasional Indonesia, CV Gita Lentera 2024, hlm. 160"
+    },
+    {
+      "id": "07-23", "tes": "TWK", "modul": "07", "kompetensi": "nasionalisme", "tingkat": "aplikasi",
+      "soal": "Sebuah infografis menyebut sembilan tahun masa Demokrasi Liberal diwarnai pergantian kabinet yang sangat sering. Jumlah pergantian kabinet yang tepat untuk dicantumkan adalah ...",
+      "opsi": { "A": "3 kali", "B": "5 kali", "C": "7 kali", "D": "9 kali", "E": "11 kali" },
+      "kunci": "C",
+      "alasan": { "A": "Kurang dari jumlah sebenarnya.", "B": "Kurang dari jumlah sebenarnya.", "C": "Benar. Tujuh kabinet memerintah dari Natsir sampai Djuanda (1950-1959).", "D": "Melebihi jumlah kabinet yang tercatat.", "E": "Melebihi jumlah kabinet yang tercatat." },
+      "sumber": "Sejarah Nasional Indonesia, CV Gita Lentera 2024, hlm. 153-154"
+    },
+    {
+      "id": "07-24", "tes": "TWK", "modul": "07", "kompetensi": "nasionalisme", "tingkat": "aplikasi",
+      "soal": "TRITURA yang disuarakan KAMI pada 1966 menuntut tiga hal, yaitu pembubaran PKI, penurunan harga, dan ...",
+      "opsi": { "A": "pembentukan Konstituante baru", "B": "pengangkatan Soeharto jadi presiden", "C": "perombakan Kabinet Dwikora", "D": "pembubaran MPRS", "E": "pencabutan dwifungsi ABRI" },
+      "kunci": "C",
+      "alasan": { "A": "Konstituante sudah dibubarkan sejak 1959, bukan isu TRITURA.", "B": "TRITURA tidak secara eksplisit menuntut jabatan presiden untuk Soeharto.", "C": "Benar. Tiga tuntutan TRITURA: pembubaran PKI, perombakan Kabinet Dwikora, dan penurunan harga.", "D": "MPRS justru dibentuk, bukan dituntut bubar, pada periode ini.", "E": "Tuntutan pencabutan dwifungsi ABRI muncul pada reformasi 1998, bukan TRITURA 1966." },
+      "sumber": "Sejarah Nasional Indonesia, CV Gita Lentera 2024, hlm. 162"
+    },
+    {
+      "id": "07-25", "tes": "TWK", "modul": "07", "kompetensi": "nasionalisme", "tingkat": "aplikasi",
+      "soal": "Pengunduran diri Presiden Soeharto pada 21 Mei 1998 didahului oleh peristiwa yang memicu gelombang demonstrasi besar, yaitu ...",
+      "opsi": { "A": "Serangan Umum 1 Maret", "B": "Tragedi Trisakti 12 Mei 1998", "C": "Agresi Militer Belanda II", "D": "Peristiwa Malari 1974", "E": "Dekrit Presiden 1959" },
+      "kunci": "B",
+      "alasan": { "A": "Peristiwa 1949, tidak terkait 1998.", "B": "Benar. Empat mahasiswa Trisakti tewas 12 Mei 1998, memicu kerusuhan dan desakan mundur.", "C": "Peristiwa 1948-1949, bukan 1998.", "D": "Peristiwa 1974 pada awal Orde Baru, bukan pemicu langsung 1998.", "E": "Peristiwa 1959, jauh sebelum Orde Baru berakhir." },
+      "sumber": "Sejarah Nasional Indonesia, CV Gita Lentera 2024, hlm. 166-168"
+    },
+    {
+      "id": "07-26", "tes": "TWK", "modul": "07", "kompetensi": "nasionalisme", "tingkat": "hots",
+      "soal": "Seorang teman berkata, \"Tahun 1998 ekonomi Indonesia justru tumbuh 13 persen, jadi krisis moneter tidak terlalu parah.\" Koreksi yang paling tepat berdasarkan data resmi adalah ...",
+      "opsi": { "A": "Benar, sebab tahun 1998 adalah puncak pemulihan ekonomi", "B": "Keliru, sebab ekonomi Indonesia justru terkontraksi sekitar -13% pada 1998", "C": "Benar, sebab krisis moneter baru dimulai tahun 1999", "D": "Keliru, sebab pertumbuhan yang benar adalah 7% pada 1998", "E": "Benar, sebab angka itu merujuk pada pertumbuhan ekspor, bukan PDB" },
+      "kunci": "B",
+      "alasan": { "A": "Bertentangan dengan data BPS.", "B": "Benar. Data BPS mencatat kontraksi sekitar -13,13% pada 1998, kontraksi terdalam dalam sejarah ekonomi modern Indonesia.", "C": "Krisis moneter dimulai pertengahan 1997.", "D": "Angka 7% tidak sesuai data BPS untuk 1998.", "E": "Angka itu bukan tentang ekspor, melainkan sering dikutip keliru sebagai pertumbuhan PDB." },
+      "sumber": "Data BPS via detikFinance, pertumbuhan ekonomi Indonesia 1998 minus 13,13%"
+    },
+    {
+      "id": "07-27", "tes": "TWK", "modul": "07", "kompetensi": "nasionalisme", "tingkat": "hots",
+      "soal": "Sebuah lini masa menuliskan: \"12 Mei 1998 Soeharto mengundurkan diri, lalu 21 Mei 1998 terjadi Tragedi Trisakti.\" Koreksi urutan yang tepat adalah ...",
+      "opsi": { "A": "Urutan sudah benar, tidak perlu koreksi", "B": "Tragedi Trisakti 12 Mei, Soeharto mundur 21 Mei 1998", "C": "Soeharto mundur 12 Mei, Trisakti terjadi 21 Mei 1998", "D": "Kedua peristiwa terjadi pada tanggal yang sama", "E": "Tragedi Trisakti terjadi setelah Soeharto mundur" },
+      "kunci": "B",
+      "alasan": { "A": "Urutan pada lini masa terbalik.", "B": "Benar. Tragedi Trisakti terjadi 12 Mei 1998, dan Soeharto mengundurkan diri 21 Mei 1998.", "C": "Membalik tanggal yang justru benar.", "D": "Kedua peristiwa berjarak sembilan hari.", "E": "Trisakti mendahului, bukan mengikuti, pengunduran diri Soeharto." },
+      "sumber": "Sejarah Nasional Indonesia, CV Gita Lentera 2024, hlm. 166-168"
+    },
+    {
+      "id": "07-28", "tes": "TWK", "modul": "07", "kompetensi": "nasionalisme", "tingkat": "hots",
+      "soal": "Sebuah rangkuman populer menyebut Amien Rais terpilih menjadi Ketua MPR sehari setelah Megawati terpilih wakil presiden pada Sidang Umum MPR 1999. Koreksi yang paling tepat adalah ...",
+      "opsi": { "A": "Rangkuman itu benar dan tidak perlu dikoreksi", "B": "Amien Rais terpilih 3 Oktober 1999, sebelum pemilihan presiden dan wakil presiden", "C": "Amien Rais terpilih pada hari yang sama dengan pemilihan presiden", "D": "Yang terpilih lebih dulu adalah presiden, baru kemudian Ketua MPR", "E": "Ketua MPR saat itu dipilih oleh presiden, bukan oleh anggota MPR" },
+      "kunci": "B",
+      "alasan": { "A": "Urutan dalam rangkuman itu terbalik.", "B": "Benar. Amien Rais terpilih lewat voting pada 3 Oktober 1999, sebelum presiden (20 Oktober) dan wakil presiden (21 Oktober) terpilih.", "C": "Tanggalnya berbeda, bukan hari yang sama.", "D": "Pemilihan Ketua MPR mendahului pemilihan presiden dalam Sidang Umum 1999.", "E": "Ketua MPR dipilih lewat voting anggota MPR, bukan ditunjuk presiden." },
+      "sumber": "Liputan6, Amien Rais terpilih Ketua MPR lewat voting 3 Oktober 1999"
     }
   ]
 }

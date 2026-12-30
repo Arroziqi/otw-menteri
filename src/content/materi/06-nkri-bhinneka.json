@@ -117,9 +117,10 @@
    "label": "Pendalaman",
    "paragraf": [
     "Menurut UU 17/1985, hukum negara kepulauan penting untuk implementasi Wawasan Nusantara sesuai amanat MPR. Wawasan Nusantara dalam GBHN menjadi dasar perwujudan kepulauan Indonesia sebagai satu kesatuan politik, ekonomi, sosial budaya, dan pertahanan keamanan.",
-    "TAP MPR II/MPR/1983 menetapkannya sebagai wawasan dalam mencapai pembangunan nasional."
+    "TAP MPR II/MPR/1983 menetapkannya sebagai wawasan dalam mencapai pembangunan nasional.",
+    "Konteks historis: gagasan satu kesatuan wilayah kepulauan bukan hal baru. Kondisi geografis Nusantara yang dikelilingi laut sejak masa pra-Deklarasi Djuanda sudah mendorong peradaban maritim antarpulau, seperti Sriwijaya dan Majapahit, yang mengandalkan pelayaran dan perdagangan lintas pulau."
    ],
-   "rujukan": [3, 4]
+   "rujukan": [3, 4, 9]
   },
   {
    "judul": "Bhinneka Tunggal Ika dalam UUD 1945",
@@ -213,6 +214,7 @@
   { "id": 5, "judul": "Keputusan Presiden Nomor 126 Tahun 2001", "url": "https://peraturan.go.id/files/kp126-2001.pdf", "diakses": "2026-12-29" },
   { "id": 6, "judul": "PP 66/1951", "url": "https://peraturan.bpk.go.id/Download/69076/PP%20No.%2066%20Tahun%201951.pdf", "diakses": "2026-12-29" },
   { "id": 7, "judul": "UU 24/2009", "url": "https://peraturan.go.id/files/UU%2024%20Tahun%202009.pdf", "diakses": "2026-12-29" },
-  { "id": 8, "judul": "UU 7/2012 tentang Penanganan Konflik Sosial", "url": "https://peraturan.bpk.go.id/Download/28428/UU%20Nomor%207%20Tahun%202012.pdf", "diakses": "2026-12-29" }
+  { "id": 8, "judul": "UU 7/2012 tentang Penanganan Konflik Sosial", "url": "https://peraturan.bpk.go.id/Download/28428/UU%20Nomor%207%20Tahun%202012.pdf", "diakses": "2026-12-29" },
+  { "id": 9, "judul": "La Ode M.R.A.U. Manarfa dkk., Sejarah Nasional Indonesia, CV Gita Lentera, 2024, ISBN 978-623-8708-80-2, hlm. 2-3; salinan di docs/sumber/", "url": "https://gitalentera.com", "diakses": "2026-12-30" }
  ]
 }

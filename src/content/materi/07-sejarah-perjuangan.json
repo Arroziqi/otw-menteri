@@ -7,6 +7,7 @@
   "Menghubungkan cita-cita, tujuan, dan identitas nasional dengan rumusan UUD 1945 dan UU 24/2009.",
   "Menjelaskan peran organisasi pergerakan nasional dan Sumpah Pemuda.",
   "Mengurutkan peristiwa perlawanan, pendudukan Jepang, Proklamasi, dan mempertahankan kemerdekaan.",
+  "Mengurutkan pergantian sistem pemerintahan: Demokrasi Liberal, Demokrasi Terpimpin, Orde Baru, dan Reformasi.",
   "Menerapkan nilai nasionalisme dalam studi kasus."
  ],
  "peta": [
@@ -18,7 +19,11 @@
   "Sumpah Pemuda",
   "Pendudukan Jepang dan Proklamasi",
   "Mempertahankan kemerdekaan",
-  "Kembali ke negara kesatuan"
+  "Kembali ke negara kesatuan",
+  "Demokrasi Liberal (1950-1959)",
+  "Demokrasi Terpimpin (1959-1966)",
+  "Orde Baru (1966-1998)",
+  "Reformasi dan masa transisi (1998-1999)"
  ],
  "bagian": [
   {
@@ -164,6 +169,76 @@
     "Konferensi RIS, RI, dan NIT pada Mei 1950 menyetujui pembubaran RIS dan pembentukan NKRI. UU RIS 7/1950 tanggal 15 Agustus 1950 mengubah Konstitusi RIS menjadi UUDS 1950, yang berlaku 17 Agustus 1950. Sejak itu negara kembali berbentuk kesatuan."
    ],
    "rujukan": [3, 13]
+  },
+  {
+   "judul": "Demokrasi Liberal (1950-1959)",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Sejak UUDS 1950 berlaku, Indonesia memakai sistem parlementer: presiden sebagai kepala negara, sedangkan pemerintahan dijalankan perdana menteri yang bertanggung jawab kepada DPR. Akarnya sudah ada sejak Maklumat Pemerintah 14 November 1945 yang mengalihkan Indonesia ke kabinet parlementer, dengan Sutan Sjahrir sebagai perdana menteri pertama.",
+    "Periode ini ditandai sistem multipartai (antara lain PNI, Masyumi, NU, PKI, PSI, PSII) dan pergantian kabinet yang sangat sering: tujuh kali dalam sekitar sembilan tahun. Pemilu pertama diadakan tahun 1955."
+   ],
+   "tabel": {
+    "kolom": ["Kabinet", "Masa jabatan"],
+    "baris": [
+     ["Natsir", "6 September 1950 - 21 Maret 1951"],
+     ["Sukiman", "27 April 1951 - 3 April 1952"],
+     ["Wilopo", "3 April 1952 - 3 Juni 1953"],
+     ["Ali Sastroamidjojo I", "31 Juli 1953 - 12 Agustus 1955"],
+     ["Burhanuddin Harahap", "12 Agustus 1955 - 3 Maret 1956"],
+     ["Ali Sastroamidjojo II", "20 Maret 1956 - 4 Maret 1957"],
+     ["Djuanda", "9 April 1957 - 5 Juli 1959"]
+    ]
+   },
+   "butir": [
+    "UUDS 1950 mengatur Dewan Konstituante untuk menyusun UUD tetap, tetapi sidang Konstituante gagal mencapai kesepakatan.",
+    "Pada 5 Juli 1959 Presiden Soekarno membubarkan Dewan Konstituante dan mengumumkan kembalinya UUD 1945, mengakhiri periode Demokrasi Liberal."
+   ],
+   "rujukan": [16]
+  },
+  {
+   "judul": "Demokrasi Terpimpin (1959-1966)",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Sebelum dekrit, Konstituante memungut suara tiga kali (30 Mei, 1 Juni, 2 Juni 1959) soal kembali ke UUD 1945. Hari pertama 269 setuju berbanding 199 menolak, tidak mencapai syarat dua pertiga (312 suara) menurut Pasal 137 UUDS 1950, sehingga diulang; hari kedua 264 setuju - 204 menolak, hari ketiga 263 setuju - 203 menolak, tetap tidak memenuhi syarat.",
+    "Karena kebuntuan itu, Presiden Soekarno mengeluarkan Dekrit Presiden 5 Juli 1959. Isinya tiga hal: membubarkan Konstituante; menyatakan UUD 1945 berlaku kembali bagi bangsa Indonesia sejak dekrit ditetapkan, sehingga UUDS 1950 tidak berlaku lagi; serta membentuk MPRS dan DPAS secepatnya."
+   ],
+   "butir": [
+    "Kekuasaan terpusat pada Presiden Soekarno tanpa pendamping setingkat wakil presiden: Mohammad Hatta telah mengundurkan diri dari jabatan Wakil Presiden pada Desember 1956, dan jabatan itu kosong sampai 1973 — sehingga Demokrasi Terpimpin tidak memakai pola kepemimpinan \"Dwi Tunggal\" Soekarno-Hatta seperti pada masa revolusi.",
+    "Soekarno memakai konsep Nasakom (Nasionalisme, Agama, Komunisme) untuk merangkul kekuatan politik utama, termasuk PKI, meski partai-partai itu tidak pernah benar-benar diberi kursi kabinet fungsional.",
+    "10 Juli 1959: Kabinet Kerja diumumkan, sepertiga menterinya berasal dari militer.",
+    "Demokrasi Terpimpin berakhir setelah peristiwa Gerakan 30 September 1965 (G30S) menurunkan kepercayaan publik pada Soekarno, hingga kekuasaan berpindah ke Soeharto pada 1966."
+   ],
+   "rujukan": [16, 19]
+  },
+  {
+   "judul": "Orde Baru (1966-1998)",
+   "label": "Pendalaman",
+   "paragraf": [
+    "Setelah G30S, Soekarno menerbitkan Surat Perintah Sebelas Maret (Supersemar) tanggal 11 Maret 1966 kepada Letjen Soeharto untuk memulihkan keamanan dan ketertiban; surat ini menjadi titik awal kekuasaan Orde Baru. Tuntutan mahasiswa yang dikenal TRITURA (Tri Tuntutan Rakyat) berisi tiga poin: pembubaran PKI, perombakan Kabinet Dwikora, dan penurunan harga.",
+    "Lewat Sidang Istimewa MPRS 1967 (Ketetapan MPRS No. XXXIII/MPRS/1967), Soeharto diangkat menjadi pejabat presiden menggantikan Soekarno; ia kemudian dikukuhkan sebagai presiden lewat Sidang Umum MPR berikutnya. Orde Baru memakai sistem presidensial berdasar UUD 1945 dengan doktrin Demokrasi Pancasila, ditanamkan antara lain lewat penataran P4 di sekolah dan dwifungsi ABRI (peran sosial-politik sekaligus pertahanan)."
+   ],
+   "butir": [
+    "Pemerintahan Orde Baru mencatat pertumbuhan ekonomi dan pembangunan infrastruktur yang pesat pada dekade 1970-1980an, tetapi juga represi terhadap pers dan oposisi serta praktik korupsi, kolusi, dan nepotisme (KKN) yang meluas.",
+    "Krisis moneter Asia 1997 menjatuhkan nilai rupiah dan memicu inflasi tinggi; ekonomi Indonesia terkontraksi sekitar -13,1% pada 1998 menurut data BPS — kontraksi terdalam dalam sejarah ekonomi modern Indonesia (bukan pertumbuhan positif seperti tertulis di sejumlah ringkasan populer).",
+    "Tragedi Trisakti (12 Mei 1998): empat mahasiswa tewas tertembak dalam demonstrasi di Universitas Trisakti, Jakarta (Elang Mulia Lesmana, Hafidin Royan, Hery Hartanto, Hendriawan Sie), memicu kerusuhan besar di Jakarta (13-14 Mei) dan Solo (14-15 Mei).",
+    "Enam tuntutan reformasi mahasiswa 1998: penegakan supremasi hukum; pemberantasan KKN; pengadilan terhadap Soeharto dan kroninya; amendemen UUD 1945; pencabutan dwifungsi ABRI; dan pemberian otonomi daerah.",
+    "Presiden Soeharto mengumumkan pengunduran diri pada 21 Mei 1998, digantikan Wakil Presiden B.J. Habibie, mengakhiri 32 tahun pemerintahan Orde Baru."
+   ],
+   "rujukan": [16, 17]
+  },
+  {
+   "judul": "Reformasi dan masa transisi (1998-1999)",
+   "label": "Pendalaman",
+   "paragraf": [
+    "B.J. Habibie memimpin masa transisi dengan agenda mempercepat reformasi: membebaskan sejumlah tahanan politik, melonggarkan kebebasan pers, serta menyiapkan pemilu demokratis. Tiga undang-undang politik baru disusun: UU 2/1999 (partai politik), UU 3/1999 (pemilu), dan UU 4/1999 (susunan dan kedudukan MPR/DPR/DPRD).",
+    "Pemilu 7 Juni 1999 diikuti 48 partai dan berjalan relatif damai; lima perolehan suara teratas adalah PDI-P, Golkar, PKB, PPP, dan PAN."
+   ],
+   "butir": [
+    "Sidang Umum MPR 1999 berlangsung 1-21 Oktober 1999. Amien Rais terpilih sebagai Ketua MPR pada 3 Oktober 1999 — sebelum, bukan sesudah, pemilihan presiden.",
+    "Abdurrahman Wahid (PKB) terpilih presiden pada 20 Oktober 1999, dan Megawati Soekarnoputri (PDI-P) terpilih wakil presiden sehari setelahnya, 21 Oktober 1999, mengakhiri masa transisi Habibie.",
+    "Pemerintahan transisi Habibie juga memberi opsi referendum kepada Timor Timur untuk menentukan status wilayahnya."
+   ],
+   "rujukan": [16, 18]
   }
  ],
  "jebakan": [
@@ -171,14 +246,22 @@
   "Ikrar ketiga Sumpah Pemuda berbunyi menjunjung bahasa persatuan, bukan mengaku berbahasa satu.",
   "Pengakuan kedaulatan 27 Desember 1949 menghasilkan RIS; negara kesatuan baru kembali pada 17 Agustus 1950.",
   "Linggarjati mengakui de facto Jawa, Sumatera, dan Madura; dalam Renville wilayah RI yang diakui lebih sempit.",
-  "Hari Bela Negara merujuk pada PDRI (19 Desember), sedangkan Hari Penegakan Kedaulatan Negara merujuk pada Serangan Umum 1 Maret."
+  "Hari Bela Negara merujuk pada PDRI (19 Desember), sedangkan Hari Penegakan Kedaulatan Negara merujuk pada Serangan Umum 1 Maret.",
+  "Demokrasi Liberal (1950-1959) memakai UUDS 1950 dan sistem parlementer; Demokrasi Terpimpin (1959-1966) dimulai Dekrit Presiden 5 Juli 1959 yang mengembalikan UUD 1945.",
+  "Pada masa Demokrasi Terpimpin tidak ada Wakil Presiden: Hatta mundur Desember 1956 dan kursi itu kosong sampai 1973, sehingga istilah \"Dwi Tunggal\" hanya tepat untuk periode revolusi, bukan Demokrasi Terpimpin.",
+  "Supersemar (11 Maret 1966) adalah surat perintah dari Soekarno kepada Soeharto, bukan dekrit presiden; pengangkatan Soeharto sebagai pejabat presiden baru terjadi lewat Sidang Istimewa MPRS 1967.",
+  "Ekonomi Indonesia terkontraksi sekitar -13,1% pada 1998 (bukan tumbuh positif); Soeharto mundur 21 Mei 1998, bukan saat Tragedi Trisakti 12 Mei 1998.",
+  "Amien Rais terpilih Ketua MPR 3 Oktober 1999, sebelum pemilihan presiden (20 Oktober) dan wakil presiden (21 Oktober) 1999, bukan sesudahnya."
  ],
  "ringkasan": [
   "Cita-cita: merdeka, bersatu, berdaulat, adil dan makmur.",
   "Identitas nasional: Merah Putih, bahasa Indonesia, Garuda Pancasila, Bhinneka Tunggal Ika, dan Indonesia Raya.",
   "Budi Utomo berdiri 20 Mei 1908; Sumpah Pemuda lahir dari Kongres Pemuda II, 27-28 Oktober 1928.",
   "Proklamasi dibacakan 17 Agustus 1945 di Jalan Pegangsaan Timur 56.",
-  "Kemerdekaan dipertahankan lewat pertempuran dan perundingan; negara kesatuan kembali pada 17 Agustus 1950."
+  "Kemerdekaan dipertahankan lewat pertempuran dan perundingan; negara kesatuan kembali pada 17 Agustus 1950.",
+  "Demokrasi Liberal (UUDS 1950, 7 kabinet) digantikan Demokrasi Terpimpin lewat Dekrit Presiden 5 Juli 1959.",
+  "Orde Baru (1966-1998) dimulai Supersemar dan berakhir dengan mundurnya Soeharto 21 Mei 1998 setelah krisis moneter dan demonstrasi besar.",
+  "Masa transisi Habibie menghasilkan pemilu demokratis 7 Juni 1999 dan terpilihnya Abdurrahman Wahid sebagai presiden pada 20 Oktober 1999."
  ],
  "sumber": [
   { "id": 1, "judul": "UUD 1945 (Satu Naskah)", "url": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf", "diakses": "2026-12-29" },
@@ -195,6 +278,10 @@
   { "id": 12, "judul": "Modul Sejarah Indonesia XI KD 3.10: mempertahankan kemerdekaan (Direktorat SMA, 2020)", "url": "https://repositori.kemendikdasmen.go.id/21976/1/XI_Sejarah-Indonesia_KD-3.10_Final.pdf", "diakses": "2026-12-29" },
   { "id": 13, "judul": "Modul Sejarah Indonesia XII KD 3.3 (Direktorat SMA, 2020)", "url": "https://repositori.kemendikdasmen.go.id/21960/1/XII_Sejarah-Indonesia_KD-3.3_final.pdf", "diakses": "2026-12-29" },
   { "id": 14, "judul": "Keputusan Presiden Nomor 67 Tahun 1961", "url": "https://peraturan.bpk.go.id/Download/153063/Keppres%20No%2067%20Tahun%201961.pdf", "diakses": "2026-12-29" },
-  { "id": 15, "judul": "Kepmen PANRB 674/2026 (salinan pihak ketiga; catatan resmi ada di jdih.menpan.go.id)", "url": "https://media.pejuangpns.com/dokumen/formasi-cpns-2026/kepmenpanrb-674-2026-fd9ae6ee6a8f.pdf", "diakses": "2026-12-29" }
+  { "id": 15, "judul": "Kepmen PANRB 674/2026 (salinan pihak ketiga; catatan resmi ada di jdih.menpan.go.id)", "url": "https://media.pejuangpns.com/dokumen/formasi-cpns-2026/kepmenpanrb-674-2026-fd9ae6ee6a8f.pdf", "diakses": "2026-12-29" },
+  { "id": 16, "judul": "La Ode M.R.A.U. Manarfa dkk., Sejarah Nasional Indonesia, CV Gita Lentera, 2024, ISBN 978-623-8708-80-2, bab 10-12 (hlm. 150-185); salinan di docs/sumber/", "url": "https://gitalentera.com", "diakses": "2026-12-30" },
+  { "id": 17, "judul": "BPS via detikFinance: pertumbuhan ekonomi Indonesia 1998 minus 13,13%", "url": "https://finance.detik.com/moneter/d-8406708/rupiah-pernah-nyaris-tak-berharga-ekonomi-ri-porak-poranda/amp", "diakses": "2026-12-30" },
+  { "id": 18, "judul": "Liputan6: Amien Rais terpilih Ketua MPR lewat voting, 3 Oktober 1999", "url": "https://www.liputan6.com/news/read/2114826/koalisi-merah-putih-amien-rais-jadi-ketua-mpr-lewat-voting", "diakses": "2026-12-30" },
+  { "id": 19, "judul": "NU Online: hasil voting Konstituante 30 Mei-2 Juni 1959 (269 setuju - 199 menolak pada hari pertama) dan Wikisource teks Dekret Presiden 5 Juli 1959", "url": "https://nu.or.id/fragmen/nu-sebagai-penentu-langkah-kembali-ke-uud-1945-aHeXt", "diakses": "2026-12-30" }
  ]
 }

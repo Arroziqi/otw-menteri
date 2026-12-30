@@ -1,0 +1,134 @@
+{
+ "modul": "19",
+ "judul": "Otonomi Daerah & Pemerintahan Daerah",
+ "kompetensi": "otonomi daerah",
+ "status": "terverifikasi",
+ "tujuan": [
+  "Menjelaskan dasar konstitusi pemerintahan daerah dalam Pasal 18, 18A, dan 18B UUD 1945.",
+  "Membedakan asas desentralisasi, dekonsentrasi, dan tugas pembantuan.",
+  "Membedakan urusan pemerintahan absolut, konkuren, dan umum menurut UU 23/2014.",
+  "Menyebut pokok ketentuan kepala daerah dan kedudukan DPRD menurut UU 23/2014."
+ ],
+ "peta": [
+  "Dasar konstitusi pemerintahan daerah",
+  "Asas penyelenggaraan pemerintahan daerah",
+  "Pembagian urusan pemerintahan",
+  "Kepala daerah",
+  "DPRD provinsi/kabupaten/kota",
+  "Daerah otonomi khusus dan istimewa"
+ ],
+ "bagian": [
+  {
+   "judul": "Dasar konstitusi pemerintahan daerah (Pasal 18, 18A, 18B UUD 1945)",
+   "label": "Resmi",
+   "paragraf": [
+    "UUD 1945 menetapkan bentuk dan prinsip dasar pemerintahan daerah sebelum diatur lebih lanjut dengan undang-undang."
+   ],
+   "tabel": {
+    "kolom": ["Pasal UUD 1945", "Isi"],
+    "baris": [
+     ["18 ayat (1)", "NKRI dibagi atas daerah provinsi; provinsi dibagi atas kabupaten dan kota, yang tiap-tiap provinsi, kabupaten, dan kota itu punya pemerintahan daerah yang diatur dengan undang-undang."],
+     ["18 ayat (3)-(4)", "DPRD dipilih melalui pemilu. Gubernur, bupati, wali kota masing-masing sebagai kepala pemerintahan daerah provinsi, kabupaten, kota dipilih secara demokratis."],
+     ["18 ayat (5)", "Pemerintahan daerah menjalankan otonomi seluas-luasnya, kecuali urusan yang oleh undang-undang ditentukan sebagai urusan Pemerintah Pusat."],
+     ["18 ayat (6)", "Pemerintah daerah berhak menetapkan peraturan daerah dan peraturan lain untuk melaksanakan otonomi dan tugas pembantuan."],
+     ["18 ayat (7)", "Susunan dan tata cara penyelenggaraan pemerintahan daerah diatur dalam undang-undang."],
+     ["18A", "Hubungan wewenang antara Pemerintah Pusat dan pemerintahan daerah, atau antardaerah, termasuk pengelolaan sumber daya alam dan sumber daya lainnya, diatur dan dilaksanakan secara adil dan selaras berdasarkan undang-undang, dengan memperhatikan kekhususan dan keragaman daerah."],
+     ["18B ayat (1)", "Negara mengakui dan menghormati satuan-satuan pemerintahan daerah yang bersifat khusus atau istimewa, diatur dengan undang-undang."],
+     ["18B ayat (2)", "Negara mengakui dan menghormati kesatuan masyarakat hukum adat beserta hak-hak tradisionalnya, sepanjang masih hidup dan sesuai perkembangan masyarakat serta prinsip NKRI, diatur dalam undang-undang."]
+    ]
+   },
+   "rujukan": [1]
+  },
+  {
+   "judul": "Asas penyelenggaraan pemerintahan daerah",
+   "label": "Resmi",
+   "paragraf": [
+    "UU 23/2014 tentang Pemerintahan Daerah mendefinisikan asas-asas yang mendasari penyelenggaraan urusan pemerintahan di daerah."
+   ],
+   "butir": [
+    "Otonomi Daerah: hak, wewenang, dan kewajiban daerah otonom untuk mengatur dan mengurus sendiri urusan pemerintahan (Pasal 1 angka 6).",
+    "Desentralisasi: penyerahan urusan pemerintahan oleh Pemerintah Pusat kepada daerah otonom berdasarkan Asas Otonomi (Pasal 1 angka 8).",
+    "Dekonsentrasi: pelimpahan sebagian urusan pemerintahan yang menjadi kewenangan Pemerintah Pusat kepada gubernur sebagai wakil Pemerintah Pusat (Pasal 1 angka 9).",
+    "Tugas Pembantuan: penugasan dari Pemerintah Pusat kepada daerah otonom untuk melaksanakan sebagian urusan pemerintahan (Pasal 1 angka 11).",
+    "Penyelenggaraan urusan pemerintahan di daerah berdasarkan asas Desentralisasi, Dekonsentrasi, dan Tugas Pembantuan (Pasal 5)."
+   ],
+   "rujukan": [2]
+  },
+  {
+   "judul": "Pembagian urusan pemerintahan",
+   "label": "Resmi",
+   "paragraf": [
+    "Urusan pemerintahan dibagi menjadi tiga: absolut, konkuren, dan umum (Pasal 9 ayat (1))."
+   ],
+   "butir": [
+    "Urusan absolut: sepenuhnya kewenangan Pemerintah Pusat, meliputi politik luar negeri, pertahanan, keamanan, yustisi, moneter dan fiskal nasional, serta agama (Pasal 9 ayat (2) jo. Pasal 10).",
+    "Urusan konkuren: urusan yang dibagi antara Pemerintah Pusat, provinsi, dan kabupaten/kota; terbagi atas urusan wajib dan urusan pilihan (Pasal 9 ayat (3), Pasal 11-12). Kriteria pembagiannya diatur Pasal 13, rincian bidang tertentu Pasal 14, dan rincian lengkap ada di Lampiran UU (Pasal 13-15).",
+    "Urusan pemerintahan umum: menjadi kewenangan Presiden sebagai kepala pemerintahan, dilaksanakan oleh gubernur dan bupati/wali kota di wilayahnya (Pasal 9 ayat (5) jo. Pasal 25).",
+    "BELUM TERVERIFIKASI: rincian Lampiran UU 23/2014 tentang urusan konkuren disebut sejumlah sumber sekunder sudah diubah oleh UU Cipta Kerja (sebagian urusan seperti ketenagakerjaan, minerba, dan perindustrian ditarik kembali ke pusat), tetapi naskah UU Cipta Kerja pasca-putusan MK 91/PUU-XVIII/2020 belum dibaca langsung sehingga perubahan ini tidak dijadikan dasar soal."
+   ],
+   "rujukan": [2]
+  },
+  {
+   "judul": "Kepala daerah",
+   "label": "Resmi",
+   "butir": [
+    "Sebutan: kepala daerah provinsi disebut gubernur; kepala daerah kabupaten disebut bupati; kepala daerah kota disebut wali kota (Pasal 59 ayat (2)).",
+    "Masa jabatan 5 tahun terhitung sejak tanggal pelantikan; dapat dipilih kembali hanya untuk satu kali masa jabatan (Pasal 60).",
+    "Tiap kepala daerah dibantu satu wakil kepala daerah: wakil gubernur, wakil bupati, atau wakil wali kota (Pasal 63).",
+    "Ketentuan tentang pemilihan kepala daerah diatur dengan undang-undang tersendiri (UU Pilkada), tidak dirinci di UU 23/2014 (Pasal 62).",
+    "BELUM TERVERIFIKASI: syarat calon kepala daerah tidak terbaca dalam bagian teks UU 23/2014 yang berhasil diakses, sehingga tidak dijadikan dasar soal."
+   ],
+   "rujukan": [2]
+  },
+  {
+   "judul": "DPRD provinsi/kabupaten/kota",
+   "label": "Resmi",
+   "butir": [
+    "DPRD adalah lembaga perwakilan rakyat daerah yang berkedudukan sebagai unsur penyelenggara pemerintahan daerah (Pasal 1 angka 4).",
+    "APBD disusun dan diajukan kepala daerah untuk dibahas bersama DPRD (Pasal 65 ayat (1) huruf d).",
+    "Laporan keterangan pertanggungjawaban kepala daerah dibahas DPRD untuk menghasilkan rekomendasi perbaikan (Pasal 71 ayat (3)).",
+    "Pendapat DPRD diputuskan dalam rapat paripurna dengan kuorum dan persetujuan tertentu (Pasal 80 ayat (1) huruf b).",
+    "DPRD memiliki tiga hak: hak interpelasi (meminta keterangan kepala daerah atas kebijakan penting berdampak luas), hak angket (menyelidiki kebijakan yang diduga bertentangan dengan peraturan atau merugikan kepentingan daerah), dan hak menyatakan pendapat (Pasal 106 untuk DPRD provinsi, Pasal 159 untuk DPRD kabupaten/kota).",
+    "BELUM TERVERIFIKASI: rincian lengkap fungsi legislasi dan anggaran DPRD di tingkat daerah belum terbaca penuh karena teks sumber terpotong; tidak dijadikan dasar soal."
+   ],
+   "rujukan": [2]
+  },
+  {
+   "judul": "Daerah otonomi khusus dan istimewa",
+   "label": "Resmi",
+   "paragraf": [
+    "Dasar konstitusionalnya: negara mengakui dan menghormati satuan pemerintahan daerah yang bersifat khusus atau istimewa (Pasal 18B ayat (1) UUD 1945). UU 23/2014 juga mempertimbangkan keistimewaan dan kekhususan, potensi, serta keanekaragaman daerah dalam pengaturan urusan pemerintahan umum (Pasal 25 ayat (1) huruf e).",
+    "BELUM TERVERIFIKASI (seluruh butir berikut berasal dari ringkasan mesin cari/media, teks aslinya belum dibaca, sehingga tidak dijadikan dasar soal): Aceh diatur UU Nomor 11 Tahun 2006 tentang Pemerintahan Aceh; Papua diatur UU Nomor 21 Tahun 2001 jo. UU Nomor 35 Tahun 2008 dan UU Nomor 2 Tahun 2021 tentang Otonomi Khusus; Daerah Istimewa Yogyakarta diatur UU Nomor 13 Tahun 2012 tentang Keistimewaan DIY; DKI Jakarta sebelumnya diatur UU Nomor 29 Tahun 2007, status dan pengaturan kekhususan Jakarta terbaru belum dibaca."
+   ],
+   "rujukan": [1, 2]
+  }
+ ],
+ "jebakan": [
+  "Jangan tertukar: desentralisasi = serah urusan ke daerah otonom; dekonsentrasi = limpah ke gubernur sebagai wakil pusat (bukan ke daerah otonom); tugas pembantuan = penugasan pelaksanaan sebagian urusan ke daerah otonom (atau desa).",
+  "Urusan absolut selalu kewenangan pusat penuh (politik luar negeri, pertahanan, keamanan, yustisi, moneter-fiskal, agama) — tidak pernah didesentralisasikan.",
+  "Gubernur berperan ganda: kepala daerah otonom provinsi (dipilih) dan wakil Pemerintah Pusat di wilayah provinsi (asas dekonsentrasi) — dua kedudukan berbeda.",
+  "Masa jabatan kepala daerah sama dengan Presiden (5 tahun, dapat dipilih kembali satu kali), diatur di UU 23/2014 bukan di UUD."
+ ],
+ "ringkasan": [
+  "UUD 1945 Pasal 18, 18A, 18B menetapkan dasar pemerintahan daerah, otonomi seluas-luasnya, hubungan pusat-daerah, dan pengakuan daerah khusus/istimewa serta masyarakat hukum adat.",
+  "UU 23/2014 mendefinisikan tiga asas: desentralisasi, dekonsentrasi, dan tugas pembantuan.",
+  "Urusan pemerintahan terbagi tiga: absolut (sepenuhnya kewenangan pusat), konkuren (dibagi pusat-provinsi-kabupaten/kota), dan umum (kewenangan Presiden, dilaksanakan gubernur/bupati/wali kota).",
+  "Kepala daerah (gubernur, bupati, wali kota) menjabat 5 tahun, dapat dipilih kembali satu kali, dan dibantu satu wakil kepala daerah.",
+  "DPRD berkedudukan sebagai unsur penyelenggara pemerintahan daerah, membahas APBD dan LKPJ kepala daerah, serta memiliki hak angket.",
+  "Beberapa topik penting (perubahan UU 23/2014 oleh UU Cipta Kerja, rincian DPRD lengkap, dasar hukum otonomi khusus Aceh/Papua/DIY/DKI) masih BELUM TERVERIFIKASI dan perlu dicek ulang."
+ ],
+ "sumber": [
+  {
+   "id": 1,
+   "judul": "UUD 1945 (Satu Naskah)",
+   "url": "https://peraturan.bpk.go.id/Download/92288/UUD45_SatuNaskah.pdf",
+   "diakses": "2026-12-30"
+  },
+  {
+   "id": 2,
+   "judul": "UU Nomor 23 Tahun 2014 tentang Pemerintahan Daerah",
+   "url": "https://peraturan.bpk.go.id/Details/38685/uu-no-23-tahun-2014",
+   "diakses": "2026-12-30"
+  }
+ ]
+}

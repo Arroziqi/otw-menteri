@@ -1,0 +1,166 @@
+{
+  "judul": "Modul 19 · Otonomi Daerah & Pemerintahan Daerah",
+  "menit": 18,
+  "soal": [
+    {
+      "id": "19-01", "tes": "TWK", "modul": "19", "kompetensi": "otonomi daerah", "tingkat": "dasar",
+      "soal": "Ketentuan bahwa Negara Kesatuan Republik Indonesia dibagi atas daerah-daerah provinsi, dan provinsi tersebut dibagi atas kabupaten dan kota, diatur dalam UUD 1945 ...",
+      "opsi": { "A": "Pasal 18 ayat (1)", "B": "Pasal 18 ayat (5)", "C": "Pasal 18A", "D": "Pasal 18B ayat (1)", "E": "Pasal 18 ayat (6)" },
+      "kunci": "A",
+      "alasan": { "A": "Benar. Pasal 18 ayat (1) mengatur pembagian wilayah menjadi provinsi, kabupaten, dan kota.", "B": "Mengatur otonomi seluas-luasnya, bukan pembagian wilayah.", "C": "Mengatur hubungan wewenang pusat dan daerah.", "D": "Mengatur pengakuan daerah bersifat khusus atau istimewa.", "E": "Mengatur hak pemda menetapkan peraturan daerah." },
+      "sumber": "UUD 1945 Pasal 18 ayat (1)"
+    },
+    {
+      "id": "19-02", "tes": "TWK", "modul": "19", "kompetensi": "otonomi daerah", "tingkat": "dasar",
+      "soal": "Penyerahan urusan pemerintahan oleh Pemerintah Pusat kepada daerah otonom berdasarkan Asas Otonomi disebut ...",
+      "opsi": { "A": "Desentralisasi", "B": "Dekonsentrasi", "C": "Tugas Pembantuan", "D": "Otonomi Daerah", "E": "Sentralisasi" },
+      "kunci": "A",
+      "alasan": { "A": "Benar. Sesuai definisi desentralisasi.", "B": "Dekonsentrasi dilimpahkan ke gubernur sebagai wakil pusat, bukan diserahkan ke daerah otonom.", "C": "Tugas pembantuan adalah penugasan pelaksanaan, bukan penyerahan.", "D": "Otonomi daerah adalah hak dan kewajiban daerah otonom, bukan nama proses penyerahannya.", "E": "Bukan istilah dalam UU 23/2014." },
+      "sumber": "UU 23/2014 Pasal 1 angka 8"
+    },
+    {
+      "id": "19-03", "tes": "TWK", "modul": "19", "kompetensi": "otonomi daerah", "tingkat": "dasar",
+      "soal": "Berikut yang termasuk urusan pemerintahan absolut, yaitu urusan yang sepenuhnya menjadi kewenangan Pemerintah Pusat, adalah ...",
+      "opsi": { "A": "Pendidikan dasar", "B": "Kesehatan masyarakat", "C": "Pertahanan negara", "D": "Pekerjaan umum", "E": "Lingkungan hidup" },
+      "kunci": "C",
+      "alasan": { "A": "Tidak termasuk daftar urusan absolut Pasal 10.", "B": "Tidak termasuk daftar urusan absolut Pasal 10.", "C": "Benar. Pertahanan termasuk salah satu dari enam urusan absolut.", "D": "Tidak termasuk daftar urusan absolut Pasal 10.", "E": "Tidak termasuk daftar urusan absolut Pasal 10." },
+      "sumber": "UU 23/2014 Pasal 9 ayat (2) jo. Pasal 10"
+    },
+    {
+      "id": "19-04", "tes": "TWK", "modul": "19", "kompetensi": "otonomi daerah", "tingkat": "dasar",
+      "soal": "Sebutan kepala daerah untuk daerah kabupaten menurut UU 23/2014 adalah ...",
+      "opsi": { "A": "Gubernur", "B": "Bupati", "C": "Wali kota", "D": "Camat", "E": "Lurah" },
+      "kunci": "B",
+      "alasan": { "A": "Gubernur adalah kepala daerah provinsi.", "B": "Benar. Bupati adalah kepala daerah kabupaten.", "C": "Wali kota adalah kepala daerah kota.", "D": "Camat bukan kepala daerah otonom.", "E": "Lurah bukan kepala daerah otonom." },
+      "sumber": "UU 23/2014 Pasal 59 ayat (2)"
+    },
+    {
+      "id": "19-05", "tes": "TWK", "modul": "19", "kompetensi": "otonomi daerah", "tingkat": "dasar",
+      "soal": "Masa jabatan kepala daerah menurut UU 23/2014 adalah ... dan dapat dipilih kembali ...",
+      "opsi": { "A": "5 tahun, tanpa batas berapa kali", "B": "5 tahun, hanya satu kali masa jabatan berikutnya", "C": "4 tahun, hanya satu kali masa jabatan berikutnya", "D": "5 tahun, tidak dapat dipilih kembali", "E": "6 tahun, hanya satu kali masa jabatan berikutnya" },
+      "kunci": "B",
+      "alasan": { "A": "Ada batas satu kali masa jabatan berikutnya.", "B": "Benar. Masa jabatan 5 tahun, dapat dipilih kembali hanya satu kali.", "C": "Masa jabatannya 5 tahun, bukan 4 tahun.", "D": "Kepala daerah dapat dipilih kembali satu kali.", "E": "Masa jabatannya 5 tahun, bukan 6 tahun." },
+      "sumber": "UU 23/2014 Pasal 60"
+    },
+    {
+      "id": "19-06", "tes": "TWK", "modul": "19", "kompetensi": "otonomi daerah", "tingkat": "aplikasi",
+      "soal": "Pemerintah Pusat melimpahkan sebagian urusan pemerintahan yang menjadi kewenangannya kepada gubernur sebagai wakil Pemerintah Pusat di provinsi. Tindakan ini merupakan penerapan asas ...",
+      "opsi": { "A": "Desentralisasi", "B": "Dekonsentrasi", "C": "Tugas Pembantuan", "D": "Otonomi Daerah", "E": "Sentralisasi" },
+      "kunci": "B",
+      "alasan": { "A": "Desentralisasi diserahkan ke daerah otonom, bukan dilimpahkan ke gubernur sebagai wakil pusat.", "B": "Benar. Pelimpahan kepada gubernur sebagai wakil Pemerintah Pusat adalah dekonsentrasi.", "C": "Tugas pembantuan berupa penugasan kepada daerah otonom, bukan pelimpahan ke wakil pusat.", "D": "Otonomi daerah adalah hak daerah otonom, bukan pelimpahan kepada gubernur.", "E": "Bukan istilah dalam UU 23/2014." },
+      "sumber": "UU 23/2014 Pasal 1 angka 9"
+    },
+    {
+      "id": "19-07", "tes": "TWK", "modul": "19", "kompetensi": "otonomi daerah", "tingkat": "aplikasi",
+      "soal": "Pemerintah Pusat menugasi sebuah kabupaten untuk melaksanakan sebagian urusan pemerintahan yang menjadi kewenangan Pemerintah Pusat. Penugasan ini disebut ...",
+      "opsi": { "A": "Desentralisasi", "B": "Dekonsentrasi", "C": "Tugas Pembantuan", "D": "Urusan Konkuren", "E": "Urusan Umum" },
+      "kunci": "C",
+      "alasan": { "A": "Desentralisasi adalah penyerahan urusan, bukan penugasan pelaksanaan.", "B": "Dekonsentrasi dilimpahkan kepada gubernur, bukan kabupaten.", "C": "Benar. Penugasan pelaksanaan sebagian urusan pusat kepada daerah otonom adalah tugas pembantuan.", "D": "Urusan konkuren adalah jenis urusan, bukan nama proses penugasan.", "E": "Urusan umum berkaitan dengan kewenangan Presiden yang dilaksanakan gubernur/bupati/wali kota, bukan penugasan ini." },
+      "sumber": "UU 23/2014 Pasal 1 angka 11"
+    },
+    {
+      "id": "19-08", "tes": "TWK", "modul": "19", "kompetensi": "otonomi daerah", "tingkat": "aplikasi",
+      "soal": "Sebuah daerah ingin menyelenggarakan hubungan diplomatik sendiri dengan negara lain. Menurut UU 23/2014, keinginan ini ...",
+      "opsi": { "A": "Dapat dilakukan karena termasuk otonomi seluas-luasnya", "B": "Dapat dilakukan dengan izin DPRD", "C": "Tidak dapat dilakukan karena politik luar negeri adalah urusan absolut Pemerintah Pusat", "D": "Dapat dilakukan setelah berkoordinasi dengan gubernur", "E": "Tidak dapat dilakukan karena termasuk urusan konkuren" },
+      "kunci": "C",
+      "alasan": { "A": "Otonomi seluas-luasnya dikecualikan untuk urusan yang ditentukan UU sebagai urusan pusat.", "B": "Izin DPRD tidak mengubah status urusan absolut.", "C": "Benar. Politik luar negeri termasuk urusan absolut yang sepenuhnya kewenangan Pemerintah Pusat.", "D": "Koordinasi dengan gubernur tidak mengubah status urusan absolut.", "E": "Politik luar negeri adalah urusan absolut, bukan konkuren." },
+      "sumber": "UU 23/2014 Pasal 9 ayat (2) jo. Pasal 10"
+    },
+    {
+      "id": "19-09", "tes": "TWK", "modul": "19", "kompetensi": "otonomi daerah", "tingkat": "aplikasi",
+      "soal": "Kepala daerah mengajukan rancangan APBD untuk dibahas bersama lembaga perwakilan daerah. Lembaga yang dimaksud adalah ...",
+      "opsi": { "A": "MPRD", "B": "DPRD", "C": "DPD", "D": "DPR", "E": "BPK" },
+      "kunci": "B",
+      "alasan": { "A": "Bukan nama lembaga yang ada.", "B": "Benar. APBD dibahas kepala daerah bersama DPRD.", "C": "DPD adalah lembaga tingkat nasional, bukan daerah.", "D": "DPR adalah lembaga tingkat nasional, bukan daerah.", "E": "BPK memeriksa keuangan negara, bukan membahas APBD bersama kepala daerah." },
+      "sumber": "UU 23/2014 Pasal 65 ayat (1) huruf d"
+    },
+    {
+      "id": "19-10", "tes": "TWK", "modul": "19", "kompetensi": "otonomi daerah", "tingkat": "aplikasi",
+      "soal": "DPRD membahas laporan keterangan pertanggungjawaban kepala daerah. Hasil pembahasan tersebut berupa ...",
+      "opsi": { "A": "Putusan pemberhentian kepala daerah", "B": "Rekomendasi perbaikan penyelenggaraan pemerintahan daerah", "C": "Pengesahan APBD tahun berikutnya", "D": "Pengangkatan wakil kepala daerah baru", "E": "Pembubaran DPRD" },
+      "kunci": "B",
+      "alasan": { "A": "Bukan hasil pembahasan LKPJ menurut Pasal 71 ayat (3).", "B": "Benar. Pembahasan menghasilkan rekomendasi perbaikan.", "C": "Pengesahan APBD adalah proses lain (Pasal 65).", "D": "Bukan hasil pembahasan LKPJ.", "E": "Bukan hasil pembahasan LKPJ." },
+      "sumber": "UU 23/2014 Pasal 71 ayat (3)"
+    },
+    {
+      "id": "19-11", "tes": "TWK", "modul": "19", "kompetensi": "otonomi daerah", "tingkat": "aplikasi",
+      "soal": "Seorang gubernur menjalankan dua kedudukan berbeda: sebagai kepala daerah otonom provinsi yang dipilih rakyat, dan sebagai wakil Pemerintah Pusat di wilayah provinsi. Kedudukan kedua ini berkaitan dengan asas ...",
+      "opsi": { "A": "Desentralisasi", "B": "Dekonsentrasi", "C": "Tugas Pembantuan", "D": "Otonomi Daerah", "E": "Tugas Umum" },
+      "kunci": "B",
+      "alasan": { "A": "Desentralisasi berkaitan dengan kedudukan gubernur sebagai kepala daerah otonom, bukan sebagai wakil pusat.", "B": "Benar. Kedudukan sebagai wakil Pemerintah Pusat sesuai definisi dekonsentrasi.", "C": "Tugas pembantuan berupa penugasan pelaksanaan, bukan kedudukan sebagai wakil pusat.", "D": "Otonomi daerah berkaitan dengan kedudukan pertama gubernur sebagai kepala daerah otonom.", "E": "Bukan istilah dalam UU 23/2014." },
+      "sumber": "UU 23/2014 Pasal 1 angka 9"
+    },
+    {
+      "id": "19-12", "tes": "TWK", "modul": "19", "kompetensi": "otonomi daerah", "tingkat": "hots",
+      "soal": "Kementerian menugasi sebuah kabupaten melaksanakan program nasional menggunakan dana yang berasal dari dan dipertanggungjawabkan kepada Pemerintah Pusat, sementara wewenang mengatur program itu tetap berada di tangan Pemerintah Pusat. Penugasan ini paling tepat digolongkan sebagai ...",
+      "opsi": { "A": "Desentralisasi, karena dilaksanakan oleh daerah otonom", "B": "Dekonsentrasi, karena dilimpahkan kepada kabupaten", "C": "Tugas Pembantuan, karena berupa penugasan pelaksanaan sebagian urusan pusat", "D": "Otonomi Daerah, karena kabupaten mengatur sendiri program itu", "E": "Urusan Konkuren, karena dibagi pusat dan daerah" },
+      "kunci": "C",
+      "alasan": { "A": "Desentralisasi berarti wewenang diserahkan ke daerah otonom; di sini wewenang pengaturan tetap di pusat.", "B": "Dekonsentrasi dilimpahkan kepada gubernur sebagai wakil pusat, bukan kepada kabupaten yang merupakan daerah otonom.", "C": "Benar. Penugasan pelaksanaan sebagian urusan pusat kepada daerah otonom, dengan wewenang pengaturan tetap di pusat, sesuai definisi tugas pembantuan.", "D": "Kabupaten hanya melaksanakan, bukan mengatur sendiri; bukan otonomi daerah.", "E": "Urusan konkuren adalah jenis urusan yang dibagi, bukan nama proses penugasan ini." },
+      "sumber": "UU 23/2014 Pasal 1 angka 9, angka 11"
+    },
+    {
+      "id": "19-13", "tes": "TWK", "modul": "19", "kompetensi": "otonomi daerah", "tingkat": "hots",
+      "soal": "Presiden melimpahkan sebagian wewenangnya kepada gubernur untuk ditangani di wilayah provinsi, tanpa menyerahkan urusan tersebut menjadi milik daerah otonom. Seseorang menyebut ini sebagai bentuk desentralisasi karena berlangsung di tingkat provinsi. Pernyataan itu ...",
+      "opsi": { "A": "Benar, karena desentralisasi selalu berlangsung di tingkat provinsi", "B": "Benar, karena gubernur adalah kepala daerah otonom", "C": "Salah, karena ini adalah dekonsentrasi, sebab gubernur bertindak sebagai wakil Pemerintah Pusat", "D": "Salah, karena ini termasuk tugas pembantuan kepada daerah otonom", "E": "Salah, karena urusan ini termasuk urusan absolut" },
+      "kunci": "C",
+      "alasan": { "A": "Tingkat pemerintahan tidak menentukan jenis asas; yang menentukan adalah ada atau tidaknya penyerahan wewenang ke daerah otonom.", "B": "Dalam kasus ini gubernur bertindak sebagai wakil pusat, bukan sebagai kepala daerah otonom.", "C": "Benar. Pelimpahan wewenang kepada gubernur sebagai wakil Pemerintah Pusat, tanpa penyerahan ke daerah otonom, adalah dekonsentrasi.", "D": "Tugas pembantuan ditujukan kepada daerah otonom untuk melaksanakan, bukan pelimpahan kepada gubernur sebagai wakil pusat.", "E": "Soal tidak menyebut jenis urusan tertentu, hanya mekanisme pelimpahannya." },
+      "sumber": "UU 23/2014 Pasal 1 angka 8, angka 9"
+    },
+    {
+      "id": "19-14", "tes": "TWK", "modul": "19", "kompetensi": "otonomi daerah", "tingkat": "hots",
+      "soal": "Suatu daerah mengklaim berwenang mengatur sistem peradilan sendiri dengan alasan otonomi seluas-luasnya menurut Pasal 18 ayat (5) UUD 1945. Klaim ini ...",
+      "opsi": { "A": "Benar, karena otonomi daerah bersifat seluas-luasnya tanpa kecuali", "B": "Benar, selama disetujui DPRD", "C": "Salah, karena yustisi termasuk urusan yang oleh undang-undang ditentukan sebagai urusan Pemerintah Pusat", "D": "Salah, karena daerah hanya berwenang pada urusan pilihan", "E": "Salah, karena hanya Pemerintah Pusat yang dapat membentuk DPRD" },
+      "kunci": "C",
+      "alasan": { "A": "Pasal 18 ayat (5) sendiri menyatakan otonomi seluas-luasnya berlaku kecuali urusan yang ditentukan UU sebagai urusan pusat.", "B": "Persetujuan DPRD tidak mengubah status urusan absolut.", "C": "Benar. Yustisi adalah salah satu dari enam urusan absolut menurut UU 23/2014, sesuai pengecualian Pasal 18 ayat (5) UUD.", "D": "Urusan pilihan adalah bagian dari urusan konkuren, bukan alasan mengapa klaim ini salah.", "E": "Pembentukan DPRD tidak relevan dengan kewenangan mengatur sistem peradilan." },
+      "sumber": "UUD 1945 Pasal 18 ayat (5); UU 23/2014 Pasal 9 ayat (2) jo. Pasal 10"
+    },
+    {
+      "id": "19-15", "tes": "TWK", "modul": "19", "kompetensi": "otonomi daerah", "tingkat": "hots",
+      "soal": "Seorang bupati telah menjabat dua periode berturut-turut, yaitu periode pertama dan periode kedua hasil pemilihan kembali. Ia kemudian ingin mencalonkan diri untuk periode ketiga. Berdasarkan UU 23/2014, pencalonan tersebut ...",
+      "opsi": { "A": "Diperbolehkan, karena tidak ada batas jumlah periode", "B": "Diperbolehkan, asalkan periode ketiga tidak berturut-turut", "C": "Tidak diperbolehkan, karena kepala daerah hanya dapat dipilih kembali untuk satu kali masa jabatan", "D": "Tidak diperbolehkan, karena masa jabatan kepala daerah hanya satu periode tanpa pengulangan", "E": "Tidak diperbolehkan, karena memerlukan persetujuan DPRD terlebih dahulu" },
+      "kunci": "C",
+      "alasan": { "A": "Ada batas: hanya dapat dipilih kembali satu kali masa jabatan.", "B": "Batasan dalam Pasal 60 tidak membedakan berturut-turut atau tidak; yang dibatasi adalah jumlah pengulangannya.", "C": "Benar. Kepala daerah dapat dipilih kembali hanya untuk satu kali masa jabatan, sehingga periode ketiga melampaui batas itu.", "D": "Kepala daerah memang dapat dipilih kembali satu kali, bukan tanpa pengulangan sama sekali.", "E": "Persetujuan DPRD bukan mekanisme yang mengatur batas masa jabatan kepala daerah." },
+      "sumber": "UU 23/2014 Pasal 60"
+    },
+    {
+      "id": "19-16", "tes": "TWK", "modul": "19", "kompetensi": "otonomi daerah", "tingkat": "hots",
+      "soal": "DPRD menduga suatu kebijakan kepala daerah bertentangan dengan peraturan perundang-undangan dan merugikan kepentingan daerah, lalu membentuk panitia untuk menyelidikinya. Hak DPRD yang digunakan dalam tindakan tersebut adalah ...",
+      "opsi": { "A": "Hak interpelasi", "B": "Hak angket", "C": "Hak menyatakan pendapat", "D": "Hak budget", "E": "Hak inisiatif" },
+      "kunci": "B",
+      "alasan": { "A": "Hak interpelasi dipakai untuk meminta keterangan kepala daerah atas kebijakan penting berdampak luas, bukan untuk menyelidiki.", "B": "Benar. Hak angket dipakai untuk menyelidiki pelaksanaan kebijakan yang diduga bertentangan dengan peraturan atau merugikan kepentingan daerah.", "C": "Hak menyatakan pendapat dipakai untuk menanggapi kebijakan kepala daerah atau keadaan luar biasa, bukan untuk menyelidiki.", "D": "Bukan salah satu dari tiga hak DPRD yang diatur UU 23/2014.", "E": "Bukan salah satu dari tiga hak DPRD yang diatur UU 23/2014." },
+      "sumber": "UU 23/2014 Pasal 106 (DPRD provinsi) dan Pasal 159 (DPRD kabupaten/kota)"
+    },
+    {
+      "id": "19-17", "tes": "TWK", "modul": "19", "kompetensi": "otonomi daerah", "tingkat": "hots",
+      "soal": "Pemerintah Daerah menerbitkan peraturan daerah untuk melaksanakan otonomi dan tugas pembantuan. Dasar konstitusionalnya adalah ...",
+      "opsi": { "A": "Pasal 18 ayat (5)", "B": "Pasal 18 ayat (6)", "C": "Pasal 18A", "D": "Pasal 18B ayat (1)", "E": "Pasal 18B ayat (2)" },
+      "kunci": "B",
+      "alasan": { "A": "Mengatur otonomi seluas-luasnya, bukan kewenangan membuat perda.", "B": "Benar. Pemda berhak menetapkan peraturan daerah untuk melaksanakan otonomi dan tugas pembantuan.", "C": "Mengatur hubungan wewenang pusat-daerah, bukan pembentukan perda.", "D": "Mengatur pengakuan daerah khusus/istimewa, bukan pembentukan perda.", "E": "Mengatur pengakuan masyarakat hukum adat, bukan pembentukan perda." },
+      "sumber": "UUD 1945 Pasal 18 ayat (6)"
+    },
+    {
+      "id": "19-18", "tes": "TWK", "modul": "19", "kompetensi": "otonomi daerah", "tingkat": "hots",
+      "soal": "Dua daerah berselisih mengenai pengelolaan sumber daya alam yang berada di wilayah perbatasan keduanya. UUD 1945 mengamanatkan agar hubungan ini diatur dan dilaksanakan dengan prinsip ...",
+      "opsi": { "A": "Sepenuhnya diserahkan pada kesepakatan kedua daerah tanpa pengaturan UU", "B": "Secara adil dan selaras berdasarkan undang-undang, dengan memperhatikan kekhususan dan keragaman daerah", "C": "Diserahkan sepenuhnya kepada Pemerintah Pusat sebagai urusan absolut", "D": "Diputuskan oleh DPRD provinsi yang bersangkutan", "E": "Diserahkan kepada gubernur sebagai wakil Pemerintah Pusat" },
+      "kunci": "B",
+      "alasan": { "A": "Pasal 18A tetap mensyaratkan pengaturan berdasarkan undang-undang.", "B": "Benar. Sesuai rumusan Pasal 18A UUD 1945.", "C": "Pengelolaan sumber daya alam antardaerah bukan dinyatakan sebagai urusan absolut dalam Pasal 18A.", "D": "Bukan mekanisme yang diatur Pasal 18A.", "E": "Bukan mekanisme yang diatur Pasal 18A." },
+      "sumber": "UUD 1945 Pasal 18A"
+    },
+    {
+      "id": "19-19", "tes": "TWK", "modul": "19", "kompetensi": "otonomi daerah", "tingkat": "hots",
+      "soal": "Seorang warga berpendapat bahwa penyelenggaraan urusan pemerintahan di daerah hanya berdasarkan asas desentralisasi. Pendapat ini ...",
+      "opsi": { "A": "Benar, karena desentralisasi adalah satu-satunya asas yang diatur UU 23/2014", "B": "Benar, karena dekonsentrasi dan tugas pembantuan hanya berlaku di tingkat pusat", "C": "Salah, karena penyelenggaraan urusan pemerintahan di daerah berdasarkan tiga asas: desentralisasi, dekonsentrasi, dan tugas pembantuan", "D": "Salah, karena hanya berdasarkan asas dekonsentrasi dan tugas pembantuan", "E": "Salah, karena urusan pemerintahan daerah sepenuhnya urusan absolut" },
+      "kunci": "C",
+      "alasan": { "A": "UU 23/2014 mengatur tiga asas, bukan hanya desentralisasi.", "B": "Dekonsentrasi dan tugas pembantuan justru dilaksanakan di daerah.", "C": "Benar. Pasal 5 menyatakan penyelenggaraan urusan pemerintahan di daerah berdasarkan tiga asas tersebut.", "D": "Desentralisasi juga termasuk salah satu dari tiga asas itu.", "E": "Urusan absolut hanya sebagian dari seluruh urusan pemerintahan, bukan keseluruhannya." },
+      "sumber": "UU 23/2014 Pasal 5"
+    },
+    {
+      "id": "19-20", "tes": "TWK", "modul": "19", "kompetensi": "otonomi daerah", "tingkat": "hots",
+      "soal": "Pemerintah Pusat menetapkan bahwa suatu urusan pemerintahan umum di sebuah provinsi dilaksanakan oleh gubernur dengan kedudukan sebagai ...",
+      "opsi": { "A": "Kepala daerah otonom yang dipilih rakyat", "B": "Wakil Pemerintah Pusat yang melaksanakan kewenangan Presiden sebagai kepala pemerintahan", "C": "Ketua DPRD provinsi", "D": "Pejabat yang ditunjuk Mahkamah Agung", "E": "Pelaksana tugas pembantuan dari kabupaten" },
+      "kunci": "B",
+      "alasan": { "A": "Urusan pemerintahan umum adalah kewenangan Presiden, dilaksanakan gubernur sebagai wakil pusat, bukan sebagai kepala daerah otonom.", "B": "Benar. Urusan pemerintahan umum menjadi kewenangan Presiden sebagai kepala pemerintahan, dilaksanakan gubernur dan bupati/wali kota di wilayahnya.", "C": "Gubernur bukan Ketua DPRD.", "D": "Penunjukan oleh Mahkamah Agung tidak sesuai ketentuan ini.", "E": "Urusan pemerintahan umum berbeda dari tugas pembantuan, dan tidak berasal dari kabupaten." },
+      "sumber": "UU 23/2014 Pasal 9 ayat (5) jo. Pasal 25"
+    }
+  ]
+}
